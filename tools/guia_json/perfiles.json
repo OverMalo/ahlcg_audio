@@ -1,0 +1,79 @@
+[
+  {
+    "id": "el_camino_a_carcosa",
+    "code": "carcosa",
+    "force": [
+      "5R321",
+      "13L211",
+      "13L222",
+      "32R254"
+    ],
+    "continue": [
+      "6R69",
+      "17R55",
+      "24R69"
+    ],
+    "labels": {
+      "15R168": "Resolución 2",
+      "15R447": "Resolución 3",
+      "32R131": "Epílogo (solo para investigadores poseídos que ganaron la campaña. Lee en silencio salvo que todos fueran poseídos)",
+      "3R515": "Prólogo de Lola (si se eligió a Lola Hayes)"
+    },
+    "sha256": "175f672a7db66b771fc5169984b68bee2effb5df4a5fd5c461af79c0aabc32c2",
+    "expected": 72,
+    "title": "El camino a Carcosa"
+  },
+  {
+    "id": "el_legado_de_dunwich",
+    "code": "dunwich",
+    "continue": [
+      "7R69"
+    ],
+    "labels": {
+      "16L207": "Dr. Henry Armitage",
+      "16L403": "Profesor Warren Rice",
+      "16R66": "Dr. Francis Morgan",
+      "16R241": "Zebulon Whateley",
+      "16R368": "Earl Sawyer"
+    },
+    "sha256": "c9593d6ff7fec943c6608469b38d394193205733848382c1b64dd029a2bde45e",
+    "expected": 52,
+    "title": "El legado de Dunwich"
+  },
+  {
+    "id": "la_era_olvidada",
+    "code": "era",
+    "force": [
+      "6L213",
+      "12L369"
+    ],
+    "continue": [
+      "9R62",
+      "18L58"
+    ],
+    "stop": [
+      "34L463"
+    ],
+    "labels": {
+      "9L87": "Resolución 1",
+      "9R331": "Resolución 3",
+      "17L83": "Introducción",
+      "17R588": "Introducción (continuación)",
+      "21L238": "Las ruinas del templo",
+      "28R73": "El descenso",
+      "29L73": "Descanso en las escaleras",
+      "33R73": "El brasero",
+      "33R491": "El paso del tiempo",
+      "37L111": "Epílogo (solo si los investigadores dieron marcha atrás al tiempo)",
+      "8R383": "Investigador derrotado (4 o más marcas de Furia de Yig)",
+      "8R500": "Investigador derrotado (3 o menos marcas de Furia de Yig)"
+    },
+    "sha256": "9876b0fcba512e6e8cc2e279c2b24dcbae60f7da1a3ac34b059a312f43540f75",
+    "expected": 114,
+    "title": "La Era olvidada",
+    "tail": [
+      "8R383",
+      "8R500"
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "narrador": {
+    "name": "Narrador",
+    "voice_id": "JcJRGEaCZ99eSUFpgiZ3"
+  },
+  "ichtaca": {
+    "name": "Ichtaca",
+    "voice_id": "A8NLNx95JuEW5chhNAvl"
+  },
+  "alejandro": {
+    "name": "Alejandro Vela",
+    "voice_id": "tuhFIkIjJCpcMn6Pqf8h"
+  },
+  "harlan": {
+    "name": "Harlan Earnstone",
+    "voice_id": "veArvYUC1vBgu3jxFwza"
+  },
+  "enfermera": {
+    "name": "Enfermera del Hospital Santa María",
+    "voice_id": "TVIZ2eah0n5TCJpXkJHN"
+  },
+  "guerrero_eztli": {
+    "name": "Bruno — Autoridad serena",
+    "voice_id": "0xoAF4BsD4Tn6dnURDK5"
+  },
+  "drew": {
+    "name": "Víctor — Cercano y socarrón",
+    "voice_id": "AGiX0OI87LMgjLap9apP"
+  },
+  "agentes": {
+    "name": "Bruno — Autoridad serena",
+    "voice_id": "0xoAF4BsD4Tn6dnURDK5"
+  },
+  "detenido": {
+    "name": "Ramón — Áspero y desgastado",
+    "voice_id": "0o4orQE1hxq79pLqyrAa"
+  },
+  "henry": {
+    "name": "Ernesto — Cortés y calculador",
+    "voice_id": "2pVzR8LWTFP2m2TGuwTK"
+  },
+  "maria": {
+    "name": "Victoria — Elegante y sofisticada",
+    "voice_id": "5infwXhRSTwPaFCzOHli"
+  },
+  "padma": {
+    "name": "Valeria — Magnética y enigmática",
+    "voice_id": "87KyRnmHVIeSvZIJW7Zj"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model_id": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.75,
+  "language": "auto",
+  "output_format": "mp3_44100_128",
+  "usePauseTag": true
+}

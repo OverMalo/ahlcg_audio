@@ -1,0 +1,3735 @@
+{
+  "campaignId": "la_era_olvidada",
+  "tipo": "actos_planes",
+  "items": [
+    {
+      "bloque": 1,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap1_acto_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_acto_1a",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: Explorando la selva"
+        }
+      ],
+      "sourceText": "Hoy salís de vuestro campamento para encontrar las ruinas que busca Alejandro. Si es que existen, claro está…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Hoy salís de vuestro campamento para encontrar las ruinas que busca Alejandro. Si es que existen, claro está…"
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap1_acto_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_acto_1b",
+          "campo": "audio",
+          "etiqueta": "Acto 1b: Los nativos"
+        }
+      ],
+      "sourceText": "Mientras exploráis la espesa jungla, de pronto os veis frente a varios nativos. A primera vista, parecen guerreros de una ciudad-estado azteca; puede que incluso la que buscáis. Pero ¿cómo podrían haber sobrevivido sin ser descubiertos durante tanto tiempo?\nIncluso con las notas de Alejandro, apenas lográis traducir lo que dicen los guerreros, pero os están llamando \"intrusos\" y rogándoos que os marchéis de la jungla de inmediato. Intentáis explicarles que estáis buscando a los \"eztli\", lo que provoca murmullos y que hablen entre ellos. Por fin, uno se dirige a vosotros en un español muy rudimentario: -Ichtaca sabrá qué hacer con vosotros, intrusos. -Toca una decorada ocarina de arcilla y produce una estridente nota que resuena por la jungla. Los guerreros se marchan tan repentinamente como llegaron.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Mientras exploráis la espesa jungla, de pronto os veis frente a varios nativos. A primera vista, parecen guerreros de una ciudad-estado azteca; puede que incluso la que buscáis. Pero ¿cómo podrían haber sobrevivido sin ser descubiertos durante tanto tiempo?\nIncluso con las notas de Alejandro, apenas lográis traducir lo que dicen los guerreros, pero os están llamando intrusos y rogándoos que os marchéis de la jungla de inmediato. Intentáis explicarles que estáis buscando a los eztli, lo que provoca murmullos y que hablen entre ellos. Por fin, uno se dirige a vosotros en un español muy rudimentario:"
+        },
+        {
+          "id": 2,
+          "speaker": "guerrero_eztli",
+          "text": "Ichtaca sabrá qué hacer con vosotros, intrusos."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Toca una decorada ocarina de arcilla y produce una estridente nota que resuena por la jungla. Los guerreros se marchan tan repentinamente como llegaron."
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap1_acto_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_acto_2a",
+          "campo": "audio",
+          "etiqueta": "Acto 2a: La cazadora de los eztli"
+        }
+      ],
+      "sourceText": "-No me fío de ellos -dice Alejandro en cuanto los nativos se han alejado lo suficiente-. Quieren matarnos, no ayudarnos. Si queréis creer que la tal \"Ichtaca\" va a ayudarnos a encontrar las ruinas, vosotros mismos. Pero yo me niego a seguirla adonde nos lleve.\nNotáis incomodidad y confusión en la voz de Alejandro. Podéis intentar hablar con Ichtaca, o podéis seguir el consejo de Alejandro y abriros paso combatiendo hasta las ruinas que buscáis.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "alejandro",
+          "text": "No me fío de ellos."
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Dice Alejandro en cuanto los nativos se han alejado lo suficiente."
+        },
+        {
+          "id": 3,
+          "speaker": "alejandro",
+          "text": "Quieren matarnos, no ayudarnos. Si queréis creer que la tal Ichtaca va a ayudarnos a encontrar las ruinas, vosotros mismos. Pero yo me niego a seguirla adonde nos lleve."
+        },
+        {
+          "id": 4,
+          "speaker": "narrador",
+          "text": "Notáis incomodidad y confusión en la voz de Alejandro. Podéis intentar hablar con Ichtaca, o podéis seguir el consejo de Alejandro y abriros paso combatiendo hasta las ruinas que buscáis."
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap1_acto_2b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_acto_2b",
+          "campo": "segments[0].src",
+          "etiqueta": "Acto 2b: La respuesta de Ichtaca",
+          "tituloSegmento": "Si Ichtaca tiene 1 pista por investigador sobre ella:"
+        }
+      ],
+      "sourceText": "-Qué interesante. No habéis venido sólo a derramar sangre -dice Ichtaca con cierto tono de asombro en su voz, y os sorprende oír que habla vuestro idioma perfectamente.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "ichtaca",
+          "text": "Qué interesante. No habéis venido sólo a derramar sangre."
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Dice Ichtaca con cierto tono de asombro en su voz, y os sorprende oír que habla vuestro idioma perfectamente."
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap1_acto_2b_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_acto_2b",
+          "campo": "segments[1].src",
+          "etiqueta": "Acto 2b: La respuesta de Ichtaca",
+          "tituloSegmento": "Si Ichtaca ha sido derrotada:"
+        }
+      ],
+      "sourceText": "-¡Necios! -os grita Ichtaca con voz dolorida-. No entendéis las fuerzas con las que estáis jugando. Si de verdad queréis morir, encontraréis el templo al otro lado del río, hacia el sur.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "ichtaca",
+          "text": "¡Necios!"
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Os grita Ichtaca con voz dolorida."
+        },
+        {
+          "id": 3,
+          "speaker": "ichtaca",
+          "text": "No entendéis las fuerzas con las que estáis jugando. Si de verdad queréis morir, encontraréis el templo al otro lado del río, hacia el sur."
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap1_acto_3a_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_acto_3a_1",
+          "campo": "audio",
+          "etiqueta": "Acto 3a: La búsqueda de las ruinas"
+        }
+      ],
+      "sourceText": "-Si no puedo disuadiros, que así sea. Seguidme y os llevaré hasta el lugar que buscáis. Pero escuchad mi advertencia: perturbad las ruinas bajo vuestra cuenta y riesgo. Si han permanecido ocultas, es por un buen motivo.\nReceloso, Alejandro se mantiene a una distancia segura de Ichtaca mientras ésta os muestra el camino.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "ichtaca",
+          "text": "Si no puedo disuadiros, que así sea. Seguidme y os llevaré hasta el lugar que buscáis. Pero escuchad mi advertencia: perturbad las ruinas bajo vuestra cuenta y riesgo. Si han permanecido ocultas, es por un buen motivo."
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Receloso, Alejandro se mantiene a una distancia segura de Ichtaca mientras ésta os muestra el camino."
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap1_acto_3a_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_acto_3a_2",
+          "campo": "audio",
+          "etiqueta": "Acto 3a: Las ruinas protegidas"
+        }
+      ],
+      "sourceText": "Ichtaca se marcha rápidamente, y Alejandro os pone la mano en el hombro: -Gracias por seguir mi consejo -os dice con alivio-. Ahora que se ha ido, yo me encargaré de guiaros. Sé a qué río se refería. Venid, ¡Seguidme!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ichtaca se marcha rápidamente, y Alejandro os pone la mano en el hombro:"
+        },
+        {
+          "id": 2,
+          "speaker": "alejandro",
+          "text": "Gracias por seguir mi consejo."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Os dice con alivio."
+        },
+        {
+          "id": 4,
+          "speaker": "alejandro",
+          "text": "Ahora que se ha ido, yo me encargaré de guiaros. Sé a qué río se refería. Venid, ¡Seguidme!"
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 8,
+      "output": "audios/cap1/campaign/era/cap1_acto_3b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_acto_3b_1",
+          "campo": "audio",
+          "etiqueta": "Acto 3b: Un descubrimiento irrepetible"
+        }
+      ],
+      "sourceText": "Lo que habéis descubierto sobrepasa vuestras expectativas más locas. Pese a los años que supuestamente tienen, las ruinas parecen haberse conservado en el tiempo. Varios aspectos de su arquitectura son extrañamente futuristas. Os ponéis a investigar de inmediato.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Lo que habéis descubierto sobrepasa vuestras expectativas más locas. Pese a los años que supuestamente tienen, las ruinas parecen haberse conservado en el tiempo. Varios aspectos de su arquitectura son extrañamente futuristas. Os ponéis a investigar de inmediato."
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 9,
+      "output": "audios/cap1/campaign/era/cap1_plan_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_plan_1a",
+          "campo": "audio",
+          "etiqueta": "Plan 1a: Expedición en tierra salvaje"
+        }
+      ],
+      "sourceText": "Vuestra expedición se ha aventurado en las profundidades de las selvas del sur de México en busca de una ciudad-estado azteca olvidada. ¿Qué encontraréis cuando os adentréis aún más en la salvaje jungla?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Vuestra expedición se ha aventurado en las profundidades de las selvas del sur de México en busca de una ciudad-estado azteca olvidada. ¿Qué encontraréis cuando os adentréis aún más en la salvaje jungla?"
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 10,
+      "output": "audios/cap1/campaign/era/cap1_plan_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_plan_1b",
+          "campo": "audio",
+          "etiqueta": "Plan 1b: ¡Las serpientes atacan!"
+        }
+      ],
+      "sourceText": "Tras horas de exploración e infructuosos intentos de cartografiar esta zona virgen, estáis convencidos de que algo vigila vuestros avances y acecha cada movimiento que hacéis. Las siluetas de enormes criaturas serpentinas se deslizan por la maleza a vuestro alrededor. Intentáis retroceder, pero las criaturas os tienen completamente rodeados y oís cómo sisean desde todos lados. De pronto, varias siluetas surgen de entre la vegetación: criaturas de tamaño humano con cuerpo de serpiente y brazos que blanden lanzas y cuchillos serrados. Las criaturas son salvajes y os atacan con fiereza. Lográis huir de algún modo y poneros a salvo, pero la sensación de que os observan persiste. Aunque sobrevivís al encuentro, os veis enfrentados a una dura realidad: este lugar alberga criaturas que se escapan a vuestra comprensión.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Tras horas de exploración e infructuosos intentos de cartografiar esta zona virgen, estáis convencidos de que algo vigila vuestros avances y acecha cada movimiento que hacéis. Las siluetas de enormes criaturas serpentinas se deslizan por la maleza a vuestro alrededor. Intentáis retroceder, pero las criaturas os tienen completamente rodeados y oís cómo sisean desde todos lados. De pronto, varias siluetas surgen de entre la vegetación: criaturas de tamaño humano con cuerpo de serpiente y brazos que blanden lanzas y cuchillos serrados. Las criaturas son salvajes y os atacan con fiereza. Lográis huir de algún modo y poneros a salvo, pero la sensación de que os observan persiste. Aunque sobrevivís al encuentro, os veis enfrentados a una dura realidad: este lugar alberga criaturas que se escapan a vuestra comprensión."
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 11,
+      "output": "audios/cap1/campaign/era/cap1_plan_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_plan_2a",
+          "campo": "audio",
+          "etiqueta": "Plan 2a: Intrusos"
+        }
+      ],
+      "sourceText": "Lo que había sido emoción se ha convertido en temor. Este lugar es mucho más letal de lo que podrías haber imaginado. Es como si la propia jungla quisiera que os marchaseis.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Lo que había sido emoción se ha convertido en temor. Este lugar es mucho más letal de lo que podrías haber imaginado. Es como si la propia jungla quisiera que os marchaseis."
+        }
+      ]
+    },
+    {
+      "bloque": 1,
+      "pista": 12,
+      "output": "audios/cap1/campaign/era/cap1_plan_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_1_plan_2b",
+          "campo": "audio",
+          "etiqueta": "Plan 2b: Deambular interminable"
+        }
+      ],
+      "sourceText": "Os encontráis en un bucle sin fin, recorriendo el mismo camino por la jungla una y otra vez. Da igual en qué dirección caminéis, porque el resultado es el mismo. Han pasado horas, puede que días. Entretanto, oís el siseo de las criaturas serpiente desde los árboles, burlándose de vosotros desde lejos. Sin comida y agotados por la falta de sueño, os desplomáis apoyados sobre un árbol medio podrido. La visión se os vuelve borrosa.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Os encontráis en un bucle sin fin, recorriendo el mismo camino por la jungla una y otra vez. Da igual en qué dirección caminéis, porque el resultado es el mismo. Han pasado horas, puede que días. Entretanto, oís el siseo de las criaturas serpiente desde los árboles, burlándose de vosotros desde lejos. Sin comida y agotados por la falta de sueño, os desplomáis apoyados sobre un árbol medio podrido. La visión se os vuelve borrosa."
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap2_acto_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_acto_1a",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: En las ruinas"
+        }
+      ],
+      "sourceText": "Después de vuestro infernal trayecto por la jungla, la silenciosa soledad de las ruinas del templo hace crecer la paranoia en vuestras mentes. Ojos de serpiente os miran con malicia desde la oscuridad. Cada gota de agua y piedrecita que cae os hace volveros en busca de algún peligro… Pero el peligro real aún no ha llegado.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Después de vuestro infernal trayecto por la jungla, la silenciosa soledad de las ruinas del templo hace crecer la paranoia en vuestras mentes. Ojos de serpiente os miran con malicia desde la oscuridad. Cada gota de agua y piedrecita que cae os hace volveros en busca de algún peligro… Pero el peligro real aún no ha llegado."
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap2_acto_1b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_acto_1b",
+          "campo": "segments[0].src",
+          "etiqueta": "Acto 1b: Corredores ocultos",
+          "tituloSegmento": "Inicio"
+        }
+      ],
+      "sourceText": "Las ruinas son mucho mayores incluso de lo que esperaba Alejandro. Los grabados de las paredes y los jeroglíficos tallados en los altares de piedra sugieren la existencia de una cámara central subterránea. Puede que haya un pasadizo oculto que os lleve hasta esa cámara: el corazón de las ruinas del templo.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las ruinas son mucho mayores incluso de lo que esperaba Alejandro. Los grabados de las paredes y los jeroglíficos tallados en los altares de piedra sugieren la existencia de una cámara central subterránea. Puede que haya un pasadizo oculto que os lleve hasta esa cámara: el corazón de las ruinas del templo."
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap2_acto_1b_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_acto_1b",
+          "campo": "segments[1].src",
+          "etiqueta": "Acto 1b: Corredores ocultos",
+          "tituloSegmento": "Continuación"
+        }
+      ],
+      "sourceText": "Cuando pasáis junto a los extraños símbolos de las paredes, las ruinas parecen quejarse y crujir como protesta, y los grabados brillan de forma siniestra. Los años de deterioro han ido desdibujando el diseño de los símbolos, y las piedras cercanas supuran un pus viscoso. Si tuvierais alguna forma de restaurar estos símbolos…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cuando pasáis junto a los extraños símbolos de las paredes, las ruinas parecen quejarse y crujir como protesta, y los grabados brillan de forma siniestra. Los años de deterioro han ido desdibujando el diseño de los símbolos, y las piedras cercanas supuran un pus viscoso. Si tuvierais alguna forma de restaurar estos símbolos…"
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap2_acto_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_acto_2a",
+          "campo": "audio",
+          "etiqueta": "Acto 2a: Magia y ciencia"
+        }
+      ],
+      "sourceText": "Lo que sea que haya dentro de esta cámara central debe de ser muy importante, porque se ha puesto mucho cuidado en esconder su ubicación.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Lo que sea que haya dentro de esta cámara central debe de ser muy importante, porque se ha puesto mucho cuidado en esconder su ubicación."
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap2_acto_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_acto_2b",
+          "campo": "audio",
+          "etiqueta": "Acto 2b: La reliquia"
+        }
+      ],
+      "sourceText": "El poder de la reliquia hace que emita un zumbido y lata en vuestras manos. La energía del artefacto recorre los pasadizos de las ruinas, y la estructura del templo cambia.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El poder de la reliquia hace que emita un zumbido y lata en vuestras manos. La energía del artefacto recorre los pasadizos de las ruinas, y la estructura del templo cambia."
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap2_acto_3a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_acto_3a",
+          "campo": "audio",
+          "etiqueta": "Acto 3a: Huida de las ruinas"
+        }
+      ],
+      "sourceText": "Un poder tremendo está haciendo que las ruinas se estremezcan. Teméis que la estructura pueda venirse abajo si esto sigue así. ¡Debéis escapar con la reliquia!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Un poder tremendo está haciendo que las ruinas se estremezcan. Teméis que la estructura pueda venirse abajo si esto sigue así. ¡Debéis escapar con la reliquia!"
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap2_acto_3b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_acto_3b",
+          "campo": "segments[0].src",
+          "etiqueta": "Acto 3b: Evitar la perdición",
+          "tituloSegmento": "Inicio"
+        }
+      ],
+      "sourceText": "En cuanto cruzáis el umbral de la entrada, algo empieza a cambiar en el interior del templo…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "En cuanto cruzáis el umbral de la entrada, algo empieza a cambiar en el interior del templo…"
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 8,
+      "output": "audios/cap1/campaign/era/cap2_acto_3b_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_acto_3b",
+          "campo": "segments[1].src",
+          "etiqueta": "Acto 3b: Evitar la perdición",
+          "tituloSegmento": "Si un investigador desistió con la Reliquia de las eras bajo su control:"
+        }
+      ],
+      "sourceText": "El suelo del templo deja de temblar, y el sordo zumbido de las paredes se acalla. Sin la reliquia en su cámara, las ruinas parecen haber vuelto a su letargo. Seguís sin tener ni idea acerca de qué es el objeto o cuál es su propósito, pero no os atrevéis a demoraros aquí ni un minuto más para averiguarlo.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El suelo del templo deja de temblar, y el sordo zumbido de las paredes se acalla. Sin la reliquia en su cámara, las ruinas parecen haber vuelto a su letargo. Seguís sin tener ni idea acerca de qué es el objeto o cuál es su propósito, pero no os atrevéis a demoraros aquí ni un minuto más para averiguarlo."
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 9,
+      "output": "audios/cap1/campaign/era/cap2_acto_3b_3.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_acto_3b",
+          "campo": "segments[2].src",
+          "etiqueta": "Acto 3b: Evitar la perdición",
+          "tituloSegmento": "Si no es así:"
+        }
+      ],
+      "sourceText": "Durante un instante, el templo sigue estremeciéndose, y su arquitectura se retuerce y deforma extrañamente. Después, como complacido por volver a estar entero, vuelve a su estado de letargo.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Durante un instante, el templo sigue estremeciéndose, y su arquitectura se retuerce y deforma extrañamente. Después, como complacido por volver a estar entero, vuelve a su estado de letargo."
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 10,
+      "output": "audios/cap1/campaign/era/cap2_plan_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_plan_1a",
+          "campo": "audio",
+          "etiqueta": "Plan 1a: Algo se agita…"
+        }
+      ],
+      "sourceText": "Pese a las advertencias de Ichtaca, habéis entrado en las ruinas del templo en busca de conocimiento y artefactos antiguos.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Pese a las advertencias de Ichtaca, habéis entrado en las ruinas del templo en busca de conocimiento y artefactos antiguos."
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 11,
+      "output": "audios/cap1/campaign/era/cap2_plan_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_plan_1b",
+          "campo": "audio",
+          "etiqueta": "Plan 1b: Las ruinas despiertan"
+        }
+      ],
+      "sourceText": "En ese momento, un sonido hace vibrar las paredes del templo, como un sordo zumbido similar al de un generador. Las teas de las paredes y del techo titilan y empiezan a brillar. Es como si el templo estuviera vivo y sintiera vuestra presencia. Las extrañas estatuas y grabados que habéis visto, junto con el tenue resplandor y el poder que recorren las paredes, dejan claro que este templo no es de origen azteca. De hecho, parece ser de una civilización aún más antigua. Os sentís como intrusos en un mundo que no lográis empezar a entender. Como si confirmara vuestros peores miedos, un sonoro siseo y un cascabeleo resuena por el templo. Sea lo que sea lo que habéis despertado, no se alegra de veros.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "En ese momento, un sonido hace vibrar las paredes del templo, como un sordo zumbido similar al de un generador. Las teas de las paredes y del techo titilan y empiezan a brillar. Es como si el templo estuviera vivo y sintiera vuestra presencia. Las extrañas estatuas y grabados que habéis visto, junto con el tenue resplandor y el poder que recorren las paredes, dejan claro que este templo no es de origen azteca. De hecho, parece ser de una civilización aún más antigua. Os sentís como intrusos en un mundo que no lográis empezar a entender. Como si confirmara vuestros peores miedos, un sonoro siseo y un cascabeleo resuena por el templo. Sea lo que sea lo que habéis despertado, no se alegra de veros."
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 12,
+      "output": "audios/cap1/campaign/era/cap2_plan_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_plan_2a",
+          "campo": "audio",
+          "etiqueta": "Plan 2a: El guardián del templo"
+        }
+      ],
+      "sourceText": "La criatura serpiente surge entre las sombras con una velocidad aterradora. Está cubierta de plumas doradas y blande una lanza a juego, cuya punta parece tan afilada como si fuera nueva. El cascabel que hay al final de la cola de la criatura produce un ruido estruendoso mientras la criatura os da caza por las ruinas.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La criatura serpiente surge entre las sombras con una velocidad aterradora. Está cubierta de plumas doradas y blande una lanza a juego, cuya punta parece tan afilada como si fuera nueva. El cascabel que hay al final de la cola de la criatura produce un ruido estruendoso mientras la criatura os da caza por las ruinas."
+        }
+      ]
+    },
+    {
+      "bloque": 2,
+      "pista": 13,
+      "output": "audios/cap1/campaign/era/cap2_plan_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_2_plan_2b",
+          "campo": "audio",
+          "etiqueta": "Plan 2b: Ruina catastrófica"
+        }
+      ],
+      "sourceText": "Las ruinas se quejan y tiemblan de ira. No os quieren aquí. Las paredes y techos se mueven de forma errática, taponando corredores y tratando de evitar vuestra huida. Las teas que hay en la piedra brillan con un vivo tono rojizo. Un siniestro siseo os sigue por todo el templo. De pronto sois conscientes de que no vais a salir con vida de este lugar…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las ruinas se quejan y tiemblan de ira. No os quieren aquí. Las paredes y techos se mueven de forma errática, taponando corredores y tratando de evitar vuestra huida. Las teas que hay en la piedra brillan con un vivo tono rojizo. Un siniestro siseo os sigue por todo el templo. De pronto sois conscientes de que no vais a salir con vida de este lugar…"
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap3_acto_1a_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_1a_1",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: ¡La reliquia ha desaparecido!"
+        }
+      ],
+      "sourceText": "La última vez que se vio la reliquia eztli, estaba en su vitrina de la exposición eztli en el museo Miskatonic. Ichtaca teme que la reliquia podría emplearse para propósitos terribles si acaba en malas manos. ¡Debéis recuperarla!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La última vez que se vio la reliquia eztli, estaba en su vitrina de la exposición eztli en el museo Miskatonic. Ichtaca teme que la reliquia podría emplearse para propósitos terribles si acaba en malas manos. ¡Debéis recuperarla!"
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap3_acto_1a_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_1a_2",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: ¡Harlan está en peligro!"
+        }
+      ],
+      "sourceText": "Harlan tiene la custodia de la reliquia, pero cree que lo están siguiendo. La última vez que supiste de él, estaba en su despacho de la universidad.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Harlan tiene la custodia de la reliquia, pero cree que lo están siguiendo. La última vez que supiste de él, estaba en su despacho de la universidad."
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap3_acto_2a_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2a_1",
+          "campo": "audio",
+          "etiqueta": "Acto 2a: En la exposición"
+        }
+      ],
+      "sourceText": "Uno de los guardias de seguridad del museo, un hombre llamado Drew Walker, os reconoce de vuestro trabajo anterior con Alejandro y el Dr. Horowitz: -Miren, se supone que no debo permitir que entre nadie en la exposición… Pero la bofia no tiene ni idea sobre estas historias -dice mientras se hace a un lado y os deja pasar-. Si alguien les pregunta, se han colado mientras le estaba cambiando el agua al canario, ¿entendido? Y ándense con ojo.",
+      "ajustes": [
+        [
+          "Dr. Horowitz",
+          "doctor Horowitz"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Uno de los guardias de seguridad del museo, un hombre llamado Drew Walker, os reconoce de vuestro trabajo anterior con Alejandro y el doctor Horowitz:"
+        },
+        {
+          "id": 2,
+          "speaker": "drew",
+          "text": "Miren, se supone que no debo permitir que entre nadie en la exposición… Pero la bofia no tiene ni idea sobre estas historias."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Dice mientras se hace a un lado y os deja pasar."
+        },
+        {
+          "id": 4,
+          "speaker": "drew",
+          "text": "Si alguien les pregunta, se han colado mientras le estaba cambiando el agua al canario, ¿entendido? Y ándense con ojo."
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap3_acto_2b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2b_1",
+          "campo": "audio",
+          "etiqueta": "Acto 2b: La ubicación de la reliquia"
+        }
+      ],
+      "sourceText": "Registráis la exposición en la que iba a exhibirse la reliquia, buscando alguna pista que os indique adónde podrían habérsela llevado. Aunque no encontráis nada concreto, sí que veis varias marcas hechas por zapatos de hombre en el suelo que hay cerca de la entrada. Le preguntáis a Drew que quién fueron los últimos en ver la exposición después de que se fuera Alejandro: -Unos tipos trajeados, de los del gobierno -contesta-. El Sr. Walsted, el conservador, les dio autorización para ver la exposición.\nNo es una prueba firme sobre la ubicación de la reliquia, pero no deja de ser una pista, y ojalá sea una que os lleve en la dirección correcta.",
+      "ajustes": [
+        [
+          "Sr. Walsted",
+          "señor Walsted"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Registráis la exposición en la que iba a exhibirse la reliquia, buscando alguna pista que os indique adónde podrían habérsela llevado. Aunque no encontráis nada concreto, sí que veis varias marcas hechas por zapatos de hombre en el suelo que hay cerca de la entrada. Le preguntáis a Drew que quién fueron los últimos en ver la exposición después de que se fuera Alejandro:"
+        },
+        {
+          "id": 2,
+          "speaker": "drew",
+          "text": "Unos tipos trajeados, de los del gobierno."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Contesta."
+        },
+        {
+          "id": 4,
+          "speaker": "drew",
+          "text": "El señor Walsted, el conservador, les dio autorización para ver la exposición."
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "No es una prueba firme sobre la ubicación de la reliquia, pero no deja de ser una pista, y ojalá sea una que os lleve en la dirección correcta."
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap3_acto_2b_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2b_2",
+          "campo": "audio",
+          "etiqueta": "Acto 2b: El plan de la Hermandad"
+        }
+      ],
+      "sourceText": "Registráis la exposición en la que iba a exhibirse la reliquia, buscando alguna pista que os indique adónde podrían habérsela llevado. Mientras buscáis, veis una sombra que pasa por la pared. Desaparece rápidamente de vuestra vista, y unos pesados pasos resuenan por las salas que hay más allá de la galería. ¿Podría ser que el culpable siga aquí?\nEmprendéis la persecución, pero la figura encapuchada os lleva ventaja y escapa rápidamente del museo. Al menos ahora tenéis un rastro que seguir, y no pararéis hasta que la reliquia vuelva a ser vuestra.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Registráis la exposición en la que iba a exhibirse la reliquia, buscando alguna pista que os indique adónde podrían habérsela llevado. Mientras buscáis, veis una sombra que pasa por la pared. Desaparece rápidamente de vuestra vista, y unos pesados pasos resuenan por las salas que hay más allá de la galería. ¿Podría ser que el culpable siga aquí?\nEmprendéis la persecución, pero la figura encapuchada os lleva ventaja y escapa rápidamente del museo. Al menos ahora tenéis un rastro que seguir, y no pararéis hasta que la reliquia vuelva a ser vuestra."
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap3_acto_2a_3.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2a_3",
+          "campo": "audio",
+          "etiqueta": "Acto 2a: La maldición de Harlan"
+        }
+      ],
+      "sourceText": "No hay ni rastro de Harlan en su despacho, pero uno de sus ayudantes del edificio de administración os informa de que se ha tomado el día libre y se ha ido a su casa, en el Barrio Este.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "No hay ni rastro de Harlan en su despacho, pero uno de sus ayudantes del edificio de administración os informa de que se ha tomado el día libre y se ha ido a su casa, en el Barrio Este."
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap3_acto_2b_3.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2b_3",
+          "campo": "audio",
+          "etiqueta": "Acto 2b: Custodia"
+        }
+      ],
+      "sourceText": "Harlan sale por fin de su aturdimiento y vuelve a ser el de siempre. Os dice que lo asaltaron varias personas con túnicas marrones que le preguntaron dónde había escondido la reliquia. Usaron una especie de hipnotismo para sacarle información por la fuerza. No tuvo más elección que decirles la verdad: había llevado la reliquia a la tienda de curiosidades y se la había dado a uno de sus colegas. Si os dais prisa, ¡quizá podáis encontrar la reliquia antes de que lo hagan los de las túnicas marrones!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Harlan sale por fin de su aturdimiento y vuelve a ser el de siempre. Os dice que lo asaltaron varias personas con túnicas marrones que le preguntaron dónde había escondido la reliquia. Usaron una especie de hipnotismo para sacarle información por la fuerza. No tuvo más elección que decirles la verdad: había llevado la reliquia a la tienda de curiosidades y se la había dado a uno de sus colegas. Si os dais prisa, ¡quizá podáis encontrar la reliquia antes de que lo hagan los de las túnicas marrones!"
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 8,
+      "output": "audios/cap1/campaign/era/cap3_acto_3a_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3a_1",
+          "campo": "audio",
+          "etiqueta": "Acto 3a: Encontrar la reliquia"
+        }
+      ],
+      "sourceText": "Creéis haber descubierto el paradero de la reliquia. Ahora debéis registrar este lugar de arriba abajo para encontrarla.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Creéis haber descubierto el paradero de la reliquia. Ahora debéis registrar este lugar de arriba abajo para encontrarla."
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 9,
+      "output": "audios/cap1/campaign/era/cap3_acto_3a_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3a_2",
+          "campo": "audio",
+          "etiqueta": "Acto 3a: Recuperar la reliquia"
+        }
+      ],
+      "sourceText": "Habéis descubierto quién lleva la reliquia. ¡Ahora debéis quitársela, cueste lo que cueste!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Habéis descubierto quién lleva la reliquia. ¡Ahora debéis quitársela, cueste lo que cueste!"
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 10,
+      "output": "audios/cap1/campaign/era/cap3_acto_3b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3b",
+          "campo": "segments[0].src",
+          "etiqueta": "Acto 3b: La reliquia ha sido recuperada",
+          "tituloSegmento": "Si la Reliquia de las eras estaba vinculada a un Sectario de la Hermandad:"
+        }
+      ],
+      "sourceText": "Cuando la persona de la túnica se desploma, la reliquia se le cae con estrépito de la capa, y rueda por el suelo hasta pararse poco después. Late con un extraño brillo, como si supiera que la buscan.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cuando la persona de la túnica se desploma, la reliquia se le cae con estrépito de la capa, y rueda por el suelo hasta pararse poco después. Late con un extraño brillo, como si supiera que la buscan."
+        }
+      ]
+    },
+    {
+      "bloque": 3,
+      "pista": 11,
+      "output": "audios/cap1/campaign/era/cap3_acto_3b_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3b",
+          "campo": "segments[1].src",
+          "etiqueta": "Acto 3b: La reliquia ha sido recuperada",
+          "tituloSegmento": "Si la Reliquia de las eras estaba vinculada a Harlan Earnstone:"
+        }
+      ],
+      "sourceText": "Harlan sale de su aturdimiento y se desploma en el suelo, agarrándose la cabeza por el dolor: -¿Qué estaba…? -empieza a decir antes de que se le abran los ojos de par en par al darse cuenta de lo que ha hecho. Se saca la reliquia del abrigo y os la ofrece-. ¡Lleváosla! Estará más segura que conmigo.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Harlan sale de su aturdimiento y se desploma en el suelo, agarrándose la cabeza por el dolor:"
+        },
+        {
+          "id": 2,
+          "speaker": "harlan",
+          "text": "¿Qué estaba…?"
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Empieza a decir antes de que se le abran los ojos de par en par al darse cuenta de lo que ha hecho. Se saca la reliquia del abrigo y os la ofrece."
+        },
+        {
+          "id": 4,
+          "speaker": "harlan",
+          "text": "¡Lleváosla! Estará más segura que conmigo."
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap3_acto_1c_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_1c_1",
+          "campo": "audio",
+          "etiqueta": "Acto 1c: La búsqueda de Alejandro"
+        }
+      ],
+      "sourceText": "Habéis decidido buscar a Alejandro por vuestra cuenta, pues creéis que tendréis más posibilidades de encontrarlo si no involucráis a la policía. Su hotel está en el Barrio Este, así que comenzáis la búsqueda allí.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Habéis decidido buscar a Alejandro por vuestra cuenta, pues creéis que tendréis más posibilidades de encontrarlo si no involucráis a la policía. Su hotel está en el Barrio Este, así que comenzáis la búsqueda allí."
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap3_acto_1c_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_1c_2",
+          "campo": "audio",
+          "etiqueta": "Acto 1c: Personas desaparecidas"
+        }
+      ],
+      "sourceText": "Sospecháis que ha pasado algo malo, así que decidís acudir a la policía para pedirles su ayuda para buscar a Alejandro.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Sospecháis que ha pasado algo malo, así que decidís acudir a la policía para pedirles su ayuda para buscar a Alejandro."
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap3_acto_2c_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2c_1",
+          "campo": "audio",
+          "etiqueta": "Acto 2c: En la comisaría"
+        }
+      ],
+      "sourceText": "Puede que, en teoría, la comisaría esté abierta al público, pero lograr que las autoridades competentes escuchen vuestra historia precisa de más habilidad de lo que imaginabais.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Puede que, en teoría, la comisaría esté abierta al público, pero lograr que las autoridades competentes escuchen vuestra historia precisa de más habilidad de lo que imaginabais."
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap3_acto_2d_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2d_1",
+          "campo": "audio",
+          "etiqueta": "Acto 2d: En las garras sombrías"
+        }
+      ],
+      "sourceText": "Ninguno de los agentes de la policía ha visto a Alejandro, y no parecen interesados en ayudaros a encontrarlo.\n-Sólo han pasado un par de días. Ya aparecerá -dicen. Os dan excusas para no tener que rellenar una denuncia. Por fin, justo cuando estáis a punto de marcharos presa de la frustración, un sin techo que estaba allí detenido por desorden público agarra a uno de vosotros del codo y balbucea. -¡Yo lo vi! Al hombre que describís, lo vi en el cielo, iba en sus garras… -describe una criatura alada sin rostro mientras los agentes cercanos se ríen y ponen cara de circunstancias. El hombre está claramente borracho… pero ¿podría ser que diga la verdad?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ninguno de los agentes de la policía ha visto a Alejandro, y no parecen interesados en ayudaros a encontrarlo."
+        },
+        {
+          "id": 2,
+          "speaker": "agentes",
+          "text": "Sólo han pasado un par de días. Ya aparecerá."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Dicen. Os dan excusas para no tener que rellenar una denuncia. Por fin, justo cuando estáis a punto de marcharos presa de la frustración, un sin techo que estaba allí detenido por desorden público agarra a uno de vosotros del codo y balbucea."
+        },
+        {
+          "id": 4,
+          "speaker": "detenido",
+          "text": "¡Yo lo vi! Al hombre que describís, lo vi en el cielo, iba en sus garras…"
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "Describe una criatura alada sin rostro mientras los agentes cercanos se ríen y ponen cara de circunstancias. El hombre está claramente borracho… pero ¿podría ser que diga la verdad?"
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap3_acto_2c_3.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2c_3",
+          "campo": "audio",
+          "etiqueta": "Acto 2c: Amigos influyentes"
+        }
+      ],
+      "sourceText": "No podéis entrar en la habitación de hotel de Alejandro, así que decidís interrogar a varios de los ocupantes de las habitaciones vecinas. Uno de ellos os informa de que Alejandro se veía a menudo con un conocido suyo, un funcionario del gobierno llamado Henry Deveau. Suelen quedar por la noche en el Restaurante de Velma. ¿Quizás deberíais ir a ver a Henry?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "No podéis entrar en la habitación de hotel de Alejandro, así que decidís interrogar a varios de los ocupantes de las habitaciones vecinas. Uno de ellos os informa de que Alejandro se veía a menudo con un conocido suyo, un funcionario del gobierno llamado Henry Deveau. Suelen quedar por la noche en el Restaurante de Velma. ¿Quizás deberíais ir a ver a Henry?"
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap3_acto_2d_3.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2d_3",
+          "campo": "audio",
+          "etiqueta": "Acto 2d: La información de Henry"
+        }
+      ],
+      "sourceText": "Henry mira nervioso a su alrededor y luego se inclina para hablar a media voz: -Está bien, escuchen. Trabajo en el centro como ayudante en la oficina de Urbanismo. Mi jefe es un poco raro. Callado, con grandes ideas, y le gusta encerrarse en su despacho durante horas -os cuenta mientras se frota las manos con nerviosismo-. No sé qué razón podría haber para que Alejandro y él estuvieran en la misma sala sin que yo lo supiera, pero lo última vez que vi Alejandro, fue así: iba por el pasillo con mi jefe, flanqueados por un par de tipos de aspecto amenazador y vestidos con trajes negros.\nSe levanta y se pone el abrigo, dejando un par de monedas de veinticinco en la mesa: -Yo no les he contado nada -recalca antes de marcharse.",
+      "ajustes": [
+        [
+          "lo última vez que vi Alejandro",
+          "la última vez que vi a Alejandro"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Henry mira nervioso a su alrededor y luego se inclina para hablar a media voz:"
+        },
+        {
+          "id": 2,
+          "speaker": "henry",
+          "text": "Está bien, escuchen. Trabajo en el centro como ayudante en la oficina de Urbanismo. Mi jefe es un poco raro. Callado, con grandes ideas, y le gusta encerrarse en su despacho durante horas."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Os cuenta mientras se frota las manos con nerviosismo."
+        },
+        {
+          "id": 4,
+          "speaker": "henry",
+          "text": "No sé qué razón podría haber para que Alejandro y él estuvieran en la misma sala sin que yo lo supiera, pero la última vez que vi a Alejandro, fue así: iba por el pasillo con mi jefe, flanqueados por un par de tipos de aspecto amenazador y vestidos con trajes negros."
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "Se levanta y se pone el abrigo, dejando un par de monedas de veinticinco en la mesa:"
+        },
+        {
+          "id": 6,
+          "speaker": "henry",
+          "text": "Yo no les he contado nada."
+        },
+        {
+          "id": 7,
+          "speaker": "narrador",
+          "text": "Recalca antes de marcharse."
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap3_acto_3c_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3c_1",
+          "campo": "audio",
+          "etiqueta": "Acto 3c: La prisión de Alejandro"
+        }
+      ],
+      "sourceText": "Creéis que Alejandro está prisionero en alguna parte de este lugar. ¡Debéis rescatarlo!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Creéis que Alejandro está prisionero en alguna parte de este lugar. ¡Debéis rescatarlo!"
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 8,
+      "output": "audios/cap1/campaign/era/cap3_acto_3d_1_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3d_1",
+          "campo": "segments[0].src",
+          "etiqueta": "Acto 3d: Alejandro ha sido encontrado",
+          "tituloSegmento": "Si Alejandro Vela está vinculado a las Vías del tren:"
+        }
+      ],
+      "sourceText": "Tras buscar por todas partes durante casi una hora, oís una voz que proviene de uno de los vagones de almacenamiento. En su interior está encerrado Alejandro, murmurando para sí. -¡Gracias al cielo! -exclama cuando entráis-. Estaba tratando de averiguar por qué me han traído aquí…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Tras buscar por todas partes durante casi una hora, oís una voz que proviene de uno de los vagones de almacenamiento. En su interior está encerrado Alejandro, murmurando para sí."
+        },
+        {
+          "id": 2,
+          "speaker": "alejandro",
+          "text": "¡Gracias al cielo!"
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Exclama cuando entráis."
+        },
+        {
+          "id": 4,
+          "speaker": "alejandro",
+          "text": "Estaba tratando de averiguar por qué me han traído aquí…"
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 9,
+      "output": "audios/cap1/campaign/era/cap3_acto_3d_1_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3d_1",
+          "campo": "segments[1].src",
+          "etiqueta": "Acto 3d: Alejandro ha sido encontrado",
+          "tituloSegmento": "Si Alejandro Vela está vinculado al Ayuntamiento:"
+        }
+      ],
+      "sourceText": "Lográis colaros en el sótano del ayuntamiento sin que os vean. Encontráis a Alejandro en uno de los despachos del sótano. No está atado, pero se llena de alegría al veros: -¡Gracias al cielo! Me trajeron aquí a la fuerza. Pero no sé por qué…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Lográis colaros en el sótano del ayuntamiento sin que os vean. Encontráis a Alejandro en uno de los despachos del sótano. No está atado, pero se llena de alegría al veros:"
+        },
+        {
+          "id": 2,
+          "speaker": "alejandro",
+          "text": "¡Gracias al cielo! Me trajeron aquí a la fuerza. Pero no sé por qué…"
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 10,
+      "output": "audios/cap1/campaign/era/cap3_acto_3c_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3c_2",
+          "campo": "audio",
+          "etiqueta": "Acto 3c: Alejandro en apuros"
+        }
+      ],
+      "sourceText": "Creéis haber descubierto la identidad del secuestrador de Alejandro. ¡Ahora debéis combatir para rescatar a vuestro compañero!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Creéis haber descubierto la identidad del secuestrador de Alejandro. ¡Ahora debéis combatir para rescatar a vuestro compañero!"
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 11,
+      "output": "audios/cap1/campaign/era/cap3_acto_3d_2_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3d_2",
+          "campo": "segments[0].src",
+          "etiqueta": "Acto 3d: Alejandro ha sido rescatado",
+          "tituloSegmento": "Si Alejandro Vela estaba vinculado al Ángel descarnado cazador:"
+        }
+      ],
+      "sourceText": "Alejandro se desploma en el suelo junto con el cuerpo de la criatura alada. Tose y se pone en pie, tembloroso: -¡E… Esa bestia! Me tenía en sus garras… ¿Quién sabe adónde me llevaba?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Alejandro se desploma en el suelo junto con el cuerpo de la criatura alada. Tose y se pone en pie, tembloroso:"
+        },
+        {
+          "id": 2,
+          "speaker": "alejandro",
+          "text": "¡E… Esa bestia! Me tenía en sus garras… ¿Quién sabe adónde me llevaba?"
+        }
+      ]
+    },
+    {
+      "bloque": 4,
+      "pista": 12,
+      "output": "audios/cap1/campaign/era/cap3_acto_3d_2_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3d_2",
+          "campo": "segments[1].src",
+          "etiqueta": "Acto 3d: Alejandro ha sido rescatado",
+          "tituloSegmento": "Si Alejandro Vela estaba vinculado a Henry Deveau:"
+        }
+      ],
+      "sourceText": "Henry cae al suelo, agotado y ensangrentado: -¡Esperen! Yo… ¡Les diré dónde encontrar a Alejandro!\nOs da una dirección del Barrio Fluvial, y seguís sus indicaciones. Dentro del edificio de oficinas abandonado se encuentra Alejandro, y aunque no está atado, se llena de alegría al veros: -¡Gracias al cielo! ¡Tenéis que sacarme de aquí!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Henry cae al suelo, agotado y ensangrentado:"
+        },
+        {
+          "id": 2,
+          "speaker": "henry",
+          "text": "¡Esperen! Yo… ¡Les diré dónde encontrar a Alejandro!"
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Os da una dirección del Barrio Fluvial, y seguís sus indicaciones. Dentro del edificio de oficinas abandonado se encuentra Alejandro, y aunque no está atado, se llena de alegría al veros:"
+        },
+        {
+          "id": 4,
+          "speaker": "alejandro",
+          "text": "¡Gracias al cielo! ¡Tenéis que sacarme de aquí!"
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap3_acto_1e_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_1e_1",
+          "campo": "audio",
+          "etiqueta": "Acto 1e: La prueba de la cazadora"
+        }
+      ],
+      "sourceText": "Ichtaca os dijo que no la siguierais, pero no podéis evitar preguntaros qué trama. Decidís perseguirla mientras se dirige hacia el río…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ichtaca os dijo que no la siguierais, pero no podéis evitar preguntaros qué trama. Decidís perseguirla mientras se dirige hacia el río…"
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap3_acto_1e_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_1e_2",
+          "campo": "audio",
+          "etiqueta": "Acto 1e: La investigación de la guardiana"
+        }
+      ],
+      "sourceText": "Ichtaca os dice que vio varios artefactos eztli a la venta en la extraña tienda que hay cerca del límite noroeste de la ciudad. Quiere dirigirse allí para seguir investigando.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ichtaca os dice que vio varios artefactos eztli a la venta en la extraña tienda que hay cerca del límite noroeste de la ciudad. Quiere dirigirse allí para seguir investigando."
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap3_acto_2e_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2e_1",
+          "campo": "audio",
+          "etiqueta": "Acto 2e: La cueva de la oscuridad"
+        }
+      ],
+      "sourceText": "Veis cómo Ichtaca entra sola en esta cueva abandonada. ¿Qué está haciendo en un lugar tan extraño?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Veis cómo Ichtaca entra sola en esta cueva abandonada. ¿Qué está haciendo en un lugar tan extraño?"
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap3_acto_2f_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2f_1",
+          "campo": "audio",
+          "etiqueta": "Acto 2f: Inmersos en combate"
+        }
+      ],
+      "sourceText": "Mientras buscáis a vuestra compañera, un penetrante grito resuena por la cueva y os hace apretar el paso. Encontráis a Ichtaca a gran profundidad dentro de la cueva, en mitad de un combate con varios personajes vestidos con túnicas. Dispara una flecha con su arco y alcanza a uno de ellos en el pecho, y luego se agacha tras un afloramiento de rocas cuando os ve entrar. Una oleada de energía arcana golpea el lugar donde se encontraba hace un instante, calcinando el juego: -¿Qué estáis haciendo aquí? -grita con rabia.",
+      "ajustes": [
+        [
+          "calcinando el juego",
+          "calcinando el suelo"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Mientras buscáis a vuestra compañera, un penetrante grito resuena por la cueva y os hace apretar el paso. Encontráis a Ichtaca a gran profundidad dentro de la cueva, en mitad de un combate con varios personajes vestidos con túnicas. Dispara una flecha con su arco y alcanza a uno de ellos en el pecho, y luego se agacha tras un afloramiento de rocas cuando os ve entrar. Una oleada de energía arcana golpea el lugar donde se encontraba hace un instante, calcinando el suelo:"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "¿Qué estáis haciendo aquí?"
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Grita con rabia."
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap3_acto_2f_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2f_2",
+          "campo": "audio",
+          "etiqueta": "Acto 2f: Túneles en la oscuridad"
+        }
+      ],
+      "sourceText": "Seguís de cerca los movimientos de Ichtaca por el interior de la cueva mientras os mantenéis ocultos. Recorre la caverna con la facilidad de una exploradora nata, descubriendo caminos que no habíais visto a primera vista. Para vuestra sorpresa, los oscuros túneles van en pendiente hacia arriba y os acercan más a la superficie. Oís que Ichtaca abre y cierra algo metálico más adelante. Cuando llegáis allí, encontráis una pesada rejilla de hierro sobre vuestras cabezas que da al sótano de un edificio que está al norte de la entrada de la cueva.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Seguís de cerca los movimientos de Ichtaca por el interior de la cueva mientras os mantenéis ocultos. Recorre la caverna con la facilidad de una exploradora nata, descubriendo caminos que no habíais visto a primera vista. Para vuestra sorpresa, los oscuros túneles van en pendiente hacia arriba y os acercan más a la superficie. Oís que Ichtaca abre y cierra algo metálico más adelante. Cuando llegáis allí, encontráis una pesada rejilla de hierro sobre vuestras cabezas que da al sótano de un edificio que está al norte de la entrada de la cueva."
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap3_acto_2e_3.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2e_3",
+          "campo": "audio",
+          "etiqueta": "Acto 2e: Reliquias extrañas"
+        }
+      ],
+      "sourceText": "En el interior de la tienda, una mujer de mediana edad vestida a la última inspecciona con admiración las reliquias eztli expuestas. ¿Cómo han llegado aquí esas reliquias? ¿Y qué sabe esta mujer de todo esto?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "En el interior de la tienda, una mujer de mediana edad vestida a la última inspecciona con admiración las reliquias eztli expuestas. ¿Cómo han llegado aquí esas reliquias? ¿Y qué sabe esta mujer de todo esto?"
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap3_acto_2f_4.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_2f_4",
+          "campo": "audio",
+          "etiqueta": "Acto 2f: La información de Maria"
+        }
+      ],
+      "sourceText": "Maria da una calada de su cigarrillo antes de responder vuestras preguntas. Os dice que ha escuchado a algunos clientes adinerados haciendo pujas escandalosamente altas por los artefactos eztli.\n-Ni siquiera sé de dónde vienen estos artefactos, pero esa gente parecía saber exactamente lo que buscaba -afirma. Puede que, si seguís este rastro de dinero, descubráis algo más sobre este misterioso grupo que opera entre las sombras de Arkham…",
+      "ajustes": [
+        [
+          "Maria",
+          "María"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "María da una calada de su cigarrillo antes de responder vuestras preguntas. Os dice que ha escuchado a algunos clientes adinerados haciendo pujas escandalosamente altas por los artefactos eztli."
+        },
+        {
+          "id": 2,
+          "speaker": "maria",
+          "text": "Ni siquiera sé de dónde vienen estos artefactos, pero esa gente parecía saber exactamente lo que buscaba."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Afirma. Puede que, si seguís este rastro de dinero, descubráis algo más sobre este misterioso grupo que opera entre las sombras de Arkham…"
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 8,
+      "output": "audios/cap1/campaign/era/cap3_acto_3e_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3e_1",
+          "campo": "audio",
+          "etiqueta": "Acto 3e: Sucesos extraños"
+        }
+      ],
+      "sourceText": "Ichtaca ha encontrado el objetivo de su investigación. El rastro de la misteriosa secta lleva hasta aquí. Puede que un registro minucioso de la zona revele algo más…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ichtaca ha encontrado el objetivo de su investigación. El rastro de la misteriosa secta lleva hasta aquí. Puede que un registro minucioso de la zona revele algo más…"
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 9,
+      "output": "audios/cap1/campaign/era/cap3_acto_3f_1_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3f_1",
+          "campo": "segments[0].src",
+          "etiqueta": "Acto 3f: La conspiración ha sido descubierta",
+          "tituloSegmento": "Si el \"destino de Ichtaca\" era el Ayuntamiento:"
+        }
+      ],
+      "sourceText": "Por algún motivo, los túneles conectan con un pasadizo oculto en el sótano del ayuntamiento de Arkham. Encontráis a Ichtaca en una oscura sala, examinado varios mapas de la ciudad.\n-¿Qué estáis haciendo aquí? -os pregunta con todo acusador-. Da igual. Ya que estáis aquí, ayudadme a leer estos documentos y a averiguar qué está sucediendo.",
+      "ajustes": [
+        [
+          "examinado varios",
+          "examinando varios"
+        ],
+        [
+          "todo acusador",
+          "tono acusador"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Por algún motivo, los túneles conectan con un pasadizo oculto en el sótano del ayuntamiento de Arkham. Encontráis a Ichtaca en una oscura sala, examinando varios mapas de la ciudad."
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "¿Qué estáis haciendo aquí?"
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Os pregunta con tono acusador."
+        },
+        {
+          "id": 4,
+          "speaker": "ichtaca",
+          "text": "Da igual. Ya que estáis aquí, ayudadme a leer estos documentos y a averiguar qué está sucediendo."
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 10,
+      "output": "audios/cap1/campaign/era/cap3_acto_3f_1_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3f_1",
+          "campo": "segments[1].src",
+          "etiqueta": "Acto 3f: La conspiración ha sido descubierta",
+          "tituloSegmento": "Si los \"destinos de Ichtaca\" eran el Centro y el Barrio Fluvial:"
+        }
+      ],
+      "sourceText": "Empleando información del banco, seguís el rastro de los postores hasta un almacén del Barrio Fluvial. En su interior, encontráis copiosa información sobre las reliquias eztli y la expedición de Alejandro",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Empleando información del banco, seguís el rastro de los postores hasta un almacén del Barrio Fluvial. En su interior, encontráis copiosa información sobre las reliquias eztli y la expedición de Alejandro."
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 11,
+      "output": "audios/cap1/campaign/era/cap3_acto_3e_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3e_2",
+          "campo": "audio",
+          "etiqueta": "Acto 3e: La Hermandad ha sido revelada"
+        }
+      ],
+      "sourceText": "Ichtaca ha encontrado el objetivo de su cacería. La misteriosa secta ha quedado revelada, pero ¿cuál es su propósito final?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ichtaca ha encontrado el objetivo de su cacería. La misteriosa secta ha quedado revelada, pero ¿cuál es su propósito final?"
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 12,
+      "output": "audios/cap1/campaign/era/cap3_acto_3f_2_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3f_2",
+          "campo": "segments[0].src",
+          "etiqueta": "Acto 3f: Por poco",
+          "tituloSegmento": "Si la \"presa de Ichtaca\" eran 1 o más Enemigos Sectario:"
+        }
+      ],
+      "sourceText": "La última figura cae al suelo, y dais un suspiro de alivio. Ichtaca recupera sus flechas y registra los cuerpos en busca de pistas. -¿Por qué me seguisteis? -pregunta con tono acusador-. Da igual. Lo qué está hecho está hecho. Ahora hay que descubrir qué sabían estos cretinos.",
+      "ajustes": [
+        [
+          "Lo qué está",
+          "Lo que está"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La última figura cae al suelo, y dais un suspiro de alivio. Ichtaca recupera sus flechas y registra los cuerpos en busca de pistas."
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "¿Por qué me seguisteis?"
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Pregunta con tono acusador."
+        },
+        {
+          "id": 4,
+          "speaker": "ichtaca",
+          "text": "Da igual. Lo que está hecho está hecho. Ahora hay que descubrir qué sabían estos cretinos."
+        }
+      ]
+    },
+    {
+      "bloque": 5,
+      "pista": 13,
+      "output": "audios/cap1/campaign/era/cap3_acto_3f_2_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_acto_3f_2",
+          "campo": "segments[1].src",
+          "etiqueta": "Acto 3f: Por poco",
+          "tituloSegmento": "Si la \"presa de Ichtaca\" era Maria DeSilva:"
+        }
+      ],
+      "sourceText": "Interrogáis a Maria mientras la furiosa guerrera eztli no le quita ojo: -¿Para quién trabaja? ¿Qué fin persiguen? -preguntáis, pero Maria aprieta los labios y luego aparta la vista y mira a lo lejos. -Les diré lo que quieren saber. Les hablaré de la Hermandad.",
+      "ajustes": [
+        [
+          "Maria",
+          "María"
+        ],
+        [
+          "-¿Para",
+          "¿Para"
+        ],
+        [
+          "-preguntáis",
+          "preguntáis"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Interrogáis a María mientras la furiosa guerrera eztli no le quita ojo: ¿Para quién trabaja? ¿Qué fin persiguen? preguntáis, pero María aprieta los labios y luego aparta la vista y mira a lo lejos."
+        },
+        {
+          "id": 2,
+          "speaker": "maria",
+          "text": "Les diré lo que quieren saber. Les hablaré de la Hermandad."
+        }
+      ]
+    },
+    {
+      "bloque": 6,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap3_plan_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_plan_1a",
+          "campo": "audio",
+          "etiqueta": "Plan 1a: Tres destinos"
+        }
+      ],
+      "sourceText": "Tenéis tres tareas ante vosotros y una cantidad de tiempo limitada antes de que el rastro se enfríe. ¿Por dónde comenzáis a buscar?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Tenéis tres tareas ante vosotros y una cantidad de tiempo limitada antes de que el rastro se enfríe. ¿Por dónde comenzáis a buscar?"
+        }
+      ]
+    },
+    {
+      "bloque": 6,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap3_plan_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_plan_1b",
+          "campo": "audio",
+          "etiqueta": "Plan 1b: En el cenit del sol"
+        }
+      ],
+      "sourceText": "La ciudad hierve de actividad cuando pasa el mediodía. Los universitarios van de clase, los ejecutivos se toman un descanso de sus ajetreadas oficinas, y en el Barrio Este, el Restaurante de Velma está a rebosar con la hora punta de la comida. Pese a esta apariencia de normalidad, se ha levantado el telón. Veis esta ciudad como lo que es realmente: un interminable lodazal de secretos.",
+      "ajustes": [
+        [
+          "van de clase,",
+          "van a clase,"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La ciudad hierve de actividad cuando pasa el mediodía. Los universitarios van a clase, los ejecutivos se toman un descanso de sus ajetreadas oficinas, y en el Barrio Este, el Restaurante de Velma está a rebosar con la hora punta de la comida. Pese a esta apariencia de normalidad, se ha levantado el telón. Veis esta ciudad como lo que es realmente: un interminable lodazal de secretos."
+        }
+      ]
+    },
+    {
+      "bloque": 6,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap3_plan_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_plan_2a",
+          "campo": "audio",
+          "etiqueta": "Plan 2a: Entre bambalinas"
+        }
+      ],
+      "sourceText": "Esta conspiración llega mucho más lejos de lo que habías imaginado. Cuanto más tiempo pasas investigando estos misterios, mayor cuenta te das de que están relacionados. En el centro de estos secretos hay una enigmática organización que manipula los acontecimientos desde las sombras…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Esta conspiración llega mucho más lejos de lo que habías imaginado. Cuanto más tiempo pasas investigando estos misterios, mayor cuenta te das de que están relacionados. En el centro de estos secretos hay una enigmática organización que manipula los acontecimientos desde las sombras…"
+        }
+      ]
+    },
+    {
+      "bloque": 6,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap3_plan_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_plan_2b",
+          "campo": "audio",
+          "etiqueta": "Plan 2b: El sol se pone"
+        }
+      ],
+      "sourceText": "Las calles comienzan a vaciarse a medida que se acerca la noche. Cuando los edificios de oficinas cierran sus puertas, los clubes abren las suyas, tanto en sitios públicos como en otros ocultos a la vista. En el centro de Arkham, el Teatro Ward está bien iluminado y con el aforo completo. Sin embargo, las calles circundantes están espectralmente silenciosas. El único signo de vida son los quedos pasos de los callejones cercanos, y un frío viento silba en el aire. Puede que haya acabado la jornada laboral, pero vuestro trabajo está lejos de terminar. Las figuras que caminan calle abajo comienzan a llenaros de una sensación de temor en lugar de reconfortaros.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las calles comienzan a vaciarse a medida que se acerca la noche. Cuando los edificios de oficinas cierran sus puertas, los clubes abren las suyas, tanto en sitios públicos como en otros ocultos a la vista. En el centro de Arkham, el Teatro Ward está bien iluminado y con el aforo completo. Sin embargo, las calles circundantes están espectralmente silenciosas. El único signo de vida son los quedos pasos de los callejones cercanos, y un frío viento silba en el aire. Puede que haya acabado la jornada laboral, pero vuestro trabajo está lejos de terminar. Las figuras que caminan calle abajo comienzan a llenaros de una sensación de temor en lugar de reconfortaros."
+        }
+      ]
+    },
+    {
+      "bloque": 6,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap3_plan_3a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_plan_3a",
+          "campo": "audio",
+          "etiqueta": "Plan 3a: Conexiones ocultas"
+        }
+      ],
+      "sourceText": "¿En quién podéis confiar en esta ciudad de mentiras? Arkham podría estar a salvo de los peligros de la jungla, pero vosotros no estáis precisamente seguros en este lugar. Cada desconocido que pasa en la oscuridad de la noche podría ser un secuestrador, un ladrón o un asesino. Cada mirada que os lanzan podría ser lo último que veáis.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "¿En quién podéis confiar en esta ciudad de mentiras? Arkham podría estar a salvo de los peligros de la jungla, pero vosotros no estáis precisamente seguros en este lugar. Cada desconocido que pasa en la oscuridad de la noche podría ser un secuestrador, un ladrón o un asesino. Cada mirada que os lanzan podría ser lo último que veáis."
+        }
+      ]
+    },
+    {
+      "bloque": 6,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap3_plan_3b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_3_plan_3b",
+          "campo": "audio",
+          "etiqueta": "Plan 3b: Pasa la noche"
+        }
+      ],
+      "sourceText": "Llega la medianoche, pero no habéis acabado vuestra labor. Deambuláis por las calles de Arkham durante horas, frustrados al ver que los rastros que seguíais se van enfriando con el tiempo. Cuando el sol se alza, el agotamiento ha causado estragos en vuestros cuerpos y mentes.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Llega la medianoche, pero no habéis acabado vuestra labor. Deambuláis por las calles de Arkham durante horas, frustrados al ver que los rastros que seguíais se van enfriando con el tiempo. Cuando el sol se alza, el agotamiento ha causado estragos en vuestros cuerpos y mentes."
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap4_acto_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_acto_1a",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: Cruzar el umbral"
+        }
+      ],
+      "sourceText": "Al salir del hotel, os dais cuenta de que el paisaje de la ciudad se ha visto alterado. Relámpagos plateados restallan en el cielo sobre vuestras cabezas, y la tierra tiembla profundamente bajo vuestros pies. Monstruosas entidades similares a pólipos flotan justo por debajo de las nubes: -¿Qué está pasando? -le gritáis a Ichtaca para haceros oír sobre el silbante viento-. ¿Qué es este lugar?\n-Un futuro -contesta de forma enigmática.",
+      "ajustes": [
+        [
+          "-¿Qué está",
+          "¿Qué está"
+        ],
+        [
+          "-le gritáis",
+          "le gritáis"
+        ],
+        [
+          "viento-.",
+          "viento."
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Al salir del hotel, os dais cuenta de que el paisaje de la ciudad se ha visto alterado. Relámpagos plateados restallan en el cielo sobre vuestras cabezas, y la tierra tiembla profundamente bajo vuestros pies. Monstruosas entidades similares a pólipos flotan justo por debajo de las nubes: ¿Qué está pasando? le gritáis a Ichtaca para haceros oír sobre el silbante viento. ¿Qué es este lugar?"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "Un futuro."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Contesta de forma enigmática."
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap4_acto_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_acto_1b",
+          "campo": "audio",
+          "etiqueta": "Acto 1b: Hacia el pasado"
+        }
+      ],
+      "sourceText": "Veis a lo lejos cómo la luz se filtra por una amplia grieta en el suelo. Cuando os acercáis, os dais cuenta de que la fisura no es natural. Veis el cielo abajo, como si estuvierais mirando un reflejo de las nubes de arriba. De la grieta surgen volutas de humo gris que emiten un olor agridulce. La atravesáis, resistiendo el impulso de vomitar cuando el mundo se vuelve del revés. Cuando volvéis a abrir los ojos, estáis en otro lugar. No en alguna parte, sino en algún tiempo.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Veis a lo lejos cómo la luz se filtra por una amplia grieta en el suelo. Cuando os acercáis, os dais cuenta de que la fisura no es natural. Veis el cielo abajo, como si estuvierais mirando un reflejo de las nubes de arriba. De la grieta surgen volutas de humo gris que emiten un olor agridulce. La atravesáis, resistiendo el impulso de vomitar cuando el mundo se vuelve del revés. Cuando volvéis a abrir los ojos, estáis en otro lugar. No en alguna parte, sino en algún tiempo."
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap4_acto_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_acto_2a",
+          "campo": "audio",
+          "etiqueta": "Acto 2a: Pasado y presente"
+        }
+      ],
+      "sourceText": "¿Esto es real o es una visión? Sea como sea, los secretos de los antiguos podrían contener la clave para encontrar el Nexo de N’kai…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "¿Esto es real o es una visión? Sea como sea, los secretos de los antiguos podrían contener la clave para encontrar el Nexo de N’kai…"
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap4_acto_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_acto_2b",
+          "campo": "audio",
+          "etiqueta": "Acto 2b: Visión del futuro"
+        },
+        {
+          "id": "cap1_era_escenario_4_plan_2b",
+          "campo": "audio",
+          "etiqueta": "Plan 2b: Visión del futuro"
+        }
+      ],
+      "sourceText": "Los plateados destellos de relámpagos se vuelven más frecuentes, y el cielo comienza a partirse. Se oyen truenos a los lejos, y veis cómo las siluetas de ambas ciudades -la ciudad actual y su predecesora antigua- son consumidas en unas gigantescas fauces de piedra. Hay seis columnas rodeando la cavernosa apertura, y cada una de ellas brilla con fuerza. Una luz roja brota del centro de la abertura, y el suelo tiembla con la fuerza de un terremoto.\n-Ya hemos visto bastante. ¡Debemos salir de aquí mientras podamos! -grita Ichtaca. Por primera vez desde que la conocéis, oís que su voz tiembla.",
+      "ajustes": [
+        [
+          "a los lejos",
+          "a lo lejos"
+        ],
+        [
+          "ciudades -la",
+          "ciudades, la"
+        ],
+        [
+          "antigua- son",
+          "antigua, son"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Los plateados destellos de relámpagos se vuelven más frecuentes, y el cielo comienza a partirse. Se oyen truenos a lo lejos, y veis cómo las siluetas de ambas ciudades, la ciudad actual y su predecesora antigua, son consumidas en unas gigantescas fauces de piedra. Hay seis columnas rodeando la cavernosa apertura, y cada una de ellas brilla con fuerza. Una luz roja brota del centro de la abertura, y el suelo tiembla con la fuerza de un terremoto."
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "Ya hemos visto bastante. ¡Debemos salir de aquí mientras podamos!"
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Grita Ichtaca. Por primera vez desde que la conocéis, oís que su voz tiembla."
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap4_acto_3a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_acto_3a",
+          "campo": "audio",
+          "etiqueta": "Acto 3a: El viaje de regreso"
+        }
+      ],
+      "sourceText": "Ichtaca señala el templo que se ve a lo lejos, gritando para hacerse oír sobre la feroz tormenta: -¡Ha sido ella! Ella es quien nos tiene atrapados aquí; ¡lo había desde el principio!\nSi queréis volver a casa, tendréis que atravesar la grieta por la que ha entrado Padma de un modo u otro.",
+      "ajustes": [
+        [
+          "¡lo había desde",
+          "¡lo sabía desde"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ichtaca señala el templo que se ve a lo lejos, gritando para hacerse oír sobre la feroz tormenta:"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "¡Ha sido ella! Ella es quien nos tiene atrapados aquí; ¡lo sabía desde el principio!"
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Si queréis volver a casa, tendréis que atravesar la grieta por la que ha entrado Padma de un modo u otro."
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap4_acto_3b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_acto_3b",
+          "campo": "segments[0].src",
+          "etiqueta": "Acto 3b: El portal a casa",
+          "tituloSegmento": "Si Padma Amrita fue derrotada:"
+        }
+      ],
+      "sourceText": "-¡No! ¡Necios! -grita Padma mientras cae de rodillas, sangrando de sus heridas. Levanta la vista para mirar a Ichtaca a los ojos, suplicándola-. ¿Cómo has podido…?\nEstá a punto de decir algo más, pero Ichtaca la silencia con una flecha disparada a un pulmón.\nMarchaos -dice Ichtaca-. Enseguida voy.\nOs sacudís el miedo y atravesáis la grieta.",
+      "ajustes": [
+        [
+          "suplicándola",
+          "suplicándole"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "padma",
+          "text": "¡No! ¡Necios!"
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Grita Padma mientras cae de rodillas, sangrando de sus heridas. Levanta la vista para mirar a Ichtaca a los ojos, suplicándole."
+        },
+        {
+          "id": 3,
+          "speaker": "padma",
+          "text": "¿Cómo has podido…?"
+        },
+        {
+          "id": 4,
+          "speaker": "narrador",
+          "text": "Está a punto de decir algo más, pero Ichtaca la silencia con una flecha disparada a un pulmón."
+        },
+        {
+          "id": 5,
+          "speaker": "ichtaca",
+          "text": "Marchaos."
+        },
+        {
+          "id": 6,
+          "speaker": "narrador",
+          "text": "Dice Ichtaca."
+        },
+        {
+          "id": 7,
+          "speaker": "ichtaca",
+          "text": "Enseguida voy."
+        },
+        {
+          "id": 8,
+          "speaker": "narrador",
+          "text": "Os sacudís el miedo y atravesáis la grieta."
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap4_acto_3b_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_acto_3b",
+          "campo": "segments[1].src",
+          "etiqueta": "Acto 3b: El portal a casa",
+          "tituloSegmento": "Si los investigadores gastaron pistas para avanzar:"
+        }
+      ],
+      "sourceText": "¡No! ¡Volved aquí! -grita Padma en cuanto se da cuenta de vuestro plan-. ¡No podéis dejarme aquí! ¡He sido elegida!\nIchtaca vuelve la vista hacia ella con ojos compasivos. Las dos parecen mirarse como si supieran algo más, y oís que Padma grita: -¿Cómo has podido?\nInchtaca no le presta atención y se gira para miraros: -Marchaos. Enseguida voy.\nOs sacudís el miedo y atravesáis la grieta.",
+      "ajustes": [
+        [
+          "Inchtaca",
+          "Ichtaca"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "padma",
+          "text": "¡No! ¡Volved aquí!"
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Grita Padma en cuanto se da cuenta de vuestro plan."
+        },
+        {
+          "id": 3,
+          "speaker": "padma",
+          "text": "¡No podéis dejarme aquí! ¡He sido elegida!"
+        },
+        {
+          "id": 4,
+          "speaker": "narrador",
+          "text": "Ichtaca vuelve la vista hacia ella con ojos compasivos. Las dos parecen mirarse como si supieran algo más, y oís que Padma grita:"
+        },
+        {
+          "id": 5,
+          "speaker": "padma",
+          "text": "¿Cómo has podido?"
+        },
+        {
+          "id": 6,
+          "speaker": "narrador",
+          "text": "Ichtaca no le presta atención y se gira para miraros:"
+        },
+        {
+          "id": 7,
+          "speaker": "ichtaca",
+          "text": "Marchaos. Enseguida voy."
+        },
+        {
+          "id": 8,
+          "speaker": "narrador",
+          "text": "Os sacudís el miedo y atravesáis la grieta."
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 8,
+      "output": "audios/cap1/campaign/era/cap4_plan_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_plan_1a",
+          "campo": "audio",
+          "etiqueta": "Plan 1a: El límite se ha roto"
+        }
+      ],
+      "sourceText": "Ichtaca ya está levantada cuando os despertáis, poniéndose su armadura tradicional, colgándose el arco a la espalda y una larga espada al costado: -Algo no va bien -dice enigmáticamente-. Sólo quería mirar a través del límite…\nTiene los ojos inyectados en sangre, y el rostro pálido como un fantasma. Sospecháis que ni ha dormido en toda la noche: -No importa. Es hora de que contempléis el destino que le espera a la humanidad si fracasamos.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ichtaca ya está levantada cuando os despertáis, poniéndose su armadura tradicional, colgándose el arco a la espalda y una larga espada al costado:"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "Algo no va bien."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Dice enigmáticamente."
+        },
+        {
+          "id": 4,
+          "speaker": "ichtaca",
+          "text": "Sólo quería mirar a través del límite…"
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "Tiene los ojos inyectados en sangre, y el rostro pálido como un fantasma. Sospecháis que ni ha dormido en toda la noche:"
+        },
+        {
+          "id": 6,
+          "speaker": "ichtaca",
+          "text": "No importa. Es hora de que contempléis el destino que le espera a la humanidad si fracasamos."
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 9,
+      "output": "audios/cap1/campaign/era/cap4_plan_1b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_plan_1b",
+          "campo": "segments[0].src",
+          "etiqueta": "Plan 1b: La persecución del heraldo",
+          "tituloSegmento": "Si el Heraldo sigue vivo:"
+        }
+      ],
+      "sourceText": "Se produce una repentina explosión de trueno en el cielo sin estar precedida por la luz habitual, y os hace saltar por sorpresa. Como si siguiera el sonido, un relámpago plateado surge de las nubes y abre una grieta en el mundo frente a vosotros. De ella sale una criatura familiar. Sisea con ira y levanta su lanza dorada para atacar.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Se produce una repentina explosión de trueno en el cielo sin estar precedida por la luz habitual, y os hace saltar por sorpresa. Como si siguiera el sonido, un relámpago plateado surge de las nubes y abre una grieta en el mundo frente a vosotros. De ella sale una criatura familiar. Sisea con ira y levanta su lanza dorada para atacar."
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 10,
+      "output": "audios/cap1/campaign/era/cap4_plan_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_plan_2a",
+          "campo": "audio",
+          "etiqueta": "Plan 2a: La barrera es delgada"
+        }
+      ],
+      "sourceText": "La fuerza de Ichtaca sigue debilitándose mientras viajáis por la extraña visión. Nunca la habéis visto tan afectada. Se distrae con frecuencia, mirando a su alrededor como si fuera a encontrar la respuesta ante ella en cualquier momento. De vez en cuando, murmura extrañas frases para sí: -¿Cómo puede haber ocurrido esto…? La respuesta estará con los antiguos… Hay alguien más aquí, lo sé…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La fuerza de Ichtaca sigue debilitándose mientras viajáis por la extraña visión. Nunca la habéis visto tan afectada. Se distrae con frecuencia, mirando a su alrededor como si fuera a encontrar la respuesta ante ella en cualquier momento. De vez en cuando, murmura extrañas frases para sí:"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "¿Cómo puede haber ocurrido esto…? La respuesta estará con los antiguos… Hay alguien más aquí, lo sé…"
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 11,
+      "output": "audios/cap1/campaign/era/cap4_plan_3a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_plan_3a",
+          "campo": "audio",
+          "etiqueta": "Plan 3a: El tiempo se colapsa"
+        }
+      ],
+      "sourceText": "La antigua adversaria de Alejandro se encuentra en lo alto de los escalones del templo principal, revelando su verdadero yo. Veis relámpagos plateados a través de sus brazos abiertos. Hay un ejército de siseantes cobras enroscadas a sus pies: -¡Sólo los elegidos pueden encontrar el Nexo! ¡Sólo yo soy digna!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La antigua adversaria de Alejandro se encuentra en lo alto de los escalones del templo principal, revelando su verdadero yo. Veis relámpagos plateados a través de sus brazos abiertos. Hay un ejército de siseantes cobras enroscadas a sus pies:"
+        },
+        {
+          "id": 2,
+          "speaker": "padma",
+          "text": "¡Sólo los elegidos pueden encontrar el Nexo! ¡Sólo yo soy digna!"
+        }
+      ]
+    },
+    {
+      "bloque": 7,
+      "pista": 12,
+      "output": "audios/cap1/campaign/era/cap4_plan_3b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_4_plan_3b",
+          "campo": "audio",
+          "etiqueta": "Plan 3b: Atrapados en el tiempo"
+        }
+      ],
+      "sourceText": "-Puede que una eternidad o dos aplaquen vuestro necio deseo de encontrar la verdad -os dice Padma mientras su risa resuena por el cielo y entra por la grieta que hay sobre el templo-. No es que importe. Vuestra especie dejará de existir en la Tierra dentro de poco…\nSe desvanece sin dejar rastro. Le preguntáis a Ichtaca qué deberíais hacer a continuación, pero ella también ha desaparecido. La tormenta se calma de pronto, y os rodea un silencio ensordecedor.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "padma",
+          "text": "Puede que una eternidad o dos aplaquen vuestro necio deseo de encontrar la verdad."
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Os dice Padma mientras su risa resuena por el cielo y entra por la grieta que hay sobre el templo."
+        },
+        {
+          "id": 3,
+          "speaker": "padma",
+          "text": "No es que importe. Vuestra especie dejará de existir en la Tierra dentro de poco…"
+        },
+        {
+          "id": 4,
+          "speaker": "narrador",
+          "text": "Se desvanece sin dejar rastro. Le preguntáis a Ichtaca qué deberíais hacer a continuación, pero ella también ha desaparecido. La tormenta se calma de pronto, y os rodea un silencio ensordecedor."
+        }
+      ]
+    },
+    {
+      "bloque": 8,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap5_a_acto_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_a_acto_1a",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: Buscando el patrón"
+        }
+      ],
+      "sourceText": "La entrada de la caverna está rodeada por seis columnas de piedra, y cada una de ellas tiene tallada una serie de extrañas muescas y jeroglíficos que forman un intrincado diseño. Al tocarlas, las muescas brillan con fuerza, y al girarlas, los diseños se mueven y cambian. ¿Es posible que estos patrones coincidan con los símbolos que se encuentran en otras regiones de la jungla?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La entrada de la caverna está rodeada por seis columnas de piedra, y cada una de ellas tiene tallada una serie de extrañas muescas y jeroglíficos que forman un intrincado diseño. Al tocarlas, las muescas brillan con fuerza, y al girarlas, los diseños se mueven y cambian. ¿Es posible que estos patrones coincidan con los símbolos que se encuentran en otras regiones de la jungla?"
+        }
+      ]
+    },
+    {
+      "bloque": 8,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap5_a_acto_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_a_acto_2a",
+          "campo": "audio",
+          "etiqueta": "Acto 2a: Abriendo las fauces"
+        }
+      ],
+      "sourceText": "Habéis descubierto que cada una de las ruinas del interior de la jungla tiene un patrón de símbolos característico que coincide con los que aparecen en las seis columnas. Al girar las columnas para que formen estos patrones, una criatura serpentina desciende de las nubes…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Habéis descubierto que cada una de las ruinas del interior de la jungla tiene un patrón de símbolos característico que coincide con los que aparecen en las seis columnas. Al girar las columnas para que formen estos patrones, una criatura serpentina desciende de las nubes…"
+        }
+      ]
+    },
+    {
+      "bloque": 8,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap5_a_acto_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_a_acto_2b",
+          "campo": "audio",
+          "etiqueta": "Acto 2b: Entrando en K'n-yan"
+        }
+      ],
+      "sourceText": "Con un grave retumbar que hace temblar el suelo del exterior, algo se mueve en el interior de la caverna. Los seis obeliscos se meten en el suelo siguiendo una secuencia determinada mientras giran. La criatura serpiente que protegía la caverna emite un chillido de odio e ira antes de marcharse volando y desaparecer tras los árboles. Una a una, las columnas de piedra desaparecen en el suelo, y la Tierra deja de temblar.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Con un grave retumbar que hace temblar el suelo del exterior, algo se mueve en el interior de la caverna. Los seis obeliscos se meten en el suelo siguiendo una secuencia determinada mientras giran. La criatura serpiente que protegía la caverna emite un chillido de odio e ira antes de marcharse volando y desaparecer tras los árboles. Una a una, las columnas de piedra desaparecen en el suelo, y la Tierra deja de temblar."
+        }
+      ]
+    },
+    {
+      "bloque": 8,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap5_a_plan_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_a_plan_1a",
+          "campo": "audio",
+          "etiqueta": "Plan 1a: El corazón de la jungla"
+        }
+      ],
+      "sourceText": "Ahora estáis en lo más profundo de la jungla, rodeados por todas partes de tierra virgen sin explorar. A vuestro alrededor, la selva canta, con letras interpretadas por cada insecto que hace ruido, cada rama de árbol que se parte y cada serpiente que sisea.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ahora estáis en lo más profundo de la jungla, rodeados por todas partes de tierra virgen sin explorar. A vuestro alrededor, la selva canta, con letras interpretadas por cada insecto que hace ruido, cada rama de árbol que se parte y cada serpiente que sisea."
+        }
+      ]
+    },
+    {
+      "bloque": 8,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap5_a_plan_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_a_plan_1b",
+          "campo": "audio",
+          "etiqueta": "Plan 1b: ¿Estamos solos?"
+        }
+      ],
+      "sourceText": "Tras explorar la selva durante horas, llegáis a lo alto de un empinado risco, desde el que se ve gran parte de la zona circundante. Unas imposibles criaturas aladas graznan en el cielo, volando en círculos sobre la entrada de la caverna como buitres que esperan su comida. Desde este punto de observación, quizá podáis ver las amenazas que se aproximan a través de la vegetación de abajo. Si tuvierais algo que os ayudase a ver a más distancia…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Tras explorar la selva durante horas, llegáis a lo alto de un empinado risco, desde el que se ve gran parte de la zona circundante. Unas imposibles criaturas aladas graznan en el cielo, volando en círculos sobre la entrada de la caverna como buitres que esperan su comida. Desde este punto de observación, quizá podáis ver las amenazas que se aproximan a través de la vegetación de abajo. Si tuvierais algo que os ayudase a ver a más distancia…"
+        }
+      ]
+    },
+    {
+      "bloque": 8,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap5_a_plan_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_a_plan_2a",
+          "campo": "audio",
+          "etiqueta": "Plan 2a: Sol crepuscular"
+        }
+      ],
+      "sourceText": "El día avanza rápidamente. A través del grueso follaje de los árboles, notas que el sol comienza a acercarse al horizonte. La luz del cielo se va atenuando hacia el este. Pronto, la jungla quedará cubierta por la oscuridad, y tendréis que deteneros y acampar para pasar la noche.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El día avanza rápidamente. A través del grueso follaje de los árboles, notas que el sol comienza a acercarse al horizonte. La luz del cielo se va atenuando hacia el este. Pronto, la jungla quedará cubierta por la oscuridad, y tendréis que deteneros y acampar para pasar la noche."
+        }
+      ]
+    },
+    {
+      "bloque": 8,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap5_a_plan_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_a_plan_2b",
+          "campo": "audio",
+          "etiqueta": "Plan 2b: La noche cae en la jungla"
+        }
+      ],
+      "sourceText": "La noche llega rápidamente, bañando la selva con una tenue luz de luna. Los sonidos de la jungla cambian medida que las criaturas nocturnas empiezan a salir. En poco tiempo, el aire se llena con el zumbido y los ruidos de extraños insectos y de bestias aún más extrañas, cuya identidad sois incapaces de determinar.\nLos peligros de las horas nocturnas son demasiado grandes como para ignorarlos, y la oscuridad os dificulta el estudio de los símbolos y patrones necesarios para mover los pilares de forma correcta. No tenéis más remedio que acampar y seguir la exploración por la mañana.",
+      "ajustes": [
+        [
+          "cambian medida",
+          "cambian a medida"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La noche llega rápidamente, bañando la selva con una tenue luz de luna. Los sonidos de la jungla cambian a medida que las criaturas nocturnas empiezan a salir. En poco tiempo, el aire se llena con el zumbido y los ruidos de extraños insectos y de bestias aún más extrañas, cuya identidad sois incapaces de determinar.\nLos peligros de las horas nocturnas son demasiado grandes como para ignorarlos, y la oscuridad os dificulta el estudio de los símbolos y patrones necesarios para mover los pilares de forma correcta. No tenéis más remedio que acampar y seguir la exploración por la mañana."
+        }
+      ]
+    },
+    {
+      "bloque": 9,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap5_b_acto_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_b_acto_1a",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: Caverna de la era olvidada"
+        }
+      ],
+      "sourceText": "Las vastas cavernas subterráneas de K’n-yan son frías y demasiado tranquilas. Hay ruinas olvidadas y diseminadas por vuestro camino hacia el Nexo de N’kai. ¿Qué ocurrió en este antiguo y olvidado lugar? ¿Estuvieron estas ruinas ocupadas por humanos alguna vez? ¿O por una especie mucho anterior?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las vastas cavernas subterráneas de K’n-yan son frías y demasiado tranquilas. Hay ruinas olvidadas y diseminadas por vuestro camino hacia el Nexo de N’kai. ¿Qué ocurrió en este antiguo y olvidado lugar? ¿Estuvieron estas ruinas ocupadas por humanos alguna vez? ¿O por una especie mucho anterior?"
+        }
+      ]
+    },
+    {
+      "bloque": 9,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap5_b_acto_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_b_acto_1b",
+          "campo": "audio",
+          "etiqueta": "Acto 1b: En círculos"
+        }
+      ],
+      "sourceText": "Con pocos puntos de referencia que tomar por los oscuros y solitarios túneles, debéis confiar en vuestra agudeza mental y sentido de la orientación para seguir avanzando sin perderos. Si tuvierais algún modo sencillo de marcar los lugares que ya habéis visitado…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Con pocos puntos de referencia que tomar por los oscuros y solitarios túneles, debéis confiar en vuestra agudeza mental y sentido de la orientación para seguir avanzando sin perderos. Si tuvierais algún modo sencillo de marcar los lugares que ya habéis visitado…"
+        }
+      ]
+    },
+    {
+      "bloque": 9,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap5_b_acto_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_b_acto_2a",
+          "campo": "audio",
+          "etiqueta": "Acto 2a: Descenso a la oscuridad"
+        }
+      ],
+      "sourceText": "Cuanto más descendéis por la fría oscuridad, más sentís el aplastador peso del mundo sobre vosotros, y la mareante realidad del mundo que tenéis debajo. De pronto, ansiáis estar en la superficie, y os preguntáis si alguna vez volveréis a ver el cielo.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cuanto más descendéis por la fría oscuridad, más sentís el aplastador peso del mundo sobre vosotros, y la mareante realidad del mundo que tenéis debajo. De pronto, ansiáis estar en la superficie, y os preguntáis si alguna vez volveréis a ver el cielo."
+        }
+      ]
+    },
+    {
+      "bloque": 9,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap5_b_acto_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_b_acto_2b",
+          "campo": "audio",
+          "etiqueta": "Acto 2b: Hacia Yoth"
+        }
+      ],
+      "sourceText": "Ante vosotros se encuentra un ornamentado umbral con elaboradas decoraciones, y un disco de piedra apartado a un lado para revelar el reino infernal que hay más allá. Las cavernas del otro lado están bañadas por un brillo rojo. Las estatuas y grabados con temática de serpiente que hay en las paredes os dicen que vais por el camino correcto.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ante vosotros se encuentra un ornamentado umbral con elaboradas decoraciones, y un disco de piedra apartado a un lado para revelar el reino infernal que hay más allá. Las cavernas del otro lado están bañadas por un brillo rojo. Las estatuas y grabados con temática de serpiente que hay en las paredes os dicen que vais por el camino correcto."
+        }
+      ]
+    },
+    {
+      "bloque": 9,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap5_b_plan_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_b_plan_1a",
+          "campo": "audio",
+          "etiqueta": "Plan 1a: Las cavernas solitarias"
+        }
+      ],
+      "sourceText": "Aunque la mayor parte de este sistema de cavernas es natural y no ha sido tocado por la humanidad, os asombra encontrar señales de que una antigua civilización vivió en esta zona.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Aunque la mayor parte de este sistema de cavernas es natural y no ha sido tocado por la humanidad, os asombra encontrar señales de que una antigua civilización vivió en esta zona."
+        }
+      ]
+    },
+    {
+      "bloque": 9,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap5_b_plan_1b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_b_plan_1b",
+          "campo": "segments[0].src",
+          "etiqueta": "Plan 1b: La venganza de las serpientes",
+          "tituloSegmento": "Si el Heraldo sigue vivo:"
+        }
+      ],
+      "sourceText": "Desde la entrada que tenéis detrás, un siseo amenazador y un cascabeleo demasiado familiar os paraliza de terror. Agarráis el arma más cercana que podéis encontrar y os volvéis con las manos temblorosas por el miedo. ¿Cómo os ha seguido hasta aquí? ¿Cuándo acabará esta terrible caza?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Desde la entrada que tenéis detrás, un siseo amenazador y un cascabeleo demasiado familiar os paraliza de terror. Agarráis el arma más cercana que podéis encontrar y os volvéis con las manos temblorosas por el miedo. ¿Cómo os ha seguido hasta aquí? ¿Cuándo acabará esta terrible caza?"
+        }
+      ]
+    },
+    {
+      "bloque": 9,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap5_b_plan_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_b_plan_2a",
+          "campo": "audio",
+          "etiqueta": "Plan 2a: Ojos en la oscuridad"
+        }
+      ],
+      "sourceText": "Brillantes ojos amarillos os observan desde todos lados mientras seguís adentrándoos en la caverna. Los radiantes orbes se desvanecen cuando los ilumináis, y reaparecen en cuanto vuelve la oscuridad.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Brillantes ojos amarillos os observan desde todos lados mientras seguís adentrándoos en la caverna. Los radiantes orbes se desvanecen cuando los ilumináis, y reaparecen en cuanto vuelve la oscuridad."
+        }
+      ]
+    },
+    {
+      "bloque": 9,
+      "pista": 8,
+      "output": "audios/cap1/campaign/era/cap5_b_plan_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_5_b_plan_2b",
+          "campo": "audio",
+          "etiqueta": "Plan 2b: Las cavernas se desmoronan"
+        }
+      ],
+      "sourceText": "Sin previo aviso, un estruendo ensordecedor retumba por toda la cueva, y el suelo que tenéis bajo los pies tiembla con una fuerza tremenda. Del techo de la caverna comienzan a caer estalactitas y trozos de rocas partidas que golpean el suelo a vuestro alrededor, haciendo que aparezcan grietas en la piedra.\n-¡Tenemos que salir de aquí! -le gritáis a Ichtaca, pero para cuando os dais cuenta de lo que va a suceder, ya es demasiado tarde. El suelo cede bajo vuestros pies y empezáis a caer, precipitándoos en las profundidades…",
+      "ajustes": [
+        [
+          "-¡Tenemos",
+          "¡Tenemos"
+        ],
+        [
+          "-le gritáis",
+          "le gritáis"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Sin previo aviso, un estruendo ensordecedor retumba por toda la cueva, y el suelo que tenéis bajo los pies tiembla con una fuerza tremenda. Del techo de la caverna comienzan a caer estalactitas y trozos de rocas partidas que golpean el suelo a vuestro alrededor, haciendo que aparezcan grietas en la piedra.\n¡Tenemos que salir de aquí! le gritáis a Ichtaca, pero para cuando os dais cuenta de lo que va a suceder, ya es demasiado tarde. El suelo cede bajo vuestros pies y empezáis a caer, precipitándoos en las profundidades…"
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap6_acto_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_acto_1a",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: Explorando Pnakotus"
+        }
+      ],
+      "sourceText": "Salir de esta extraña ciudad podría ser más difícil de lo que pensabais. Sus salas son infinitas y están llenas con todo tipo de complejas máquinas futuristas.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Salir de esta extraña ciudad podría ser más difícil de lo que pensabais. Sus salas son infinitas y están llenas con todo tipo de complejas máquinas futuristas."
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap6_acto_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_acto_1b",
+          "campo": "audio",
+          "etiqueta": "Acto 1b: Encontrar tu camino"
+        }
+      ],
+      "sourceText": "Exploráis la zona cercana a vuestra sala de interrogatorios durante un tiempo, descubriendo más sobre la ciudad y sus moradores. Es un lugar de conocimiento e investigación, habitada por seres que se llaman a sí mismos la Gran Raza de Yith. Por la mayor parte, los yithianos os permiten explorar la ciudad, encontráis un panel anclado en la pared. Es un dispositivo tecnológico que no podéis esperar entender. Mientras estáis frente a él, perplejos, uno de vuestros observadores se acerca cautelosamente. Para vuestra sorpresa, la pared que tenéis delante se abre y revela otra serie de salas. La criatura se hace a un lado para dejaros pasar.",
+      "ajustes": [
+        [
+          "explorar la ciudad, encontráis",
+          "explorar la ciudad. Encontráis"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Exploráis la zona cercana a vuestra sala de interrogatorios durante un tiempo, descubriendo más sobre la ciudad y sus moradores. Es un lugar de conocimiento e investigación, habitada por seres que se llaman a sí mismos la Gran Raza de Yith. Por la mayor parte, los yithianos os permiten explorar la ciudad. Encontráis un panel anclado en la pared. Es un dispositivo tecnológico que no podéis esperar entender. Mientras estáis frente a él, perplejos, uno de vuestros observadores se acerca cautelosamente. Para vuestra sorpresa, la pared que tenéis delante se abre y revela otra serie de salas. La criatura se hace a un lado para dejaros pasar."
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap6_acto_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_acto_2a",
+          "campo": "audio",
+          "etiqueta": "Acto 2a: Acceso restringido"
+        }
+      ],
+      "sourceText": "Debéis encontrar un camino de vuelta a casa. Si los yithianos pueden traeros a este lugar, seguramente debe de haber una forma de regresar…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Debéis encontrar un camino de vuelta a casa. Si los yithianos pueden traeros a este lugar, seguramente debe de haber una forma de regresar…"
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap6_acto_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_acto_2b",
+          "campo": "audio",
+          "etiqueta": "Acto 2b: El proceso"
+        }
+      ],
+      "sourceText": "Creéis haber descubierto el proceso que emplean los yithianos para transportaros aquí. Pero la verdad es difícil de aceptar. Nunca trajeron vuestros cuerpos a este lugar. Vuestra mente ha sido transferida al cuerpo de una de estas criaturas. En alguna parte, y en otro tiempo, una de las denostadas criaturas habita en cada uno de vuestros cuerpos.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Creéis haber descubierto el proceso que emplean los yithianos para transportaros aquí. Pero la verdad es difícil de aceptar. Nunca trajeron vuestros cuerpos a este lugar. Vuestra mente ha sido transferida al cuerpo de una de estas criaturas. En alguna parte, y en otro tiempo, una de las denostadas criaturas habita en cada uno de vuestros cuerpos."
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap6_acto_3a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_acto_3a",
+          "campo": "audio",
+          "etiqueta": "Acto 3a: Recuperación"
+        }
+      ],
+      "sourceText": "Habéis reunido el conocimiento necesario para recuperar vuestros cuerpos, pero antes de que podáis iniciar el proceso, debéis expandir vuestras mentes.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Habéis reunido el conocimiento necesario para recuperar vuestros cuerpos, pero antes de que podáis iniciar el proceso, debéis expandir vuestras mentes."
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap6_acto_3b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_acto_3b",
+          "campo": "audio",
+          "etiqueta": "Acto 3b: Regreso al futuro"
+        }
+      ],
+      "sourceText": "La máquina zumba con una intensa vibración. Han hecho falta muchas horas para construirla, y habéis tenido que fabricarla en secreto, empleando el conocimiento reunido en las distintas zonas de la ciudad. Es un extraño dispositivo con barras, ruedas y cristal, del tamaño de un archivador pequeño. Un espejo circular que hay en su centro os devuelve vuestros reflejos alienígenas.\nActiváis el dispositivo, y notáis un tirón en vuestra psique que estira vuestra consciencia por el éter del tiempo y el espacio. Los recuerdos regresan en tropel.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La máquina zumba con una intensa vibración. Han hecho falta muchas horas para construirla, y habéis tenido que fabricarla en secreto, empleando el conocimiento reunido en las distintas zonas de la ciudad. Es un extraño dispositivo con barras, ruedas y cristal, del tamaño de un archivador pequeño. Un espejo circular que hay en su centro os devuelve vuestros reflejos alienígenas.\nActiváis el dispositivo, y notáis un tirón en vuestra psique que estira vuestra consciencia por el éter del tiempo y el espacio. Los recuerdos regresan en tropel."
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap6_plan_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_plan_1a",
+          "campo": "audio",
+          "etiqueta": "Plan 1a: Ciudad de la Gran Raza"
+        }
+      ],
+      "sourceText": "De algún modo, habéis despertado en una ciudad futurista, habitada por extrañas criaturas alienígenas que escapan a vuestra imaginación. Debéis explorar este extraño lugar si queréis encontrar una vía de escape, pero os cuesta acostumbraros a vuestros nuevos cuerpos.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "De algún modo, habéis despertado en una ciudad futurista, habitada por extrañas criaturas alienígenas que escapan a vuestra imaginación. Debéis explorar este extraño lugar si queréis encontrar una vía de escape, pero os cuesta acostumbraros a vuestros nuevos cuerpos."
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 8,
+      "output": "audios/cap1/campaign/era/cap6_plan_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_plan_1b",
+          "campo": "audio",
+          "etiqueta": "Plan 1b: El replicador"
+        }
+      ],
+      "sourceText": "Mientras recorréis estas extrañas salas, os topáis con una estancia que no habíais visto antes. Está llena de artefactos y objetos de todo tipo, pertenecientes a distintas civilizaciones. Muchos de ellos coinciden con las descripciones que les disteis a los habitantes de la ciudad: descripciones del equipo que llevabais encima la primera vez que os encontrasteis a las criaturas. ¿Han replicado de algún modo los objetos que teníais? Os lleváis lo que podéis y seguís explorando.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Mientras recorréis estas extrañas salas, os topáis con una estancia que no habíais visto antes. Está llena de artefactos y objetos de todo tipo, pertenecientes a distintas civilizaciones. Muchos de ellos coinciden con las descripciones que les disteis a los habitantes de la ciudad: descripciones del equipo que llevabais encima la primera vez que os encontrasteis a las criaturas. ¿Han replicado de algún modo los objetos que teníais? Os lleváis lo que podéis y seguís explorando."
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 9,
+      "output": "audios/cap1/campaign/era/cap6_plan_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_plan_2a",
+          "campo": "audio",
+          "etiqueta": "Plan 2a: Recuerdos perdidos"
+        }
+      ],
+      "sourceText": "Poco a poco, los recuerdos de vuestra vida anterior empiezan a desvanecerse. Los acontecimientos más recientes son los primeros en desaparecer, pero pronto comenzáis a perder lo que conforma vuestra identidad humana.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Poco a poco, los recuerdos de vuestra vida anterior empiezan a desvanecerse. Los acontecimientos más recientes son los primeros en desaparecer, pero pronto comenzáis a perder lo que conforma vuestra identidad humana."
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 10,
+      "output": "audios/cap1/campaign/era/cap6_plan_2b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_plan_2b",
+          "campo": "segments[0].src",
+          "etiqueta": "Plan 2b: Memoria final",
+          "tituloSegmento": "Si un investigador tiene un colgante, ese investigador lee lo siguiente:"
+        }
+      ],
+      "sourceText": "Cuanto más y más tiempo pasas en la ciudad alienígena, tus recuerdos del pasado siguen desvaneciéndose. Entonces, una chispa de esperanza vuelve a ti, y recuerdas un objeto que llevabas contigo y que te reconfortaba en los momentos difíciles. Revisas los objetos que los yithianos replicaron gracias a vuestras descripciones y allí lo encuentras: un colgante con una cadena de plata. Al cogerlo, tu identidad real vuelve a ti como una marea.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cuanto más y más tiempo pasas en la ciudad alienígena, tus recuerdos del pasado siguen desvaneciéndose. Entonces, una chispa de esperanza vuelve a ti, y recuerdas un objeto que llevabas contigo y que te reconfortaba en los momentos difíciles. Revisas los objetos que los yithianos replicaron gracias a vuestras descripciones y allí lo encuentras: un colgante con una cadena de plata. Al cogerlo, tu identidad real vuelve a ti como una marea."
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 11,
+      "output": "audios/cap1/campaign/era/cap6_plan_3a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_plan_3a",
+          "campo": "audio",
+          "etiqueta": "Plan 3a: Perdiendo la humanidad"
+        }
+      ],
+      "sourceText": "¿Cuánto tiempo ha pasado? ¿Días? ¿Semanas?\n\n…¿Años?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "¿Cuánto tiempo ha pasado? ¿Días? ¿Semanas?\n\n…¿Años?"
+        }
+      ]
+    },
+    {
+      "bloque": 10,
+      "pista": 12,
+      "output": "audios/cap1/campaign/era/cap6_plan_3b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_6_plan_3b",
+          "campo": "audio",
+          "etiqueta": "Plan 3b: Existencia alienígena"
+        }
+      ],
+      "sourceText": "Olvidáis todo lo que fuisteis. Vuestros nombres y vuestra humanidad se pierden. Sin embargo, la ciudad perdida de Pnakotus os llama, y sus pacíficas salas contienen verdaderos tesoros de conocimientos más vastos que nada que vuestras mentes hubieran podido comprender antes de vuestra llegada aquí. Vuestra misión se pierde en la confusión, y vivís vuestros días con la Gran Raza de Yith, hasta que un día…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Olvidáis todo lo que fuisteis. Vuestros nombres y vuestra humanidad se pierden. Sin embargo, la ciudad perdida de Pnakotus os llama, y sus pacíficas salas contienen verdaderos tesoros de conocimientos más vastos que nada que vuestras mentes hubieran podido comprender antes de vuestra llegada aquí. Vuestra misión se pierde en la confusión, y vivís vuestros días con la Gran Raza de Yith, hasta que un día…"
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap7_acto_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_acto_1a",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: Viaje hacia el nexo"
+        }
+      ],
+      "sourceText": "La duda y el horror crecieron en mí mientras continuaba el descenso por la escalera, que parecía no tener fin. ¿La cosa no se detendría nunca?\n– H. P. Lovecraft y Zealia Bishop, El túmulo",
+      "ajustes": [
+        [
+          "– H. P.",
+          "Hache Pe"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La duda y el horror crecieron en mí mientras continuaba el descenso por la escalera, que parecía no tener fin. ¿La cosa no se detendría nunca?\nHache Pe Lovecraft y Zealia Bishop, El túmulo."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap7_plan_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_1a",
+          "campo": "audio",
+          "etiqueta": "Plan 1a: Comienza el descenso"
+        }
+      ],
+      "sourceText": "Lenta y cautelosamente, comenzáis el descenso hacia las cavernas de roja luz de Yoth. Todo está tranquilo, y en los túneles que os rodean sólo oís el crujir de la piedra y el sonido de vuestras pisadas.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Lenta y cautelosamente, comenzáis el descenso hacia las cavernas de roja luz de Yoth. Todo está tranquilo, y en los túneles que os rodean sólo oís el crujir de la piedra y el sonido de vuestras pisadas."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap7_plan_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_1b",
+          "campo": "audio",
+          "etiqueta": "Plan 1b: Ciudad de los malditos"
+        }
+      ],
+      "sourceText": "Las ruinas de las serpientes son antiguas, decrépitas y desprovistas de vida. Casi todas sus estructuras se han derrumbado, pero quedan rastros de sus grandes ciudades, junto con estatuas e ídolos de sus dioses. Este reino debió de haber sido abandonado hace mucho tiempo.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las ruinas de las serpientes son antiguas, decrépitas y desprovistas de vida. Casi todas sus estructuras se han derrumbado, pero quedan rastros de sus grandes ciudades, junto con estatuas e ídolos de sus dioses. Este reino debió de haber sido abandonado hace mucho tiempo."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap7_plan_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_2a",
+          "campo": "audio",
+          "etiqueta": "Plan 2a: Descenso horrendo"
+        }
+      ],
+      "sourceText": "De los túneles que os rodean comienzan a surgir siseos. Ojos de serpiente os miran siniestramente desde la oscuridad mientras tratáis de evitar toparos con las criaturas que permanecen en este reino. Recorréis estrechos túneles y os ocultáis tras paredes rotas y columnas medio caídas.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "De los túneles que os rodean comienzan a surgir siseos. Ojos de serpiente os miran siniestramente desde la oscuridad mientras tratáis de evitar toparos con las criaturas que permanecen en este reino. Recorréis estrechos túneles y os ocultáis tras paredes rotas y columnas medio caídas."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap7_plan_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_2b",
+          "campo": "audio",
+          "etiqueta": "Plan 2b: Fuente de veneno"
+        }
+      ],
+      "sourceText": "Pasáis por un claro de tierra agrietada que antaño pudo haber sido una plaza. En el centro de la misma se yerguen los restos medio derruidos de una fuente de piedra, totalmente seca. En el fondo de su pilón hay un pegote de un cieno negro de consistencia melosa.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Pasáis por un claro de tierra agrietada que antaño pudo haber sido una plaza. En el centro de la misma se yerguen los restos medio derruidos de una fuente de piedra, totalmente seca. En el fondo de su pilón hay un pegote de un cieno negro de consistencia melosa."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap7_plan_3a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_3a",
+          "campo": "audio",
+          "etiqueta": "Plan 3a: Cavernas sin fin"
+        }
+      ],
+      "sourceText": "Ahora estáis convencidos de ello: estas cavernas no tienen fin. Deben de abarcar toda la capa subterránea de la Tierra. ¿Llegaréis alguna vez al Nexo? ¿Lograréis volver a casa?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ahora estáis convencidos de ello: estas cavernas no tienen fin. Deben de abarcar toda la capa subterránea de la Tierra. ¿Llegaréis alguna vez al Nexo? ¿Lograréis volver a casa?"
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap7_plan_3b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_3b",
+          "campo": "audio",
+          "etiqueta": "Plan 3b: En las profundidades de la Tierra"
+        }
+      ],
+      "sourceText": "El camino de delante está bloqueado por un repentino risco de roca. Empezáis a buscar una forma de rodearlo cuando de repente, oís siseos y chillidos a vuestra espalda, y la zona queda bañada de una ígnea luz anaranjada. Las serpientes se aproximan; ¡uno de vosotros debe trepar para ponerse a salvo y ayudar a subir a los demás!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El camino de delante está bloqueado por un repentino risco de roca. Empezáis a buscar una forma de rodearlo cuando de repente, oís siseos y chillidos a vuestra espalda, y la zona queda bañada de una ígnea luz anaranjada. Las serpientes se aproximan; ¡uno de vosotros debe trepar para ponerse a salvo y ayudar a subir a los demás!"
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 8,
+      "output": "audios/cap1/campaign/era/cap7_plan_4a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_4a",
+          "campo": "audio",
+          "etiqueta": "Plan 4a: Ciudad de sangre"
+        }
+      ],
+      "sourceText": "Las cavernas han dejado de estar en silencio. Los gritos airados y el cascabeleo de las serpientes os rodean por todas partes, apremiándoos a seguir adelante. El antinatural brillo rojo de la caverna se vuelve más intenso. Bajo esta luz roja, las ciudades de Yoth adoptan otro aspecto: ya no son una fuerte de conocimientos ocultos, sino un lugar de animadversión molesto por vuestra presencia.",
+      "ajustes": [
+        [
+          "fuerte de conocimientos",
+          "fuente de conocimientos"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las cavernas han dejado de estar en silencio. Los gritos airados y el cascabeleo de las serpientes os rodean por todas partes, apremiándoos a seguir adelante. El antinatural brillo rojo de la caverna se vuelve más intenso. Bajo esta luz roja, las ciudades de Yoth adoptan otro aspecto: ya no son una fuente de conocimientos ocultos, sino un lugar de animadversión molesto por vuestra presencia."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 9,
+      "output": "audios/cap1/campaign/era/cap7_plan_4b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_4b",
+          "campo": "audio",
+          "etiqueta": "Plan 4b: La persecución del durmiente"
+        }
+      ],
+      "sourceText": "El estridente ruido de cascabeles de serpientes surge de pronto por toda la caverna. Habéis entrado en un territorio en el que la humanidad nunca debía entrar. La ensordecedora alarma os perfora los tímpanos y hace que os sangren los oídos. Vuestros sentidos están abrumados, y os cubrís las orejas en vano. No podéis oír vuestros propios pensamientos. Finalmente, la advertencia acaba, y os queda el incontrolable impulso de huir. Sin embargo, sabéis que si huis ahora, vuestras acciones pondrían en peligro a toda la humanidad. Valerosa o neciamente, seguís adelante.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El estridente ruido de cascabeles de serpientes surge de pronto por toda la caverna. Habéis entrado en un territorio en el que la humanidad nunca debía entrar. La ensordecedora alarma os perfora los tímpanos y hace que os sangren los oídos. Vuestros sentidos están abrumados, y os cubrís las orejas en vano. No podéis oír vuestros propios pensamientos. Finalmente, la advertencia acaba, y os queda el incontrolable impulso de huir. Sin embargo, sabéis que si huis ahora, vuestras acciones pondrían en peligro a toda la humanidad. Valerosa o neciamente, seguís adelante."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 10,
+      "output": "audios/cap1/campaign/era/cap7_plan_5a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_5a",
+          "campo": "audio",
+          "etiqueta": "Plan 5a: Una furia que hace temblar la Tierra"
+        }
+      ],
+      "sourceText": "Las serpientes han despertado algo mucho más grande y letal que nada contra lo que os hayáis enfrentado en este viaje. Pálidos, sudorosos y aterrados, os apresuráis a buscar una salida… cualquier salida.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las serpientes han despertado algo mucho más grande y letal que nada contra lo que os hayáis enfrentado en este viaje. Pálidos, sudorosos y aterrados, os apresuráis a buscar una salida… cualquier salida."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 11,
+      "output": "audios/cap1/campaign/era/cap7_plan_5b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_5b",
+          "campo": "segments[0].src",
+          "etiqueta": "Plan 5b: Yig emerge",
+          "tituloSegmento": "Si Yig está puesto aparte:"
+        }
+      ],
+      "sourceText": "El suelo tiembla con cada paso que da la descomunal criatura. Aplasta la piedra bajo sus poderosos pies, atravesando las paredes con sus escamosas garras. Clava en vosotros sus ojos llenos de odio, desencajando la mandíbula en una cruel demostración de hambre.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El suelo tiembla con cada paso que da la descomunal criatura. Aplasta la piedra bajo sus poderosos pies, atravesando las paredes con sus escamosas garras. Clava en vosotros sus ojos llenos de odio, desencajando la mandíbula en una cruel demostración de hambre."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 12,
+      "output": "audios/cap1/campaign/era/cap7_plan_6a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_6a",
+          "campo": "audio",
+          "etiqueta": "Plan 6a: Las profundidades rojas"
+        }
+      ],
+      "sourceText": "Cuanto mayor es la profundidad de vuestro descenso, más brillante y penetrante se vuelve el brillo rojo de las cavernas. Si no supierais que no es así, pensaríais que estáis bajando a las mismísimas profundidades del infierno.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cuanto mayor es la profundidad de vuestro descenso, más brillante y penetrante se vuelve el brillo rojo de las cavernas. Si no supierais que no es así, pensaríais que estáis bajando a las mismísimas profundidades del infierno."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 13,
+      "output": "audios/cap1/campaign/era/cap7_plan_6b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_6b",
+          "campo": "audio",
+          "etiqueta": "Plan 6b: El mordisco final de las serpientes"
+        }
+      ],
+      "sourceText": "Nada puede detener a los ciudadanos de Yoth. Brotan de lugares ocultos por todas partes, siseando siniestras maldiciones. Las cuevas están sumidas en el caos, y las serpientes se aproximan.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Nada puede detener a los ciudadanos de Yoth. Brotan de lugares ocultos por todas partes, siseando siniestras maldiciones. Las cuevas están sumidas en el caos, y las serpientes se aproximan."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 14,
+      "output": "audios/cap1/campaign/era/cap7_plan_7a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_7a",
+          "campo": "audio",
+          "etiqueta": "Plan 7a: VENGANZA"
+        }
+      ],
+      "sourceText": "Nunca deberíais haber venido aquí.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Nunca deberíais haber venido aquí."
+        }
+      ]
+    },
+    {
+      "bloque": 11,
+      "pista": 15,
+      "output": "audios/cap1/campaign/era/cap7_plan_7b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_7_plan_7b",
+          "campo": "audio",
+          "etiqueta": "Plan 7b: El abismo"
+        }
+      ],
+      "sourceText": "Las serpientes os persiguen incesantemente por los túneles y ciudades en ruinas de Yoth, sin daros cuartel, sin descanso, sin posibilidad de escapar. No tenéis ninguna esperanza de esconderos ante sus agudos sentidos, ni podéis seguir corriendo mucho más tiempo. Desesperados por encontrar un modo de eludirlos, el que sea, corréis hacia un abismo cercano. Un estrecho puente cruza el vacío. Bajo él, un negro abismo sin fondo devora la roja luz de Yoth.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las serpientes os persiguen incesantemente por los túneles y ciudades en ruinas de Yoth, sin daros cuartel, sin descanso, sin posibilidad de escapar. No tenéis ninguna esperanza de esconderos ante sus agudos sentidos, ni podéis seguir corriendo mucho más tiempo. Desesperados por encontrar un modo de eludirlos, el que sea, corréis hacia un abismo cercano. Un estrecho puente cruza el vacío. Bajo él, un negro abismo sin fondo devora la roja luz de Yoth."
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap8_acto_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_1a",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: Mundos más allá"
+        }
+      ],
+      "sourceText": "Las energías del Nexo giran en el suelo en el nivel inferior, invitándoos a entrar. No sabríais decir si es cosa de ciencia o de magia. Es una especie de portal, eso sí lo entendéis… pero ¿un portal adónde?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las energías del Nexo giran en el suelo en el nivel inferior, invitándoos a entrar. No sabríais decir si es cosa de ciencia o de magia. Es una especie de portal, eso sí lo entendéis… pero ¿un portal adónde?"
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap8_acto_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_1b",
+          "campo": "audio",
+          "etiqueta": "Acto 1b: Regreso a otro tiempo"
+        }
+      ],
+      "sourceText": "Cada vez que atravesáis el Nexo, os acercáis un poco más a vuestro destino final: un lugar que existe fuera de los límites del tiempo y el espacio…",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cada vez que atravesáis el Nexo, os acercáis un poco más a vuestro destino final: un lugar que existe fuera de los límites del tiempo y el espacio…"
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap8_acto_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_2a",
+          "campo": "audio",
+          "etiqueta": "Acto 2a: En busca de la Hermandad"
+        }
+      ],
+      "sourceText": "En alguna parte en lo más profundo de este nexo de dos mundos se encuentra vuestro objetivo: un lugar en el que convergen las líneas temporales. Podéis verlo en destellos que se vislumbran más allá de esta realidad. Ventanas a otras líneas temporales. Un lugar extraído del tiempo y el espacio, en el que sin duda reside la Hermandad.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "En alguna parte en lo más profundo de este nexo de dos mundos se encuentra vuestro objetivo: un lugar en el que convergen las líneas temporales. Podéis verlo en destellos que se vislumbran más allá de esta realidad. Ventanas a otras líneas temporales. Un lugar extraído del tiempo y el espacio, en el que sin duda reside la Hermandad."
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap8_acto_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_2b",
+          "campo": "audio",
+          "etiqueta": "Acto 2b: Portales a otros tiempos"
+        }
+      ],
+      "sourceText": "Lo que veis ante vosotros es verdaderamente impactante. A lo largo de estas salas hay cientos de ventanas que dan tanto a lugares antiguos como futuristas: civilizaciones que antaño fueron grandes y que llegaron incluso antes de los registros más tempranos de historia conocida, y otras más que aún están por llegar. El peso psicológico de este descubrimiento es casi más de lo que vuestras mentes pueden soportar. Los humanos no son ni dueños ni custodios de la Tierra. Son una mera nota a pie de página de una historia mucho más larga: una historia que está a punto de ser revisada.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Lo que veis ante vosotros es verdaderamente impactante. A lo largo de estas salas hay cientos de ventanas que dan tanto a lugares antiguos como futuristas: civilizaciones que antaño fueron grandes y que llegaron incluso antes de los registros más tempranos de historia conocida, y otras más que aún están por llegar. El peso psicológico de este descubrimiento es casi más de lo que vuestras mentes pueden soportar. Los humanos no son ni dueños ni custodios de la Tierra. Son una mera nota a pie de página de una historia mucho más larga: una historia que está a punto de ser revisada."
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap8_acto_3a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_3a",
+          "campo": "audio",
+          "etiqueta": "Acto 3a: La reliquia yithiana"
+        }
+      ],
+      "sourceText": "Si queréis reparar las líneas temporales destrozadas, tendréis que encontrar la Reliquia de las eras y aprender a controlar su poder..",
+      "ajustes": [
+        [
+          "poder..",
+          "poder."
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Si queréis reparar las líneas temporales destrozadas, tendréis que encontrar la Reliquia de las eras y aprender a controlar su poder."
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap8_acto_3b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_3b",
+          "campo": "segments[0].src",
+          "etiqueta": "Acto 3b: La reliquia es la clave",
+          "tituloSegmento": "Inicio"
+        }
+      ],
+      "sourceText": "Tenéis en las manos la clave para arreglarlo todo. Zumba y vibra con un poder inmenso, un poder que parece crecer y florecer al visitar otras líneas temporales.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Tenéis en las manos la clave para arreglarlo todo. Zumba y vibra con un poder inmenso, un poder que parece crecer y florecer al visitar otras líneas temporales."
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 7,
+      "output": "audios/cap1/campaign/era/cap8_acto_3b_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_3b",
+          "campo": "segments[1].src",
+          "etiqueta": "Acto 3b: La reliquia es la clave",
+          "tituloSegmento": "Si Ichtaca está en contra de los investigadores:"
+        }
+      ],
+      "sourceText": "La cosa que antes fuera vuestra compañera se desliza desde la oscuridad, siseando: -¡Yig triunfará! ¡Recuperemos Valusia!",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La cosa que antes fuera vuestra compañera se desliza desde la oscuridad, siseando:"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "¡Yig triunfará! ¡Recuperemos Valusia!"
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 8,
+      "output": "audios/cap1/campaign/era/cap8_acto_3b_3.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_3b",
+          "campo": "segments[2].src",
+          "etiqueta": "Acto 3b: La reliquia es la clave",
+          "tituloSegmento": "Si Alejandro está en contra de los investigadores:"
+        }
+      ],
+      "sourceText": "-¡Necios! ¿Estáis ciegos? -dice Alejandro mientras señala los mundos que hay ante él-. Vuestra especie no tiene la menos oportunidad ante los estragos del tiempo.",
+      "ajustes": [
+        [
+          "la menos oportunidad",
+          "la menor oportunidad"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "alejandro",
+          "text": "¡Necios! ¿Estáis ciegos?"
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Dice Alejandro mientras señala los mundos que hay ante él."
+        },
+        {
+          "id": 3,
+          "speaker": "alejandro",
+          "text": "Vuestra especie no tiene la menor oportunidad ante los estragos del tiempo."
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 9,
+      "output": "audios/cap1/campaign/era/cap8_acto_4a_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_4a_1",
+          "campo": "audio",
+          "etiqueta": "Acto 4a: Reparar la grieta"
+        }
+      ],
+      "sourceText": "Cada ventana que atravesáis parece dar poder a la reliquia. Cuando el artefacto esté totalmente cargado, podréis emplearlo para reparar las líneas temporales destrozadas y evitar la catástrofe.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cada ventana que atravesáis parece dar poder a la reliquia. Cuando el artefacto esté totalmente cargado, podréis emplearlo para reparar las líneas temporales destrozadas y evitar la catástrofe."
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 10,
+      "output": "audios/cap1/campaign/era/cap8_acto_4b_1.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_4b_1",
+          "campo": "audio",
+          "etiqueta": "Acto 4b: Está hecho"
+        }
+      ],
+      "sourceText": "Manipuláis el vibrante artefacto con la habilidad y conocimientos de los ingeniosos inventores de la reliquia. Es como si hubierais recibido de pronto todo el conocimiento de los antiguos que os precedieron. El poder se filtra por todas las aperturas del dispositivo. Rayos de cegadora luz brotan de las grietas que aparecen en su superficie. Sólo tenéis una oportunidad de restablecer estas realidades destrozadas. Sólo una oportunidad de arreglarlo todo.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Manipuláis el vibrante artefacto con la habilidad y conocimientos de los ingeniosos inventores de la reliquia. Es como si hubierais recibido de pronto todo el conocimiento de los antiguos que os precedieron. El poder se filtra por todas las aperturas del dispositivo. Rayos de cegadora luz brotan de las grietas que aparecen en su superficie. Sólo tenéis una oportunidad de restablecer estas realidades destrozadas. Sólo una oportunidad de arreglarlo todo."
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 11,
+      "output": "audios/cap1/campaign/era/cap8_acto_4a_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_4a_2",
+          "campo": "audio",
+          "etiqueta": "Acto 4a: Paraíso perdido"
+        }
+      ],
+      "sourceText": "Cada ventana que atravesáis parece dar poder a la reliquia. Cuando el artefacto esté totalmente cargado, ¿lo emplearéis para devolverle su antigua gloria a la civilización de serpientes de Valusia?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cada ventana que atravesáis parece dar poder a la reliquia. Cuando el artefacto esté totalmente cargado, ¿lo emplearéis para devolverle su antigua gloria a la civilización de serpientes de Valusia?"
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 12,
+      "output": "audios/cap1/campaign/era/cap8_acto_4b_2.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_4b_2",
+          "campo": "audio",
+          "etiqueta": "Acto 4b: Gloria a Valusia"
+        }
+      ],
+      "sourceText": "Ichtaca os observa con sus rasgados ojos amarillos mientras manipuláis el vibrante dispositivo que tenéis en las manos. El poder se filtra por todas las aperturas del dispositivo. Rayos de cegadora luz brotan de las grietas que aparecen en su superficie. Observáis cómo comienzan a repararse las fronteras entre las líneas temporales, y la ventana se cierra, atrapándoos en el tiempo y lugar que habéis elegido. Cuando todo acaba, la luz desaparece del artefacto. Su zumbido cesa, y nunca vuelve a sonar de nuevo.\nUn precioso sol amarillo se eleva sobre el exuberante reino de Valusia, y os preguntáis qué haréis en vuestra nueva vida.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ichtaca os observa con sus rasgados ojos amarillos mientras manipuláis el vibrante dispositivo que tenéis en las manos. El poder se filtra por todas las aperturas del dispositivo. Rayos de cegadora luz brotan de las grietas que aparecen en su superficie. Observáis cómo comienzan a repararse las fronteras entre las líneas temporales, y la ventana se cierra, atrapándoos en el tiempo y lugar que habéis elegido. Cuando todo acaba, la luz desaparece del artefacto. Su zumbido cesa, y nunca vuelve a sonar de nuevo.\nUn precioso sol amarillo se eleva sobre el exuberante reino de Valusia, y os preguntáis qué haréis en vuestra nueva vida."
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 13,
+      "output": "audios/cap1/campaign/era/cap8_acto_4a_3.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_4a_3",
+          "campo": "audio",
+          "etiqueta": "Acto 4a: Bloqueo temporal"
+        }
+      ],
+      "sourceText": "Cada ventana que atravesáis parece dar poder a la reliquia. Cuando el artefacto esté totalmente cargado, ¿lo emplearéis para evitar la destrucción de Pnakotus y de los yithianos?",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cada ventana que atravesáis parece dar poder a la reliquia. Cuando el artefacto esté totalmente cargado, ¿lo emplearéis para evitar la destrucción de Pnakotus y de los yithianos?"
+        }
+      ]
+    },
+    {
+      "bloque": 12,
+      "pista": 14,
+      "output": "audios/cap1/campaign/era/cap8_acto_4b_3.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_acto_4b_3",
+          "campo": "audio",
+          "etiqueta": "Acto 4b: Supervivencia de Pnakotus"
+        }
+      ],
+      "sourceText": "Alejandro estudia cada uno de vuestros movimientos mientras manipuláis el vibrante dispositivo que tenéis en las manos. El poder se filtra por todas las aperturas del dispositivo. Rayos de cegadora luz brotan de las grietas que aparecen en su superficie. Observáis cómo comienzan a repararse las fronteras entre las líneas temporales, y la ventana se cierra, atrapándoos en el tiempo y lugar que habéis elegido. Cuando todo acaba, la luz desaparece del artefacto. Su zumbido cesa, y nunca vuelve a sonar de nuevo.\n-Vamos, amigos -dice estoicamente Alejandro mientras señala la torre de basalto más alta de la ciudad de archivos infinitos-. Ahora puede comenzar de verdad nuestro trabajo.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Alejandro estudia cada uno de vuestros movimientos mientras manipuláis el vibrante dispositivo que tenéis en las manos. El poder se filtra por todas las aperturas del dispositivo. Rayos de cegadora luz brotan de las grietas que aparecen en su superficie. Observáis cómo comienzan a repararse las fronteras entre las líneas temporales, y la ventana se cierra, atrapándoos en el tiempo y lugar que habéis elegido. Cuando todo acaba, la luz desaparece del artefacto. Su zumbido cesa, y nunca vuelve a sonar de nuevo."
+        },
+        {
+          "id": 2,
+          "speaker": "alejandro",
+          "text": "Vamos, amigos."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Dice estoicamente Alejandro mientras señala la torre de basalto más alta de la ciudad de archivos infinitos."
+        },
+        {
+          "id": 4,
+          "speaker": "alejandro",
+          "text": "Ahora puede comenzar de verdad nuestro trabajo."
+        }
+      ]
+    },
+    {
+      "bloque": 13,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap8_plan_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_plan_1a",
+          "campo": "audio",
+          "etiqueta": "Plan 1a: Hebras de tiempo"
+        }
+      ],
+      "sourceText": "Cuando entráis en la gran sala que hay tras el umbral, el Nexo se agita. La Tierra tiembla bajo vuestros pies, y la pared se quiebra y desmorona. Fragmentos de piedra flotan en el aire sobre el Nexo. Os estáis quedando sin tiempo. La realidad comienza a resquebrajarse a vuestro alrededor.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cuando entráis en la gran sala que hay tras el umbral, el Nexo se agita. La Tierra tiembla bajo vuestros pies, y la pared se quiebra y desmorona. Fragmentos de piedra flotan en el aire sobre el Nexo. Os estáis quedando sin tiempo. La realidad comienza a resquebrajarse a vuestro alrededor."
+        }
+      ]
+    },
+    {
+      "bloque": 13,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap8_plan_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_plan_1b",
+          "campo": "audio",
+          "etiqueta": "Plan 1b: La semilla de N'Kai"
+        }
+      ],
+      "sourceText": "No sois los primeros intrusos que entran en este foso abisal. Se os advirtió que no rompierais el sello, pero aquí estáis. Ahora afrontáis las consecuencias de vuestra imprudente transgresión.\nLa cosa surge del vacío sin luz que hay más allá del Nexo. En un ser formado por un polimórfico icor negro, un vicioso cieno animado que repta por el suelo con extremidades informes y deja un rastro de lisa piedra disuelta a su paso.",
+      "ajustes": [
+        [
+          "En un ser formado",
+          "Es un ser formado"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "No sois los primeros intrusos que entran en este foso abisal. Se os advirtió que no rompierais el sello, pero aquí estáis. Ahora afrontáis las consecuencias de vuestra imprudente transgresión.\nLa cosa surge del vacío sin luz que hay más allá del Nexo. Es un ser formado por un polimórfico icor negro, un vicioso cieno animado que repta por el suelo con extremidades informes y deja un rastro de lisa piedra disuelta a su paso."
+        }
+      ]
+    },
+    {
+      "bloque": 13,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap8_plan_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_plan_2a",
+          "campo": "audio",
+          "etiqueta": "Plan 2a: Hebras ondulantes"
+        }
+      ],
+      "sourceText": "En el interior del Nexo, las hebras\nentrelazadas de luz etérea\ncomienzan a deshacerse, y la realidad\nse deshace con elllos.",
+      "ajustes": [
+        [
+          "elllos",
+          "ellas"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "En el interior del Nexo, las hebras entrelazadas de luz etérea comienzan a deshacerse, y la realidad se deshace con ellas."
+        }
+      ]
+    },
+    {
+      "bloque": 13,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap8_plan_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_plan_2b",
+          "campo": "audio",
+          "etiqueta": "Plan 2b: El nexo se tambalea"
+        }
+      ],
+      "sourceText": "Las corrientes eléctricas que recorren la maquinaria del Nexo comienzan a fallar, haciendo saltar lluvias de chispas en el aire. El anillo del portal se sobrecalienta. Las hebras de luz etérea del interior del portal comienzan a partirse.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las corrientes eléctricas que recorren la maquinaria del Nexo comienzan a fallar, haciendo saltar lluvias de chispas en el aire. El anillo del portal se sobrecalienta. Las hebras de luz etérea del interior del portal comienzan a partirse."
+        }
+      ]
+    },
+    {
+      "bloque": 13,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap8_plan_3a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_plan_3a",
+          "campo": "audio",
+          "etiqueta": "Plan 3a: Hebras partidas"
+        }
+      ],
+      "sourceText": ".tiempo destrozado de purgatorio infinito terrible este en para siempre perdido ha se lo sabes que Todo .Aterrador .Falso .diferentes son pero ,repiten de continuo se futuro y ,presente pasado tu de Momentos -cambiado ha continuidad la ,que parpadeas vez Cada .entre todo y ,inverso se en orden reproducen acciones Tus .aquí llegaste cómo recordar No puedes pero, ocurrido aún no han que cosas recuerdas .cambiado sigue tiempo del flujo El",
+      "ajustes": [
+        [
+          ".tiempo",
+          "Tiempo"
+        ],
+        [
+          "Todo .Aterrador .Falso .diferentes",
+          "Todo. Aterrador. Falso. Diferentes"
+        ],
+        [
+          " ,",
+          ", "
+        ],
+        [
+          "Momentos -cambiado",
+          "Momentos. Cambiado"
+        ],
+        [
+          "Cada .entre",
+          "Cada. Entre"
+        ],
+        [
+          "Tus .aquí",
+          "Tus. Aquí"
+        ],
+        [
+          "recuerdas .cambiado",
+          "recuerdas. Cambiado"
+        ]
+      ],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Tiempo destrozado de purgatorio infinito terrible este en para siempre perdido ha se lo sabes que Todo. Aterrador. Falso. Diferentes son pero, repiten de continuo se futuro y, presente pasado tu de Momentos. Cambiado ha continuidad la, que parpadeas vez Cada. Entre todo y, inverso se en orden reproducen acciones Tus. Aquí llegaste cómo recordar No puedes pero, ocurrido aún no han que cosas recuerdas. Cambiado sigue tiempo del flujo El."
+        }
+      ]
+    },
+    {
+      "bloque": 13,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap8_plan_3b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_8_plan_3b",
+          "campo": "audio",
+          "etiqueta": "Plan 3b: Eones destrozados"
+        }
+      ],
+      "sourceText": "La línea temporal colapsa.\nLa realidad se disuelve ante vuestros ojos. Lo primero en desaparecer es el entorno que os rodea: la materia se vuelve borrosa y se convierte en hilos de luz que se desvanecen en el vacío.\nDespués le toca a vuestros cuerpos: se desintegran lenta e indoloramente en cientos de millones de partículas subatómicas que se difuminan por el vasto vacío.\nPor último, vuestra cognición: vuestros recuerdos de sucesos reales e irreales. Vuestras esperanzas y sueños. Ideas que nunca tuvieron ninguna importancia en el infinito plan del cosmos.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La línea temporal colapsa.\nLa realidad se disuelve ante vuestros ojos. Lo primero en desaparecer es el entorno que os rodea: la materia se vuelve borrosa y se convierte en hilos de luz que se desvanecen en el vacío.\nDespués le toca a vuestros cuerpos: se desintegran lenta e indoloramente en cientos de millones de partículas subatómicas que se difuminan por el vasto vacío.\nPor último, vuestra cognición: vuestros recuerdos de sucesos reales e irreales. Vuestras esperanzas y sueños. Ideas que nunca tuvieron ninguna importancia en el infinito plan del cosmos."
+        }
+      ]
+    },
+    {
+      "bloque": 14,
+      "pista": 1,
+      "output": "audios/cap1/campaign/era/cap9_acto_1a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_9_acto_1a",
+          "campo": "audio",
+          "etiqueta": "Acto 1a: A las ruinas de nuevo"
+        }
+      ],
+      "sourceText": "Pese a todo lo que ha sucedido desde la última vez que estuvisteis aquí, el templo de Eztli sigue estando igual que cuando explorasteis por primera vez, preservado en un eco del tiempo. Con vuestros recuerdos como guía, volvéis a adentraros en las ruinas.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Pese a todo lo que ha sucedido desde la última vez que estuvisteis aquí, el templo de Eztli sigue estando igual que cuando explorasteis por primera vez, preservado en un eco del tiempo. Con vuestros recuerdos como guía, volvéis a adentraros en las ruinas."
+        }
+      ]
+    },
+    {
+      "bloque": 14,
+      "pista": 2,
+      "output": "audios/cap1/campaign/era/cap9_acto_1b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_9_acto_1b",
+          "campo": "audio",
+          "etiqueta": "Acto 1b: Corredores dormidos"
+        }
+      ],
+      "sourceText": "Pasáis junto a los grabados de las paredes y los jeroglíficos tallados en los altares de piedra. La ubicación de la cámara de la reliquia ya está grabada profundamente en vuestra memoria.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Pasáis junto a los grabados de las paredes y los jeroglíficos tallados en los altares de piedra. La ubicación de la cámara de la reliquia ya está grabada profundamente en vuestra memoria."
+        }
+      ]
+    },
+    {
+      "bloque": 14,
+      "pista": 3,
+      "output": "audios/cap1/campaign/era/cap9_acto_2a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_9_acto_2a",
+          "campo": "audio",
+          "etiqueta": "Acto 2a: La cámara de los restos inmóviles"
+        }
+      ],
+      "sourceText": "La reliquia espera en la cámara central, en lo más profundo del centro de las ruinas.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La reliquia espera en la cámara central, en lo más profundo del centro de las ruinas."
+        }
+      ]
+    },
+    {
+      "bloque": 14,
+      "pista": 4,
+      "output": "audios/cap1/campaign/era/cap9_acto_2b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_9_acto_2b",
+          "campo": "audio",
+          "etiqueta": "Acto 2b: Inversión"
+        }
+      ],
+      "sourceText": "El poder de la reliquia hace que emita un zumbido y lata en vuestras manos. La energía del artefacto recorre los pasadizos de las ruinas, y la estructura del templo cambia. Sin embargo, no os importa. Escapar con la reliquia ya no es vuestro objetivo. Manejáis hábilmente los componentes ocultos del dispositivo una vez más, manipulando el mismo tejido del tiempo en el entorno que os rodea. Decididos a evitar que todo esto haya ocurrido nunca, volvéis a dar marcha atrás al reloj.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El poder de la reliquia hace que emita un zumbido y lata en vuestras manos. La energía del artefacto recorre los pasadizos de las ruinas, y la estructura del templo cambia. Sin embargo, no os importa. Escapar con la reliquia ya no es vuestro objetivo. Manejáis hábilmente los componentes ocultos del dispositivo una vez más, manipulando el mismo tejido del tiempo en el entorno que os rodea. Decididos a evitar que todo esto haya ocurrido nunca, volvéis a dar marcha atrás al reloj."
+        }
+      ]
+    },
+    {
+      "bloque": 14,
+      "pista": 5,
+      "output": "audios/cap1/campaign/era/cap9_acto_3a.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_9_acto_3a",
+          "campo": "audio",
+          "etiqueta": "Acto 3a: Momento de perdición"
+        }
+      ],
+      "sourceText": "Estáis en el centro de la cámara de la reliquia, rodeados por todas partes de guerreros eztli muertos. El Padre de las Serpientes se alza ante vosotros, y su siseo hace que os tiemblen hasta los huesos. Aquí es donde los eztli libraron su última batalla. Ahora, sólo vosotros os interponéis en el camino de la criatura.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Estáis en el centro de la cámara de la reliquia, rodeados por todas partes de guerreros eztli muertos. El Padre de las Serpientes se alza ante vosotros, y su siseo hace que os tiemblen hasta los huesos. Aquí es donde los eztli libraron su última batalla. Ahora, sólo vosotros os interponéis en el camino de la criatura."
+        }
+      ]
+    },
+    {
+      "bloque": 14,
+      "pista": 6,
+      "output": "audios/cap1/campaign/era/cap9_acto_3b.mp3",
+      "destinos": [
+        {
+          "id": "cap1_era_escenario_9_acto_3b",
+          "campo": "audio",
+          "etiqueta": "Acto 3b: La caída de Yig"
+        }
+      ],
+      "sourceText": "La criatura ruge de dolor. Su cola se sacude violentamente, aplastando varias columnas y tirándoos al suelo. Se retira con un atronador siseo lleno de odio. Volvéis vuestra atención a la reliquia y a la cámara que se construyó para conservarla. Es hora de acabar con esto de una vez por todas. Es hora de hacer lo que debe hacerse.",
+      "ajustes": [],
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La criatura ruge de dolor. Su cola se sacude violentamente, aplastando varias columnas y tirándoos al suelo. Se retira con un atronador siseo lleno de odio. Volvéis vuestra atención a la reliquia y a la cámara que se construyó para conservarla. Es hora de acabar con esto de una vez por todas. Es hora de hacer lo que debe hacerse."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "campaignId": "la_era_olvidada",
+  "title": "Interludio III: La atracción de la jungla",
+  "items": [
+    {
+      "id": "cap1_era_interludio_3_1",
+      "label": "Interludio III: La atracción de la jungla",
+      "output": "audios/cap1/campaign/era/interludio_3_1.mp3",
+      "sourceText": "Vuelves a dirigirte hacia el sur una vez más, dejando atrás la seguridad de la civilización. No hay tiempo que perder. El camino hacia el Nexo está en terreno conocido, no demasiado lejos de la ruta de la expedición anterior. Usando el diario encuadernado en cuero como guía, sigues los pasos de la expedición. Pronto estás metido de lleno en la jungla, rodeado de peligros por todas partes, algunos naturales y otros extraños...",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Vuelves a dirigirte hacia el sur una vez más, dejando atrás la seguridad de la civilización. No hay tiempo que perder. El camino hacia el Nexo está en terreno conocido, no demasiado lejos de la ruta de la expedición anterior. Usando el diario encuadernado en cuero como guía, sigues los pasos de la expedición. Pronto estás metido de lleno en la jungla, rodeado de peligros por todas partes, algunos naturales y otros extraños..."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_3_2",
+      "label": "Sin combustible",
+      "output": "audios/cap1/campaign/era/interludio_3_2.mp3",
+      "sourceText": "Por desgracia, a una docena de kilómetros o así del límite norte de la selva, tu coche se quedó sin gasolina. Puesto que el tiempo apremia, decides ir andando el resto del camino en lugar de volver para repostar. Viajar a pie te retrasa varias horas, pero pronto llegas a la jungla una vez más.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Por desgracia, a una docena de kilómetros o así del límite norte de la selva, tu coche se quedó sin gasolina. Puesto que el tiempo apremia, decides ir andando el resto del camino en lugar de volver para repostar. Viajar a pie te retrasa varias horas, pero pronto llegas a la jungla una vez más."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_3_3",
+      "label": "Camino descubierto",
+      "output": "audios/cap1/campaign/era/interludio_3_3.mp3",
+      "sourceText": "Gracias a tu mapa, que tiene indicaciones de la expedición anterior, logras recorrer un camino por la jungla sin perderte y llegas a tu destino por tu cuenta.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Gracias a tu mapa, que tiene indicaciones de la expedición anterior, logras recorrer un camino por la jungla sin perderte y llegas a tu destino por tu cuenta."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_3_4",
+      "label": "Escasos de raciones",
+      "output": "audios/cap1/campaign/era/interludio_3_4.mp3",
+      "sourceText": "Atravesar la jungla para encontrar el camino hacia el Nexo ha llevado más de lo que esperabas, y la prisa no te ha permitido cazar o buscar comida. El hambre te nubla la mente y hace un doloroso agujero en tu estómago.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Atravesar la jungla para encontrar el camino hacia el Nexo ha llevado más de lo que esperabas, y la prisa no te ha permitido cazar o buscar comida. El hambre te nubla la mente y hace un doloroso agujero en tu estómago."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_3_5",
+      "label": "El veneno se extiende",
+      "output": "audios/cap1/campaign/era/interludio_3_5.mp3",
+      "sourceText": "El veneno sigue recorriendo tu cuerpo, causando estragos en tus órganos internos. Una terrible fiebre arde en tu interior y crece en intensidad con cada día que pasa. Vomitas casi todo lo que comes. Notas el cuerpo como si te hubieran dejado completamente sin energía.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El veneno sigue recorriendo tu cuerpo, causando estragos en tus órganos internos. Una terrible fiebre arde en tu interior y crece en intensidad con cada día que pasa. Vomitas casi todo lo que comes. Notas el cuerpo como si te hubieran dejado completamente sin energía."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_3_6",
+      "label": "Las ruinas del templo",
+      "output": "audios/cap1/campaign/era/interludio_3_6.mp3",
+      "sourceText": "Mientras avanzas fatigosamente por la exuberante jungla y pasas junto a unas familiares ruinas de un templo cubiertas de vegetación, tu aguda vista ve un diseño en el muro de piedra de la estructura. Al examinarlo más de cerca, descubres que las enredaderas y la tierra han ocultado unos elaborados jeroglíficos grabados.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Mientras avanzas fatigosamente por la exuberante jungla y pasas junto a unas familiares ruinas de un templo cubiertas de vegetación, tu aguda vista ve un diseño en el muro de piedra de la estructura. Al examinarlo más de cerca, descubres que las enredaderas y la tierra han ocultado unos elaborados jeroglíficos grabados."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_3_7",
+      "label": "Diseños en la piedra",
+      "output": "audios/cap1/campaign/era/interludio_3_7.mp3",
+      "sourceText": "Sacas tu cantimplora y echas agua sobre las paredes de piedra, quitando así la tierra y haciendo que las rígidas enredaderas sean más fáciles de retirar. Ahora puedes ver claramente el diseño de los símbolos, y aunque su significado sigue siendo un misterio, la repetición de seis símbolos en particular parece indicar una instrucción concreta...",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Sacas tu cantimplora y echas agua sobre las paredes de piedra, quitando así la tierra y haciendo que las rígidas enredaderas sean más fáciles de retirar. Ahora puedes ver claramente el diseño de los símbolos, y aunque su significado sigue siendo un misterio, la repetición de seis símbolos en particular parece indicar una instrucción concreta..."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_3_8",
+      "label": "Secretos en la piedra",
+      "output": "audios/cap1/campaign/era/interludio_3_8.mp3",
+      "sourceText": "Por más que lo intentas, no logras quitar la tierra y las enredaderas sólo con tus manos. No tienes más elección que olvidarte de este misterio.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Por más que lo intentas, no logras quitar la tierra y las enredaderas sólo con tus manos. No tienes más elección que olvidarte de este misterio."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_3_9",
+      "label": "Fe recuperada",
+      "output": "audios/cap1/campaign/era/interludio_3_9.mp3",
+      "sourceText": "Durante el crepúsculo de vuestra segunda noche en la jungla, tú y tus compañeros estáis sentados frente a una tenue hoguera para manteneros calientes y tratar de seguir relajados pese a la tarea que os espera. Ichtaca se acerca a la hoguera y se sienta enfrente de vosotros. Tiene los ojos fijos en el suelo, y los hombros hundidos como por un molesto peso.\n\n–Creo que debo pediros disculpas –admite mientras mira el titilante fuego–. Habéis demostrado ser tan sabios como formidables, y lo único que he hecho yo es daros órdenes y poneros en peligro cada dos por tres.\n\nSe produce una larga y tranquila pausa tras sus palabras.\n\n–Puede que al final sí que haya esperanza para la humanidad –dice entre dientes mientras su mirada se posa en las vuestras. ¿Lo dice por vosotros? ¿O también por ella?\n\nTras unos momentos, Ichtaca se pone en pie y añade: –Confío en vosotros para la primera guardia. Estad atentos por si veis serpientes. Seguramente nos estén buscando.\n\nEl campamento queda en silencio durante el resto de la noche, excepto por el reconfortante crepitar de la hoguera y el coro de insectos cuyo canto llena el aire nocturno.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Durante el crepúsculo de vuestra segunda noche en la jungla, tú y tus compañeros estáis sentados frente a una tenue hoguera para manteneros calientes y tratar de seguir relajados pese a la tarea que os espera. Ichtaca se acerca a la hoguera y se sienta enfrente de vosotros. Tiene los ojos fijos en el suelo, y los hombros hundidos como por un molesto peso."
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "Creo que debo pediros disculpas."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Admite mientras mira el titilante fuego."
+        },
+        {
+          "id": 4,
+          "speaker": "ichtaca",
+          "text": "Habéis demostrado ser tan sabios como formidables, y lo único que he hecho yo es daros órdenes y poneros en peligro cada dos por tres."
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "Se produce una larga y tranquila pausa tras sus palabras.",
+          "pauseAfter": true
+        },
+        {
+          "id": 6,
+          "speaker": "ichtaca",
+          "text": "Puede que al final sí que haya esperanza para la humanidad."
+        },
+        {
+          "id": 7,
+          "speaker": "narrador",
+          "text": "Dice entre dientes mientras su mirada se posa en las vuestras. ¿Lo dice por vosotros? ¿O también por ella?\n\nTras unos momentos, Ichtaca se pone en pie y añade:"
+        },
+        {
+          "id": 8,
+          "speaker": "ichtaca",
+          "text": "Confío en vosotros para la primera guardia. Estad atentos por si veis serpientes. Seguramente nos estén buscando."
+        },
+        {
+          "id": 9,
+          "speaker": "narrador",
+          "text": "El campamento queda en silencio durante el resto de la noche, excepto por el reconfortante crepitar de la hoguera y el coro de insectos cuyo canto llena el aire nocturno."
+        }
+      ]
+    }
+  ]
+}

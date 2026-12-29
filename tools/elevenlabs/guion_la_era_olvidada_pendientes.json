@@ -1,0 +1,1174 @@
+{
+  "campaignId": "la_era_olvidada",
+  "title": "La Era olvidada · Lecturas pendientes",
+  "items": [
+    {
+      "id": "cap1_era_escenario_2_derrotado_4_o_mas_marcas_de_furia_de_yig",
+      "section": "Escenario II: La perdición de Eztli",
+      "label": "Investigador derrotado (4 o más marcas de Furia de Yig)",
+      "output": "audios/cap1/campaign/era/cap2_derrotado_4_o_mas_marcas_de_furia_de_yig.mp3",
+      "sourceText": "Las criaturas caen sobre vosotros antes de que tengáis tiempo de reaccionar. Gritáis de agonía cuando os ensartan con sus afiladas lanzas.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las criaturas caen sobre vosotros antes de que tengáis tiempo de reaccionar. Gritáis de agonía cuando os ensartan con sus afiladas lanzas."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_2_derrotado_3_o_menos_marcas_de_furia_de_yig",
+      "section": "Escenario II: La perdición de Eztli",
+      "label": "Investigador derrotado (3 o menos marcas de Furia de Yig)",
+      "output": "audios/cap1/campaign/era/cap2_derrotado_3_o_menos_marcas_de_furia_de_yig.mp3",
+      "sourceText": "De repente, una voz lejana sisea al resto, y las serpientes se retiran con indecisión hacia la oscuridad. Aprovecháis la oportunidad para salir corriendo para salvar la vida.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "De repente, una voz lejana sisea al resto, y las serpientes se retiran con indecisión hacia la oscuridad. Aprovecháis la oportunidad para salir corriendo para salvar la vida."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_5_a_intro_1",
+      "section": "Escenario V-A: El corazón de los ancianos, parte 1",
+      "label": "Introducción 1",
+      "output": "audios/cap1/campaign/era/cap5_a_intro_1.mp3",
+      "sourceText": "Han pasado varios días desde que tu grupo volvió a adentrarse en la jungla; y cada día que pasa, las dificultades que afrontáis son más peligrosas y frecuentes. Conseguir suficiente comida y suministros para el viaje es una lucha constante, y los habitantes de la jungla os acosan a cada paso. Por suerte, aún no habéis visto rastro alguno de los hombres serpiente que atacaron la expedición anterior, pero estáis seguros de que están ahí. Observando. Esperando.\n\nLa mañana del sexto día, encontráis la entrada. Es la enorme abertura de una cueva, parcialmente tapada por árboles, maleza y enredaderas. Pese a su enorme tamaño, estáis a punto de pasar de largo de la gran caverna. En torno a la entrada de la caverna hay seis columnas de piedra cubiertas de extrañas marcas y grabados que emiten un tenue brillo rojo. Quizás alguno de vuestros guías entienda lo que significan.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Han pasado varios días desde que tu grupo volvió a adentrarse en la jungla; y cada día que pasa, las dificultades que afrontáis son más peligrosas y frecuentes. Conseguir suficiente comida y suministros para el viaje es una lucha constante, y los habitantes de la jungla os acosan a cada paso. Por suerte, aún no habéis visto rastro alguno de los hombres serpiente que atacaron la expedición anterior, pero estáis seguros de que están ahí. Observando. Esperando.\n\nLa mañana del sexto día, encontráis la entrada. Es la enorme abertura de una cueva, parcialmente tapada por árboles, maleza y enredaderas. Pese a su enorme tamaño, estáis a punto de pasar de largo de la gran caverna. En torno a la entrada de la caverna hay seis columnas de piedra cubiertas de extrañas marcas y grabados que emiten un tenue brillo rojo. Quizás alguno de vuestros guías entienda lo que significan."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_5_a_intro_2",
+      "section": "Escenario V-A: El corazón de los ancianos, parte 1",
+      "label": "Introducción 2",
+      "output": "audios/cap1/campaign/era/cap5_a_intro_2.mp3",
+      "sourceText": "–La entrada está protegida contra intrusos –dice Ichtaca de forma enigmática, con los ojos cerrados, como si tratara de sondear la caverna con un sentido sobrenatural–. Estas columnas son la clave. Cada una es una prueba de agudeza y voluntad.\n\nSe acerca a una de ellas y la toca con la palma de la mano, haciendo que su brillo se intensifique. Te das cuenta de que las marcas que hay en la base de la columna forman un patrón que ya has visto antes, en alguna parte. Si Ichtaca cree que este lugar está protegido, confías en su opinión; debe de haber alguna forma de romper estas barreras...",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "ichtaca",
+          "text": "La entrada está protegida contra intrusos."
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Dice Ichtaca de forma enigmática, con los ojos cerrados, como si tratara de sondear la caverna con un sentido sobrenatural."
+        },
+        {
+          "id": 3,
+          "speaker": "ichtaca",
+          "text": "Estas columnas son la clave. Cada una es una prueba de agudeza y voluntad."
+        },
+        {
+          "id": 4,
+          "speaker": "narrador",
+          "text": "Se acerca a una de ellas y la toca con la palma de la mano, haciendo que su brillo se intensifique. Te das cuenta de que las marcas que hay en la base de la columna forman un patrón que ya has visto antes, en alguna parte. Si Ichtaca cree que este lugar está protegido, confías en su opinión; debe de haber alguna forma de romper estas barreras..."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_5_a_intro_3",
+      "section": "Escenario V-A: El corazón de los ancianos, parte 1",
+      "label": "Introducción 3",
+      "output": "audios/cap1/campaign/era/cap5_a_intro_3.mp3",
+      "sourceText": "Alejandro examina cada una de las columnas de forma meticulosa: –Es una especie de cerradura. Mirad aquí, ¿lo veis? Las marcas no están perfectamente alineadas –dice mientras hace girar una de las columnas, y podéis ver que el diseño de su lateral cambia–. Apostaría a que si entramos en la cueva, no llegaríamos muy lejos si estas columnas no están en la formación correcta. Supongo que sólo es una corazonada... Pero creo que deberíamos examinar esta zona a conciencia antes de proseguir.\n\nA estas alturas, conoces lo suficientemente bien a Alejandro como para saber que sus corazonadas suelen ser correctas.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Alejandro examina cada una de las columnas de forma meticulosa:"
+        },
+        {
+          "id": 2,
+          "speaker": "alejandro",
+          "text": "Es una especie de cerradura. Mirad aquí, ¿lo veis? Las marcas no están perfectamente alineadas."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Dice mientras hace girar una de las columnas, y podéis ver que el diseño de su lateral cambia."
+        },
+        {
+          "id": 4,
+          "speaker": "alejandro",
+          "text": "Apostaría a que si entramos en la cueva, no llegaríamos muy lejos si estas columnas no están en la formación correcta. Supongo que sólo es una corazonada... Pero creo que deberíamos examinar esta zona a conciencia antes de proseguir."
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "A estas alturas, conoces lo suficientemente bien a Alejandro como para saber que sus corazonadas suelen ser correctas."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_5_a_intro_4",
+      "section": "Escenario V-A: El corazón de los ancianos, parte 1",
+      "label": "Introducción 4",
+      "output": "audios/cap1/campaign/era/cap5_a_intro_4.mp3",
+      "sourceText": "El diario de la expedición anterior no tiene todas las respuestas, pero mientras lo hojeas, te llama la atención un diagrama familiar: uno que dibujó Lorenzo, un miembro de la expedición que no volvió a Arkham. Es una delicada recreación de un grabado que estaba en la pared de una de las ruinas de Eztli. Muchos de los diseños y jeroglíficos que ves en este dibujo aparecen también en las columnas. No puede ser una simple coincidencia. Seguramente, estas columnas sean la clave para encontrar la entrada a N’kai...",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El diario de la expedición anterior no tiene todas las respuestas, pero mientras lo hojeas, te llama la atención un diagrama familiar: uno que dibujó Lorenzo, un miembro de la expedición que no volvió a Arkham. Es una delicada recreación de un grabado que estaba en la pared de una de las ruinas de Eztli. Muchos de los diseños y jeroglíficos que ves en este dibujo aparecen también en las columnas. No puede ser una simple coincidencia. Seguramente, estas columnas sean la clave para encontrar la entrada a N’kai..."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_5_a_no_reso",
+      "section": "Escenario V-A: El corazón de los ancianos, parte 1",
+      "label": "Ninguna resolución",
+      "output": "audios/cap1/campaign/era/cap5_a_no_reso.mp3",
+      "sourceText": "Los peligros de la jungla son demasiado numerosos como para poder seguir explorando. Si sigues allí más tiempo, esas extrañas columnas servirán de lápida para tu tumba. Decides huir por el momento, y vuelves a un claro familiar que está a varios kilómetros de allí para poder recobrar fuerzas. Sabes que tendrás que acabar volviendo a las columnas y descifrar el resto del patrón para abrir el camino... pero, por ahora, al menos estás a salvo.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Los peligros de la jungla son demasiado numerosos como para poder seguir explorando. Si sigues allí más tiempo, esas extrañas columnas servirán de lápida para tu tumba. Decides huir por el momento, y vuelves a un claro familiar que está a varios kilómetros de allí para poder recobrar fuerzas. Sabes que tendrás que acabar volviendo a las columnas y descifrar el resto del patrón para abrir el camino... pero, por ahora, al menos estás a salvo."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_5_a_reso_1",
+      "section": "Escenario V-A: El corazón de los ancianos, parte 1",
+      "label": "Resolución 1",
+      "output": "audios/cap1/campaign/era/cap5_a_reso_1.mp3",
+      "sourceText": "Tratas de ignorar el miedo que sientes y entras en la caverna...",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Tratas de ignorar el miedo que sientes y entras en la caverna..."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_5_b_intro",
+      "section": "Escenario V-B: El corazón de los ancianos, parte 2",
+      "label": "Escenario V-B: El corazón de los ancianos, parte 2",
+      "output": "audios/cap1/campaign/era/cap5_b_intro.mp3",
+      "sourceText": "Desciendes por una empinada pendiente de fría piedra. Los túneles son agobiantemente estrechos al principio, llenos de escombros y desechos. Cuando por fin llegas a la base, ves ante ti la verdadera naturaleza de la caverna. Es como si hubiera todo un mundo bajo la superficie; el techo de la caverna es como un telón de piedra haciendo de cielo sobre tu cabeza. Y las infinitas profundidades que hay bajo tus pies son aún más vastas y terroríficas, extendiéndose más allá de los bordes de los abismos de piedra y puentes arcaicos. Este reino subterráneo parece seguir en todas direcciones más allá de donde te alcanza la vista, y te preguntas hasta dónde llega. Puede que toda la superficie conocida de la Tierra no sea más que la capa superior de otro mundo...",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Desciendes por una empinada pendiente de fría piedra. Los túneles son agobiantemente estrechos al principio, llenos de escombros y desechos. Cuando por fin llegas a la base, ves ante ti la verdadera naturaleza de la caverna. Es como si hubiera todo un mundo bajo la superficie; el techo de la caverna es como un telón de piedra haciendo de cielo sobre tu cabeza. Y las infinitas profundidades que hay bajo tus pies son aún más vastas y terroríficas, extendiéndose más allá de los bordes de los abismos de piedra y puentes arcaicos. Este reino subterráneo parece seguir en todas direcciones más allá de donde te alcanza la vista, y te preguntas hasta dónde llega. Puede que toda la superficie conocida de la Tierra no sea más que la capa superior de otro mundo..."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_5_b_no_reso",
+      "section": "Escenario V-B: El corazón de los ancianos, parte 2",
+      "label": "Ninguna resolución",
+      "output": "audios/cap1/campaign/era/cap5_b_no_reso.mp3",
+      "sourceText": "Despiertas tumbado sobre una superficie de piedra irregular en un lugar mucho más frío y profundo que antes. Te pones de pie y examinas lo que te rodea, y te llama la atención el brillo rojo que parece proceder de la caverna de tu izquierda. Lo sigues durante varios minutos, hasta que finalmente te lleva a una entrada iluminada llena de columnas de piedra. En el otro extremo de la sala hay una puerta ornamentada e intrincadamente decorada, en la que se ha apartado un disco de piedra para revelar el reino infernal que hay al otro lado.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Despiertas tumbado sobre una superficie de piedra irregular en un lugar mucho más frío y profundo que antes. Te pones de pie y examinas lo que te rodea, y te llama la atención el brillo rojo que parece proceder de la caverna de tu izquierda. Lo sigues durante varios minutos, hasta que finalmente te lleva a una entrada iluminada llena de columnas de piedra. En el otro extremo de la sala hay una puerta ornamentada e intrincadamente decorada, en la que se ha apartado un disco de piedra para revelar el reino infernal que hay al otro lado."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_5_b_reso_1",
+      "section": "Escenario V-B: El corazón de los ancianos, parte 2",
+      "label": "Resolución 1",
+      "output": "audios/cap1/campaign/era/cap5_b_reso_1.mp3",
+      "sourceText": "–¡Por fin! ¡Yoth, la caverna de las serpientes! ¡Las malditas, que huyeron de la destrucción de Valusia! –exclama Alejandro mientras examina la entrada, con los ojos jubilosos y los brazos levantados de emoción. No sabes de qué habla, y estás empezando a preocuparte. En ese momento, algo corretea detrás de ti, y un sonido similar al claqueteo de unas garras te pilla por sorpresa. De la oscuridad que tienes a tu espalda surgen varias criaturas alienígenas con un aspecto como nada que hayas visto en tu vida: miden tres metros de alto y tienen cuerpos cónicos que acaban en cuatro extraños apéndices de distinta longitud.\n\n–Por fin llegáis –dice Alejandro con toda tranquilidad. Una de las criaturas responde haciendo claquetear sus garras siguiendo un patrón intencionado–. Haceos con sus mentes –les ordena Alejandro–. Ya no nos sirven de nada.\n\nEs el último recuerdo humano que tienes.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "alejandro",
+          "text": "¡Por fin! ¡Yoth, la caverna de las serpientes! ¡Las malditas, que huyeron de la destrucción de Valusia!"
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Exclama Alejandro mientras examina la entrada, con los ojos jubilosos y los brazos levantados de emoción. No sabes de qué habla, y estás empezando a preocuparte. En ese momento, algo corretea detrás de ti, y un sonido similar al claqueteo de unas garras te pilla por sorpresa. De la oscuridad que tienes a tu espalda surgen varias criaturas alienígenas con un aspecto como nada que hayas visto en tu vida: miden tres metros de alto y tienen cuerpos cónicos que acaban en cuatro extraños apéndices de distinta longitud."
+        },
+        {
+          "id": 3,
+          "speaker": "alejandro",
+          "text": "Por fin llegáis."
+        },
+        {
+          "id": 4,
+          "speaker": "narrador",
+          "text": "Dice Alejandro con toda tranquilidad. Una de las criaturas responde haciendo claquetear sus garras siguiendo un patrón intencionado."
+        },
+        {
+          "id": 5,
+          "speaker": "alejandro",
+          "text": "Haceos con sus mentes."
+        },
+        {
+          "id": 6,
+          "speaker": "narrador",
+          "text": "Les ordena Alejandro."
+        },
+        {
+          "id": 7,
+          "speaker": "alejandro",
+          "text": "Ya no nos sirven de nada."
+        },
+        {
+          "id": 8,
+          "speaker": "narrador",
+          "text": "Es el último recuerdo humano que tienes."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_5_b_reso_2",
+      "section": "Escenario V-B: El corazón de los ancianos, parte 2",
+      "label": "Resolución 2",
+      "output": "audios/cap1/campaign/era/cap5_b_reso_2.mp3",
+      "sourceText": "Antes de poder cruzar a la siguiente sección de la caverna, un sonido similar al claqueteo de unas garras te pilla por sorpresa. De la oscuridad que tienes a tu espalda surgen varias criaturas alienígenas con un aspecto como nada que hayas visto en tu vida: miden tres metros de alto y tienen cuerpos cónicos que acaban en cuatro extraños apéndices de distinta longitud. Te asombra ver una silueta humana a la cabeza del grupo: ni más ni menos que Alejandro Vela.\n\n–Haceos con sus mentes –ordena Alejandro a las criaturas–. Ya no nos sirven de nada.\n\nEs el último recuerdo humano que tienes.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Antes de poder cruzar a la siguiente sección de la caverna, un sonido similar al claqueteo de unas garras te pilla por sorpresa. De la oscuridad que tienes a tu espalda surgen varias criaturas alienígenas con un aspecto como nada que hayas visto en tu vida: miden tres metros de alto y tienen cuerpos cónicos que acaban en cuatro extraños apéndices de distinta longitud. Te asombra ver una silueta humana a la cabeza del grupo: ni más ni menos que Alejandro Vela."
+        },
+        {
+          "id": 2,
+          "speaker": "alejandro",
+          "text": "Haceos con sus mentes."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Ordena Alejandro a las criaturas."
+        },
+        {
+          "id": 4,
+          "speaker": "alejandro",
+          "text": "Ya no nos sirven de nada."
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "Es el último recuerdo humano que tienes."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_6_intro_1",
+      "section": "Escenario VI: La Ciudad de los Archivos",
+      "label": "Introducción 1",
+      "output": "audios/cap1/campaign/era/cap6_intro_1.mp3",
+      "sourceText": "Recuerdas muy poco de los días siguientes. Tu consciencia viene y va mientras tu cuerpo trata de asimilar el agotamiento y tu mente intenta débilmente comprender qué te ha ocurrido exactamente.\n\nLos habitantes de este lugar son las mismas criaturas con las que viste confraternizar a Alejandro: inmensos conos ondulados de carne húmeda y pegajosa, con cuatro gruesas extremidades que surgen de la parte superior. Su aspecto es horrendo, pero no te hacen daño como pensabas que lo harían. Pasas los primeros días atado e interrogado por las criaturas, pues algunas de ellas parecen ser capaces de comunicarse en inglés. Otras reproducen tu idioma mediante una insólita máquina futurista que tocan como si fuera un instrumento musical. Te recuerda extrañamente al piano de jazz del Nightingale. En ese momento te das cuenta de que tu cuerpo ha sido alterado. No tienes manos ni dedos con los que tocar las teclas, ni piernas con las que caminar o pulmones con los que gritar. Ahora eres uno de ellos, una de las criaturas que te han hecho prisionero, y no ves tu cuerpo original por ninguna parte.\n\nPese a tu cautiverio, las criaturas no parecen tener intención de hacerte daño. En lugar de eso, se limitan a interrogarte, haciéndote todo tipo de preguntas sobre una gran variedad de temas: tu sociedad, tu profesión, tu tecnología, tu ecosistema, tu cuerpo humano. Su sed de conocimientos es incansable e infinita. Sus preguntas van desde las más mundanas a las más complejas. Te ruegan que escribas abundantemente en tu propio idioma y se llevan todo lo que escribes para almacenarlo en sus enormes archivos. Te informan de que podrás deambular libremente por la ciudad si les ayudas.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Recuerdas muy poco de los días siguientes. Tu consciencia viene y va mientras tu cuerpo trata de asimilar el agotamiento y tu mente intenta débilmente comprender qué te ha ocurrido exactamente.\n\nLos habitantes de este lugar son las mismas criaturas con las que viste confraternizar a Alejandro: inmensos conos ondulados de carne húmeda y pegajosa, con cuatro gruesas extremidades que surgen de la parte superior. Su aspecto es horrendo, pero no te hacen daño como pensabas que lo harían. Pasas los primeros días atado e interrogado por las criaturas, pues algunas de ellas parecen ser capaces de comunicarse en inglés. Otras reproducen tu idioma mediante una insólita máquina futurista que tocan como si fuera un instrumento musical. Te recuerda extrañamente al piano de jazz del Nightingale. En ese momento te das cuenta de que tu cuerpo ha sido alterado. No tienes manos ni dedos con los que tocar las teclas, ni piernas con las que caminar o pulmones con los que gritar. Ahora eres uno de ellos, una de las criaturas que te han hecho prisionero, y no ves tu cuerpo original por ninguna parte.\n\nPese a tu cautiverio, las criaturas no parecen tener intención de hacerte daño. En lugar de eso, se limitan a interrogarte, haciéndote todo tipo de preguntas sobre una gran variedad de temas: tu sociedad, tu profesión, tu tecnología, tu ecosistema, tu cuerpo humano. Su sed de conocimientos es incansable e infinita. Sus preguntas van desde las más mundanas a las más complejas. Te ruegan que escribas abundantemente en tu propio idioma y se llevan todo lo que escribes para almacenarlo en sus enormes archivos. Te informan de que podrás deambular libremente por la ciudad si les ayudas."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_6_intro_2",
+      "section": "Escenario VI: La Ciudad de los Archivos",
+      "label": "Introducción 2",
+      "output": "audios/cap1/campaign/era/cap6_intro_2.mp3",
+      "sourceText": "Cooperas con las criaturas, esperando ganarte así tu libertad. Estás harto de estar prisionero, y quizás logres encontrar una forma de volver a casa si consigues poder recorrer la ciudad a tu aire. Las criaturas parecen complacidas de que estés respondiendo a sus preguntas, aunque sus gestos te resultan completamente ajenos. Los días se convierten en semanas, puede que más. Es difícil decirlo. Por fin, una de las criaturas te informa de que eres libre de ir por las salas de la ciudad, aunque con algunas restricciones: no se te permite dañar tu nuevo cuerpo, pues pertenece a otro miembro de su raza, y no se te permite abandonar la ciudad. La criatura te suelta y observa con mucho interés cómo te acostumbras a tu cuerpo cónico.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cooperas con las criaturas, esperando ganarte así tu libertad. Estás harto de estar prisionero, y quizás logres encontrar una forma de volver a casa si consigues poder recorrer la ciudad a tu aire. Las criaturas parecen complacidas de que estés respondiendo a sus preguntas, aunque sus gestos te resultan completamente ajenos. Los días se convierten en semanas, puede que más. Es difícil decirlo. Por fin, una de las criaturas te informa de que eres libre de ir por las salas de la ciudad, aunque con algunas restricciones: no se te permite dañar tu nuevo cuerpo, pues pertenece a otro miembro de su raza, y no se te permite abandonar la ciudad. La criatura te suelta y observa con mucho interés cómo te acostumbras a tu cuerpo cónico."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_6_intro_3",
+      "section": "Escenario VI: La Ciudad de los Archivos",
+      "label": "Introducción 3",
+      "output": "audios/cap1/campaign/era/cap6_intro_3.mp3",
+      "sourceText": "Estas criaturas te han secuestrado y hasta te han robado el cuerpo. Te niegas a darles la más mínima respuesta a tus captores. Les escupirías a la cara si pudieras; si supieras cómo escupir con ese cuerpo y si supieras cuál de los cuatro apéndices extensibles es una cara. Librarte de tus ataduras es inútil, pero no por ello dejas de intentarlo. Tus esfuerzos no pasan desapercibidos, y asignan a una de las criaturas la tarea de observarte. Parece más preocupada por evitar que dañes tu cuerpo que por evitar que escapes. Tras muchos días de cautiverio, encuentras la forma de aprovecharte de eso. Te debates con tanta fuerza contra tus ataduras que se clavan en tu coriácea y fría carne, haciendo que brote algo de una viscosa sangre similar al cieno. Tu centinela se acerca rápidamente, haciendo sonar sus garras repetidamente. Te desata y, en el momento en que lo hace, golpeas con tus apéndices lo que crees que es la garganta de la criatura. Ésta cae desplomada, retorciéndose de dolor.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Estas criaturas te han secuestrado y hasta te han robado el cuerpo. Te niegas a darles la más mínima respuesta a tus captores. Les escupirías a la cara si pudieras; si supieras cómo escupir con ese cuerpo y si supieras cuál de los cuatro apéndices extensibles es una cara. Librarte de tus ataduras es inútil, pero no por ello dejas de intentarlo. Tus esfuerzos no pasan desapercibidos, y asignan a una de las criaturas la tarea de observarte. Parece más preocupada por evitar que dañes tu cuerpo que por evitar que escapes. Tras muchos días de cautiverio, encuentras la forma de aprovecharte de eso. Te debates con tanta fuerza contra tus ataduras que se clavan en tu coriácea y fría carne, haciendo que brote algo de una viscosa sangre similar al cieno. Tu centinela se acerca rápidamente, haciendo sonar sus garras repetidamente. Te desata y, en el momento en que lo hace, golpeas con tus apéndices lo que crees que es la garganta de la criatura. Ésta cae desplomada, retorciéndose de dolor."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_6_no_reso",
+      "section": "Escenario VI: La Ciudad de los Archivos",
+      "label": "Ninguna resolución",
+      "output": "audios/cap1/campaign/era/cap6_no_reso.mp3",
+      "sourceText": "–Alejandro, ¿qué estás...? –gritas de repente. Ves a una enfermera sobre ti, examinándote los ojos con una luz. Empujas a la enfermera y te levantas, sintiéndote desconcertado y perplejo. Pese a las protestas de la enfermera, sales tambaleante de la habitación. Estás en un hospital, y sus blancos pasillos huelen vagamente a desinfectante y otros productos químicos. ¿No estabas explorando una caverna subterránea hace tan sólo unos instantes? No logras recordarlo.\n\n–¿Disculpe? Vuelva aquí, ¡necesita reposo! –te dice la enfermera mientras te agarra del brazo y tira de ti para que vuelvas a la cama. Te examina atentamente mientras te recuperas del impacto de haber sido transportado tan lejos en tan poco tiempo: –¿Quién es Alejandro? –pregunta. Y aunque te esfuerzas por recordarlo, el nombre no te suena de nada.\n\nLe preguntas a la enfermera que cómo has llegado allí, preguntándote por qué no le sorprende tu repentina aparición: –¿Cómo? Pero si ingresó anoche voluntariamente en el Santa María. ¿No lo recuerda? –te contesta, pero no tienes recuerdo alguno de eso, y empiezas a preocuparte–. Si me permite que se lo diga, actuaba de forma un tanto extraña. Y también hablaba de manera rara, casi como si no estuviera hablando su lengua materna. Pero ahora veo que probablemente había bebido un poco más de la cuenta –Se apercibe de tu expresión interrogante y sonríe–. No se preocupe. Últimamente tenemos muchos casos así, ahora que los bares y pubs vuelven a estar en boga.\n\nExaminas tu cara en el espejo. Te ves más cansado y viejo de lo que recuerdas. Hay algo importante en la periferia de tu memoria, vago y borroso. Te lleva como un minuto reconocer la importancia de la última frase de la enfermera. Te giras hacia ella y le preguntas que qué año es, espantado ante la respuesta.\n\n–Pues 1934, claro. Vaya, ¡menuda nochecita tuvo usted ayer! –responde con una risita.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Alejandro, ¿qué estás...? Gritas de repente. Ves a una enfermera sobre ti, examinándote los ojos con una luz. Empujas a la enfermera y te levantas, sintiéndote desconcertado y perplejo. Pese a las protestas de la enfermera, sales tambaleante de la habitación. Estás en un hospital, y sus blancos pasillos huelen vagamente a desinfectante y otros productos químicos. ¿No estabas explorando una caverna subterránea hace tan sólo unos instantes? No logras recordarlo."
+        },
+        {
+          "id": 2,
+          "speaker": "enfermera",
+          "text": "¿Disculpe? Vuelva aquí, ¡necesita reposo!"
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Te dice la enfermera mientras te agarra del brazo y tira de ti para que vuelvas a la cama. Te examina atentamente mientras te recuperas del impacto de haber sido transportado tan lejos en tan poco tiempo:"
+        },
+        {
+          "id": 4,
+          "speaker": "enfermera",
+          "text": "¿Quién es Alejandro?"
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "Pregunta. Y aunque te esfuerzas por recordarlo, el nombre no te suena de nada.\n\nLe preguntas a la enfermera que cómo has llegado allí, preguntándote por qué no le sorprende tu repentina aparición:"
+        },
+        {
+          "id": 6,
+          "speaker": "enfermera",
+          "text": "¿Cómo? Pero si ingresó anoche voluntariamente en el Santa María. ¿No lo recuerda?"
+        },
+        {
+          "id": 7,
+          "speaker": "narrador",
+          "text": "Te contesta, pero no tienes recuerdo alguno de eso, y empiezas a preocuparte."
+        },
+        {
+          "id": 8,
+          "speaker": "enfermera",
+          "text": "Si me permite que se lo diga, actuaba de forma un tanto extraña. Y también hablaba de manera rara, casi como si no estuviera hablando su lengua materna. Pero ahora veo que probablemente había bebido un poco más de la cuenta."
+        },
+        {
+          "id": 9,
+          "speaker": "narrador",
+          "text": "Se apercibe de tu expresión interrogante y sonríe."
+        },
+        {
+          "id": 10,
+          "speaker": "enfermera",
+          "text": "No se preocupe. Últimamente tenemos muchos casos así, ahora que los bares y pubs vuelven a estar en boga."
+        },
+        {
+          "id": 11,
+          "speaker": "narrador",
+          "text": "Examinas tu cara en el espejo. Te ves más cansado y viejo de lo que recuerdas. Hay algo importante en la periferia de tu memoria, vago y borroso. Te lleva como un minuto reconocer la importancia de la última frase de la enfermera. Te giras hacia ella y le preguntas que qué año es, espantado ante la respuesta."
+        },
+        {
+          "id": 12,
+          "speaker": "enfermera",
+          "text": "Pues 1934, claro. Vaya, ¡menuda nochecita tuvo usted ayer!"
+        },
+        {
+          "id": 13,
+          "speaker": "narrador",
+          "text": "Responde con una risita."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_6_reso_1",
+      "section": "Escenario VI: La Ciudad de los Archivos",
+      "label": "Resolución 1",
+      "output": "audios/cap1/campaign/era/cap6_reso_1.mp3",
+      "sourceText": "Despiertas sobre la fría superficie de piedra de la caverna, con la mente atontada por el viaje a través del tiempo y el espacio.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Despiertas sobre la fría superficie de piedra de la caverna, con la mente atontada por el viaje a través del tiempo y el espacio."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_4_1",
+      "section": "Interludio IV: Los que son prisioneros",
+      "label": "Mente recuperada",
+      "output": "audios/cap1/campaign/era/interludio_4_1.mp3",
+      "sourceText": "Centras tu atención en la zona que te rodea. Aunque no ves por ninguna parte a las criaturas que tendieron la emboscada, Alejandro está tirado en el suelo, cerca de allí, y parece estar volviendo en sí. Para sorpresa tuya, está tan confundido como tú. Al principio, parece como si no recordase nada de la expedición anterior o de la reliquia eztli, pero entonces se le encienden los ojos cuando su memoria regresa. Te agarra con fuerza del hombro y te mira como si llevara años sin verte: –¡Lo recuerdo! La criatura y yo compartimos mente durante un tiempo. Quería encontrar la reliquia eztli, pero no sé con qué motivo –dice antes de dejarse caer contra la pared de piedra para recuperarse del repentino flujo de recuerdos–. Me creísteis en todo momento, hasta cuando la criatura tenía el control. Me salvasteis de ese lugar abismal y me devolvisteis a la humanidad. No sé ni cómo empezar a pagaros por todo lo que habéis hecho.\n\nTe estrecha la mano enérgicamente, invadido por una repentina e intensa resolución: –Juntos, arreglaremos todo esto. Y después le contaremos al mundo lo que hemos visto.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Centras tu atención en la zona que te rodea. Aunque no ves por ninguna parte a las criaturas que tendieron la emboscada, Alejandro está tirado en el suelo, cerca de allí, y parece estar volviendo en sí. Para sorpresa tuya, está tan confundido como tú. Al principio, parece como si no recordase nada de la expedición anterior o de la reliquia eztli, pero entonces se le encienden los ojos cuando su memoria regresa. Te agarra con fuerza del hombro y te mira como si llevara años sin verte:"
+        },
+        {
+          "id": 2,
+          "speaker": "alejandro",
+          "text": "¡Lo recuerdo! La criatura y yo compartimos mente durante un tiempo. Quería encontrar la reliquia eztli, pero no sé con qué motivo."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Dice antes de dejarse caer contra la pared de piedra para recuperarse del repentino flujo de recuerdos."
+        },
+        {
+          "id": 4,
+          "speaker": "alejandro",
+          "text": "Me creísteis en todo momento, hasta cuando la criatura tenía el control. Me salvasteis de ese lugar abismal y me devolvisteis a la humanidad. No sé ni cómo empezar a pagaros por todo lo que habéis hecho."
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "Te estrecha la mano enérgicamente, invadido por una repentina e intensa resolución:"
+        },
+        {
+          "id": 6,
+          "speaker": "alejandro",
+          "text": "Juntos, arreglaremos todo esto. Y después le contaremos al mundo lo que hemos visto."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_4_2",
+      "section": "Interludio IV: Los que son prisioneros",
+      "label": "Perdido para siempre",
+      "output": "audios/cap1/campaign/era/interludio_4_2.mp3",
+      "sourceText": "Centras tu atención en la zona que te rodea. No ves por ninguna parte ni a Alejandro ni a las criaturas que tendieron la emboscada. Te preguntas cuánto tiempo llevaba Alejandro colaborando con ellos, y por qué lo hizo. Puede que nunca lo sepas. Sin embargo, sospechas que no es la última vez que lo ves.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Centras tu atención en la zona que te rodea. No ves por ninguna parte ni a Alejandro ni a las criaturas que tendieron la emboscada. Te preguntas cuánto tiempo llevaba Alejandro colaborando con ellos, y por qué lo hizo. Puede que nunca lo sepas. Sin embargo, sospechas que no es la última vez que lo ves."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_4_3",
+      "section": "Interludio IV: Los que son prisioneros",
+      "label": "El descenso",
+      "output": "audios/cap1/campaign/era/interludio_4_3.mp3",
+      "sourceText": "Los estrechos escalones del otro lado del portal de piedra parecen no tener fin. Aunque ves un tenue brillo rojo que proviene de las profundidades de la caverna, da igual cuántos escalones recorras, porque su brillo no crece. Parece casi como si se alejara más con cada paso, burlándose de tu tenacidad. Tras un rato, llegas a un pequeño saliente en el que una puerta de piedra te impide continuar avanzando por la caverna. La puerta tiene grabado un diseño familiar, desvaído por el tiempo y la falta de mantenimiento, y que supura una extraña purulencia descolorida.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Los estrechos escalones del otro lado del portal de piedra parecen no tener fin. Aunque ves un tenue brillo rojo que proviene de las profundidades de la caverna, da igual cuántos escalones recorras, porque su brillo no crece. Parece casi como si se alejara más con cada paso, burlándose de tu tenacidad. Tras un rato, llegas a un pequeño saliente en el que una puerta de piedra te impide continuar avanzando por la caverna. La puerta tiene grabado un diseño familiar, desvaído por el tiempo y la falta de mantenimiento, y que supura una extraña purulencia descolorida."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_4_4",
+      "section": "Interludio IV: Los que son prisioneros",
+      "label": "El camino está abierto",
+      "output": "audios/cap1/campaign/era/interludio_4_4.mp3",
+      "sourceText": "La situación espolea tu memoria, y consultas el diario de la expedición. El diseño es parecido al que encontraste en las ruinas eztli. Con la tiza y los dibujos del diario como referencia, restauras los símbolos por completo, y las muescas vuelven a brillar con fuerza. La puerta de piedra se abre sola y puedes continuar tu camino.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La situación espolea tu memoria, y consultas el diario de la expedición. El diseño es parecido al que encontraste en las ruinas eztli. Con la tiza y los dibujos del diario como referencia, restauras los símbolos por completo, y las muescas vuelven a brillar con fuerza. La puerta de piedra se abre sola y puedes continuar tu camino."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_4_5",
+      "section": "Interludio IV: Los que son prisioneros",
+      "label": "El camino está cerrado",
+      "output": "audios/cap1/campaign/era/interludio_4_5.mp3",
+      "sourceText": "No sabes muy bien cómo continuar. Tras sopesar las ventajas y desventajas de todas las opciones, decides que quizás la fuerza bruta sea la única solución. Empleas toda tu fuerza para levantar la piedra, y abres el paso para que cada uno de vosotros pase de uno en uno. No es tarea fácil, y tu cuerpo acaba muy dolorido por el esfuerzo.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "No sabes muy bien cómo continuar. Tras sopesar las ventajas y desventajas de todas las opciones, decides que quizás la fuerza bruta sea la única solución. Empleas toda tu fuerza para levantar la piedra, y abres el paso para que cada uno de vosotros pase de uno en uno. No es tarea fácil, y tu cuerpo acaba muy dolorido por el esfuerzo."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_4_6",
+      "section": "Interludio IV: Los que son prisioneros",
+      "label": "Escasos de raciones",
+      "output": "audios/cap1/campaign/era/interludio_4_6.mp3",
+      "sourceText": "Horas más tarde, estás tan cansado que casi no puedes seguir. Cada centímetro de tu cuerpo emite un intenso dolor. En esta desolada caverna no hay nada para comer aparte de alguna seta silvestre ocasional, y aunque la tentación te roe las entrañas, no puedes saber cuáles son tóxicas y cuáles comestibles...",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Horas más tarde, estás tan cansado que casi no puedes seguir. Cada centímetro de tu cuerpo emite un intenso dolor. En esta desolada caverna no hay nada para comer aparte de alguna seta silvestre ocasional, y aunque la tentación te roe las entrañas, no puedes saber cuáles son tóxicas y cuáles comestibles..."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_4_7",
+      "section": "Interludio IV: Los que son prisioneros",
+      "label": "El veneno se extiende",
+      "output": "audios/cap1/campaign/era/interludio_4_7.mp3",
+      "sourceText": "El veneno se ha extendido por casi todos los rincones de tu cuerpo. Tu piel palidece, y estás bañado en un sudor febril. Incluso ponerte en pie te requiere un esfuerzo tremendo, y no logras descansar por la noche por muy cansado que estés. No queda mucho para que el veneno se cobre tu vida.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El veneno se ha extendido por casi todos los rincones de tu cuerpo. Tu piel palidece, y estás bañado en un sudor febril. Incluso ponerte en pie te requiere un esfuerzo tremendo, y no logras descansar por la noche por muy cansado que estés. No queda mucho para que el veneno se cobre tu vida."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_4_8",
+      "section": "Interludio IV: Los que son prisioneros",
+      "label": "Descanso en las escaleras",
+      "output": "audios/cap1/campaign/era/interludio_4_8.mp3",
+      "sourceText": "Tras bajar cientos y cientos de escalones, decides pararte a descansar. Aunque tu reloj te dice que ha caído la noche, la ausencia de cielo natural empieza a afectar tu reloj interno. Ante la falta de otra superficie plana, cada miembro del grupo se duerme sobre uno de los numerosos y estrechos escalones.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Tras bajar cientos y cientos de escalones, decides pararte a descansar. Aunque tu reloj te dice que ha caído la noche, la ausencia de cielo natural empieza a afectar tu reloj interno. Ante la falta de otra superficie plana, cada miembro del grupo se duerme sobre uno de los numerosos y estrechos escalones."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_4_9",
+      "section": "Interludio IV: Los que son prisioneros",
+      "label": "Sueño reparador",
+      "output": "audios/cap1/campaign/era/interludio_4_9.mp3",
+      "sourceText": "Aunque te mueres por una cama de verdad, al menos tu manta te protege del gélido frío que inunda la caverna. Cuando llega la “mañana”, tu cuerpo te exige más sueño, pero sabes que debes continuar y llegar al Nexo cuanto antes...",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Aunque te mueres por una cama de verdad, al menos tu manta te protege del gélido frío que inunda la caverna. Cuando llega la “mañana”, tu cuerpo te exige más sueño, pero sabes que debes continuar y llegar al Nexo cuanto antes..."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_4_10",
+      "section": "Interludio IV: Los que son prisioneros",
+      "label": "Vueltas y más vueltas",
+      "output": "audios/cap1/campaign/era/interludio_4_10.mp3",
+      "sourceText": "No logras dormirte con facilidad. No tienes prácticamente nada que te proteja del intenso frío de las cavernas subterráneas, y te pasas horas temblando antes de que el agotamiento acabe por vencerte. Te despiertas casi cada hora, cuando el movimiento de tu cuerpo hace que estés a punto de caerte de tu lugar de reposo. Cuando llega la “mañana”, estás aún más cansado de lo que lo estabas la noche anterior.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "No logras dormirte con facilidad. No tienes prácticamente nada que te proteja del intenso frío de las cavernas subterráneas, y te pasas horas temblando antes de que el agotamiento acabe por vencerte. Te despiertas casi cada hora, cuando el movimiento de tu cuerpo hace que estés a punto de caerte de tu lugar de reposo. Cuando llega la “mañana”, estás aún más cansado de lo que lo estabas la noche anterior."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_7_intro_1",
+      "section": "Escenario VII: Las profundidades de Yoth",
+      "label": "Introducción 1",
+      "output": "audios/cap1/campaign/era/cap7_intro_1.mp3",
+      "sourceText": "Varias horas después de que despiertes, tu laborioso descenso da sus frutos. El brillo rojo que surge de la parte inferior de los escalones se vuelve más fuerte con cada paso. El suelo de piedra se nivela por fin, y las asfixiantes paredes del túnel se abren para revelar una laberíntica red de inmensas cavernas que se extienden hacia lo lejos. Por todas estas cavernas ves diseminadas las ruinas de una vasta ciudad como nunca antes habías visto. La elaborada arquitectura de piedra se ha visto desgastada por siglos de abandono, pero notas la historia de este lugar, y que va mucho más lejos de lo que puedes imaginar. Cuando te giras para preguntarle a Ichtaca, notas un leve brillo amarillo en sus ojos, y ves que sus pupilas se han vuelto más estrechas y contraídas: –Yoth... el último refugio de Valusia... –entona quedamente.\n\nEn ese momento, un aterrador rugido resuena por la caverna. Las paredes y el suelo tiemblan con una fuerza tremenda, y el brillo rojo que inunda la zona se vuelve más luminoso. Un coro de siseos surge de todos los túneles que te rodean. Ichtaca camina hasta el borde de un precipicio cercano y mira hacia las enormes profundidades: –Está aquí. Noto su presencia. El Padre de las Serpientes... Yig.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Varias horas después de que despiertes, tu laborioso descenso da sus frutos. El brillo rojo que surge de la parte inferior de los escalones se vuelve más fuerte con cada paso. El suelo de piedra se nivela por fin, y las asfixiantes paredes del túnel se abren para revelar una laberíntica red de inmensas cavernas que se extienden hacia lo lejos. Por todas estas cavernas ves diseminadas las ruinas de una vasta ciudad como nunca antes habías visto. La elaborada arquitectura de piedra se ha visto desgastada por siglos de abandono, pero notas la historia de este lugar, y que va mucho más lejos de lo que puedes imaginar. Cuando te giras para preguntarle a Ichtaca, notas un leve brillo amarillo en sus ojos, y ves que sus pupilas se han vuelto más estrechas y contraídas:"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "Yoth... el último refugio de Valusia..."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Entona quedamente.\n\nEn ese momento, un aterrador rugido resuena por la caverna. Las paredes y el suelo tiemblan con una fuerza tremenda, y el brillo rojo que inunda la zona se vuelve más luminoso. Un coro de siseos surge de todos los túneles que te rodean. Ichtaca camina hasta el borde de un precipicio cercano y mira hacia las enormes profundidades:"
+        },
+        {
+          "id": 4,
+          "speaker": "ichtaca",
+          "text": "Está aquí. Noto su presencia. El Padre de las Serpientes... Yig."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_7_intro_2",
+      "section": "Escenario VII: Las profundidades de Yoth",
+      "label": "Introducción 2",
+      "output": "audios/cap1/campaign/era/cap7_intro_2.mp3",
+      "sourceText": "Ahora te das cuenta de que Ichtaca tiene sus propios planes. Igual que Alejandro, y ambos te han usado para sus propios fines, ocultándote la verdad. La amenazas con un arma y le exiges respuestas, pillándola por sorpresa: –Yig exige que la reliquia sea llevada al Nexo –responde con nerviosismo. Sus ojos brillan con intensidad, y su piel empieza a cubrirse de escamas. Entrecierras los ojos y te mueves para arrinconarla contra el borde del precipicio, de forma que no pueda escapar–. No se puede dejar la reliquia en manos de la Hermandad, eso es cierto... Pues es Valusia la que recuperará su gloria. Yig me ha llamado, y debo responder –Antes de que puedas reaccionar, se lanza hacia las profundidades del abismo.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ahora te das cuenta de que Ichtaca tiene sus propios planes. Igual que Alejandro, y ambos te han usado para sus propios fines, ocultándote la verdad. La amenazas con un arma y le exiges respuestas, pillándola por sorpresa:"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "Yig exige que la reliquia sea llevada al Nexo."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Responde con nerviosismo. Sus ojos brillan con intensidad, y su piel empieza a cubrirse de escamas. Entrecierras los ojos y te mueves para arrinconarla contra el borde del precipicio, de forma que no pueda escapar."
+        },
+        {
+          "id": 4,
+          "speaker": "ichtaca",
+          "text": "No se puede dejar la reliquia en manos de la Hermandad, eso es cierto... Pues es Valusia la que recuperará su gloria. Yig me ha llamado, y debo responder."
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "Antes de que puedas reaccionar, se lanza hacia las profundidades del abismo."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_7_intro_3",
+      "section": "Escenario VII: Las profundidades de Yoth",
+      "label": "Introducción 3",
+      "output": "audios/cap1/campaign/era/cap7_intro_3.mp3",
+      "sourceText": "Te acercas a Ichtaca y le pones la mano en el hombro. Tu compañera respira hondo y se gira para mirarte. La vergüenza le hace bajar la mirada, y sus ojos han vuelto a su color normal: –Lo... lo siento. Os he traído la desgracia. Él me llamó y me habló de mi herencia, de mi pueblo. Hice lo que me pidió voluntariamente –te explica mientras aprieta con fuerza los puños y clava sus ojos en los tuyos–. Pero ahora me doy cuenta de que me equivocaba. La humanidad merece estar en la Tierra. Puede que la heredara de fuerzas mucho más poderosas, pero es la época de la humanidad, no la de esas fuerzas.\n\nNo entiendes del todo lo que te está diciendo, pero sí las implicaciones. Sea lo que sea Ichtaca realmente, está de tu parte. Se produce un pacífico silencio entre vosotros, y hay un vínculo tácito que os une: –Debemos llegar al Nexo y evitar que las serpientes recuperen la reliquia –explica después de unos instantes. Asientes para mostrar tu acuerdo.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Te acercas a Ichtaca y le pones la mano en el hombro. Tu compañera respira hondo y se gira para mirarte. La vergüenza le hace bajar la mirada, y sus ojos han vuelto a su color normal:"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "Lo... lo siento. Os he traído la desgracia. Él me llamó y me habló de mi herencia, de mi pueblo. Hice lo que me pidió voluntariamente."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Te explica mientras aprieta con fuerza los puños y clava sus ojos en los tuyos."
+        },
+        {
+          "id": 4,
+          "speaker": "ichtaca",
+          "text": "Pero ahora me doy cuenta de que me equivocaba. La humanidad merece estar en la Tierra. Puede que la heredara de fuerzas mucho más poderosas, pero es la época de la humanidad, no la de esas fuerzas."
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "No entiendes del todo lo que te está diciendo, pero sí las implicaciones. Sea lo que sea Ichtaca realmente, está de tu parte. Se produce un pacífico silencio entre vosotros, y hay un vínculo tácito que os une:"
+        },
+        {
+          "id": 6,
+          "speaker": "ichtaca",
+          "text": "Debemos llegar al Nexo y evitar que las serpientes recuperen la reliquia."
+        },
+        {
+          "id": 7,
+          "speaker": "narrador",
+          "text": "Explica después de unos instantes. Asientes para mostrar tu acuerdo."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_7_intro_4",
+      "section": "Escenario VII: Las profundidades de Yoth",
+      "label": "Introducción 4",
+      "output": "audios/cap1/campaign/era/cap7_intro_4.mp3",
+      "sourceText": "Dudas, pues no estás seguro de qué hacer a continuación. ¿Cuáles son los verdaderos motivos de Ichtaca? ¿Por qué os ha traído aquí? Antes de tener la oportunidad de reaccionar, tensa su arco y apunta una flecha a tu corazón: –Gracias por haberme ayudado hasta ahora –dice bruscamente Ichtaca–, pero ha llegado el momento de que nuestros caminos se separen. Yig me ha llamado, y debo responderle –Sus amarillos ojos se entrecierran y brillan con intensidad.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Dudas, pues no estás seguro de qué hacer a continuación. ¿Cuáles son los verdaderos motivos de Ichtaca? ¿Por qué os ha traído aquí? Antes de tener la oportunidad de reaccionar, tensa su arco y apunta una flecha a tu corazón:"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "Gracias por haberme ayudado hasta ahora."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Dice bruscamente Ichtaca."
+        },
+        {
+          "id": 4,
+          "speaker": "ichtaca",
+          "text": "Pero ha llegado el momento de que nuestros caminos se separen. Yig me ha llamado, y debo responderle."
+        },
+        {
+          "id": 5,
+          "speaker": "narrador",
+          "text": "Sus amarillos ojos se entrecierran y brillan con intensidad."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_7_intro_5",
+      "section": "Escenario VII: Las profundidades de Yoth",
+      "label": "Introducción 5",
+      "output": "audios/cap1/campaign/era/cap7_intro_5.mp3",
+      "sourceText": "–Debéis marcharos de este sitio inmediatamente. Esta batalla no es de la humanidad. Es nuestra. No podemos permitir que ni vosotros ni la Hermandad frustréis nuestros planes. Y menos ahora, que estamos tan cerca –dice mientras su mano vacila un instante y sus ojos vuelven a parpadear. Puedes notar que hay algo que la desgarra por dentro y que le supone un gran peso–. Marchaos ya. Antes de que cambie de idea. Y si queréis seguir con vida, no me sigáis. No os daré una segunda oportunidad.\n\nIchtaca se va rápidamente, sin apartar la vista del grupo hasta que desaparece. Pese a su advertencia, no hay más alternativa que seguirla. ¿Quién protegerá a la humanidad si no?",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "ichtaca",
+          "text": "Debéis marcharos de este sitio inmediatamente. Esta batalla no es de la humanidad. Es nuestra. No podemos permitir que ni vosotros ni la Hermandad frustréis nuestros planes. Y menos ahora, que estamos tan cerca."
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "Dice mientras su mano vacila un instante y sus ojos vuelven a parpadear. Puedes notar que hay algo que la desgarra por dentro y que le supone un gran peso."
+        },
+        {
+          "id": 3,
+          "speaker": "ichtaca",
+          "text": "Marchaos ya. Antes de que cambie de idea. Y si queréis seguir con vida, no me sigáis. No os daré una segunda oportunidad."
+        },
+        {
+          "id": 4,
+          "speaker": "narrador",
+          "text": "Ichtaca se va rápidamente, sin apartar la vista del grupo hasta que desaparece. Pese a su advertencia, no hay más alternativa que seguirla. ¿Quién protegerá a la humanidad si no?"
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_7_intro_6",
+      "section": "Escenario VII: Las profundidades de Yoth",
+      "label": "Introducción 6",
+      "output": "audios/cap1/campaign/era/cap7_intro_6.mp3",
+      "sourceText": "–Soltad las armas –La traición te duele en lo más hondo, y te invaden la ira y la desesperación. Pensamientos de huida te cruzan la mente, pero ya conoces su habilidad con el arco; su certera puntería te mataría antes de que dieras ni dos pasos. No tenéis más elección que seguir sus órdenes. Soltáis las armas en el suelo con estrépito, una a una–. Bien. Y ahora la reliquia: entregádmela.\n\nAvanzas unos pasos con mueca de disgusto y le ofreces la reliquia a Ichtaca.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "ichtaca",
+          "text": "Soltad las armas."
+        },
+        {
+          "id": 2,
+          "speaker": "narrador",
+          "text": "La traición te duele en lo más hondo, y te invaden la ira y la desesperación. Pensamientos de huida te cruzan la mente, pero ya conoces su habilidad con el arco; su certera puntería te mataría antes de que dieras ni dos pasos. No tenéis más elección que seguir sus órdenes. Soltáis las armas en el suelo con estrépito, una a una."
+        },
+        {
+          "id": 3,
+          "speaker": "ichtaca",
+          "text": "Bien. Y ahora la reliquia: entregádmela."
+        },
+        {
+          "id": 4,
+          "speaker": "narrador",
+          "text": "Avanzas unos pasos con mueca de disgusto y le ofreces la reliquia a Ichtaca."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_7_intro_7",
+      "section": "Escenario VII: Las profundidades de Yoth",
+      "label": "Introducción 7",
+      "output": "audios/cap1/campaign/era/cap7_intro_7.mp3",
+      "sourceText": "Cuando Ichtaca extiende la mano para coger la reliquia, sacas la navaja que llevabas oculta y la atacas rápidamente, tomándola por sorpresa. La hoja le hace un profundo corte en el antebrazo, y la sangre salpica tu pecho mientras ella se tambalea de dolor y se agarra el brazo. Su talón tropieza con una roca junto al borde del abismo, y la mujer se precipita por el saliente, dando un grito que se vuelve más lejano a medida que cae. Apenas te has recuperado del estupor por lo sucedido cuando otro colosal rugido llena la caverna y el suelo tiembla. Recogéis vuestras pertenencias y proseguís el descenso.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Cuando Ichtaca extiende la mano para coger la reliquia, sacas la navaja que llevabas oculta y la atacas rápidamente, tomándola por sorpresa. La hoja le hace un profundo corte en el antebrazo, y la sangre salpica tu pecho mientras ella se tambalea de dolor y se agarra el brazo. Su talón tropieza con una roca junto al borde del abismo, y la mujer se precipita por el saliente, dando un grito que se vuelve más lejano a medida que cae. Apenas te has recuperado del estupor por lo sucedido cuando otro colosal rugido llena la caverna y el suelo tiembla. Recogéis vuestras pertenencias y proseguís el descenso."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_7_intro_8",
+      "section": "Escenario VII: Las profundidades de Yoth",
+      "label": "Introducción 8",
+      "output": "audios/cap1/campaign/era/cap7_intro_8.mp3",
+      "sourceText": "Ichtaca coge la reliquia. Ves que la piel del dorso de su mano se ha endurecido y recubierto de escamas. Das varios pasos atrás, con los nudillos blancos de ira: –Marchaos ya. Antes de que cambie de idea. Y si queréis seguir con vida, no me sigáis. No os daré una segunda oportunidad –os dice Ichtaca antes de irse rápidamente, sin apartar la vista del grupo hasta que desaparece. Pese a su advertencia, no hay más alternativa que seguirla. ¿Quién protegerá a la humanidad si no?",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Ichtaca coge la reliquia. Ves que la piel del dorso de su mano se ha endurecido y recubierto de escamas. Das varios pasos atrás, con los nudillos blancos de ira:"
+        },
+        {
+          "id": 2,
+          "speaker": "ichtaca",
+          "text": "Marchaos ya. Antes de que cambie de idea. Y si queréis seguir con vida, no me sigáis. No os daré una segunda oportunidad."
+        },
+        {
+          "id": 3,
+          "speaker": "narrador",
+          "text": "Os dice Ichtaca antes de irse rápidamente, sin apartar la vista del grupo hasta que desaparece. Pese a su advertencia, no hay más alternativa que seguirla. ¿Quién protegerá a la humanidad si no?"
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_7_reso_1",
+      "section": "Escenario VII: Las profundidades de Yoth",
+      "label": "Resolución 1",
+      "output": "audios/cap1/campaign/era/cap7_reso_1.mp3",
+      "sourceText": "Después de horas y horas de viaje, apenas has atravesado la superficie de este mundo subterráneo sin límites. La humanidad podría pasar siglos cartografiando estos túneles sin llegar a completar la tarea. Da igual lo rápido que recorras las profundidades, porque las serpientes que te persiguen siguen pisándote los talones. Sois intrusos en su hogar, y conocen estos túneles infernales mejor que vosotros. Las heridas ralentizan vuestro ritmo, y el pánico controla cada decisión tomada, pues la muerte a manos de esas criaturas parece inevitable. La desesperación se introduce en tu mente. Cuando las serpientes acaban por alcanzaros, tu grupo está cruzando uno de los numerosos y largos puentes de piedra que salvan anchos abismos oscuros. Os veis rodeados por criaturas serpiente a ambos lados de la grieta, cuyas lanzas os acorralan contra el precario borde del puente. Un trozo de piedra se agrieta bajo tu talón y cae hacia el negro vacío que hay debajo. Ni siquiera oyes cómo golpea el suelo del precipicio. Esta vez no hay ninguna esperanza de poder huir; no hay más elección que aceptar este destino. Las puntas de las lanzas os obligan a colocaros más cerca del borde. Cierras los ojos y te dejas caer.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Después de horas y horas de viaje, apenas has atravesado la superficie de este mundo subterráneo sin límites. La humanidad podría pasar siglos cartografiando estos túneles sin llegar a completar la tarea. Da igual lo rápido que recorras las profundidades, porque las serpientes que te persiguen siguen pisándote los talones. Sois intrusos en su hogar, y conocen estos túneles infernales mejor que vosotros. Las heridas ralentizan vuestro ritmo, y el pánico controla cada decisión tomada, pues la muerte a manos de esas criaturas parece inevitable. La desesperación se introduce en tu mente. Cuando las serpientes acaban por alcanzaros, tu grupo está cruzando uno de los numerosos y largos puentes de piedra que salvan anchos abismos oscuros. Os veis rodeados por criaturas serpiente a ambos lados de la grieta, cuyas lanzas os acorralan contra el precario borde del puente. Un trozo de piedra se agrieta bajo tu talón y cae hacia el negro vacío que hay debajo. Ni siquiera oyes cómo golpea el suelo del precipicio. Esta vez no hay ninguna esperanza de poder huir; no hay más elección que aceptar este destino. Las puntas de las lanzas os obligan a colocaros más cerca del borde. Cierras los ojos y te dejas caer."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_7_reso_2",
+      "section": "Escenario VII: Las profundidades de Yoth",
+      "label": "Resolución 2",
+      "output": "audios/cap1/campaign/era/cap7_reso_2.mp3",
+      "sourceText": "De algún modo, y contra todo pronóstico, has llegado a tu destino. El revelador brillo rojo que os ha rodeado desde que entrasteis en Yoth desaparece, sustituido por una impenetrable oscuridad de negrura absoluta. El Nexo debe de estar cerca... Lo notas.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "De algún modo, y contra todo pronóstico, has llegado a tu destino. El revelador brillo rojo que os ha rodeado desde que entrasteis en Yoth desaparece, sustituido por una impenetrable oscuridad de negrura absoluta. El Nexo debe de estar cerca... Lo notas."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_5_1",
+      "section": "Interludio V: La oscuridad",
+      "label": "La oscuridad 1",
+      "output": "audios/cap1/campaign/era/interludio_5_1.mp3",
+      "sourceText": "Recobras el conocimiento. Estás tirado boca abajo sobre la fría y dura piedra de la caverna. Estás magullado y maltrecho, pero, de alguna forma, sigues vivo. Pasan varios minutos antes de que recuperes las fuerzas suficientes como para ponerte en pie. Estás total y absolutamente perdido en la imposible enormidad de estas cavernas, envueltas por la más absoluta oscuridad. ¿Has sobrevivido a todo para acabar muriendo aquí, alejado de la humanidad?",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Recobras el conocimiento. Estás tirado boca abajo sobre la fría y dura piedra de la caverna. Estás magullado y maltrecho, pero, de alguna forma, sigues vivo. Pasan varios minutos antes de que recuperes las fuerzas suficientes como para ponerte en pie. Estás total y absolutamente perdido en la imposible enormidad de estas cavernas, envueltas por la más absoluta oscuridad. ¿Has sobrevivido a todo para acabar muriendo aquí, alejado de la humanidad?"
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_5_2",
+      "section": "Interludio V: La oscuridad",
+      "label": "La oscuridad 2",
+      "output": "audios/cap1/campaign/era/interludio_5_2.mp3",
+      "sourceText": "Las siniestras cavernas de color rojo sangre y resentidas ciudades de Yoth no tienen ni punto de comparación con las terroríficas profundidades que tienen debajo. Ahora te encuentras en el nivel más profundo de este reino subterráneo: las cavernas a las que Ichtaca se refirió como “N’kai”. Nada podría haberte preparado para la impermeable sombra que te rodea por todas partes, una oscuridad negra como la pez que ninguna de vuestras fuentes de luz logra penetrar. Vas a tientas por la oscuridad hasta que tocas la irregular pared de la caverna y comienzas a seguirla sin rumbo, desesperado por encontrar el camino correcto. En ese momento, una desalentadora idea se abre paso en tu mente: aunque completes tu tarea, seguramente nunca encontrarás el camino de vuelta a la superficie. La abrumadora oscuridad de la caverna te llena de un temor que nunca antes habías experimentado. Ni siquiera ves tus manos mientras sigues tanteando en la oscuridad, ni eres capaz de determinar si estás en un túnel estrecho o en un amplio espacio abierto. El suelo que te rodea podría extenderse varios kilómetros o convertirse abruptamente en una caverna sin fondo, y no podrías saberlo hasta que lo pisaras. Pasan las horas mientras das tumbos en la negrura, lenta, cuidadosa y nerviosamente. Cualquier paso podría ser el último.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las siniestras cavernas de color rojo sangre y resentidas ciudades de Yoth no tienen ni punto de comparación con las terroríficas profundidades que tienen debajo. Ahora te encuentras en el nivel más profundo de este reino subterráneo: las cavernas a las que Ichtaca se refirió como N’kai. Nada podría haberte preparado para la impermeable sombra que te rodea por todas partes, una oscuridad negra como la pez que ninguna de vuestras fuentes de luz logra penetrar. Vas a tientas por la oscuridad hasta que tocas la irregular pared de la caverna y comienzas a seguirla sin rumbo, desesperado por encontrar el camino correcto. En ese momento, una desalentadora idea se abre paso en tu mente: aunque completes tu tarea, seguramente nunca encontrarás el camino de vuelta a la superficie. La abrumadora oscuridad de la caverna te llena de un temor que nunca antes habías experimentado. Ni siquiera ves tus manos mientras sigues tanteando en la oscuridad, ni eres capaz de determinar si estás en un túnel estrecho o en un amplio espacio abierto. El suelo que te rodea podría extenderse varios kilómetros o convertirse abruptamente en una caverna sin fondo, y no podrías saberlo hasta que lo pisaras. Pasan las horas mientras das tumbos en la negrura, lenta, cuidadosa y nerviosamente. Cualquier paso podría ser el último."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_5_3",
+      "section": "Interludio V: La oscuridad",
+      "label": "Resonancia arcana",
+      "output": "audios/cap1/campaign/era/interludio_5_3.mp3",
+      "sourceText": "Preocupado por que la caída pueda haber dañado la reliquia eztli, la sacas de tu mochila y la examinas. Extrañamente, el artefacto parece totalmente indemne. Vibra con intensidad creciente, emitiendo un zumbido más fuerte que nunca.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Preocupado por que la caída pueda haber dañado la reliquia eztli, la sacas de tu mochila y la examinas. Extrañamente, el artefacto parece totalmente indemne. Vibra con intensidad creciente, emitiendo un zumbido más fuerte que nunca."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_5_4",
+      "section": "Interludio V: La oscuridad",
+      "label": "Preocupación creciente",
+      "output": "audios/cap1/campaign/era/interludio_5_4.mp3",
+      "sourceText": "Al ponerte en pie, el suelo tiembla y retumba. Hay algo que se mueve bajo el suelo. Cambiando. Mutando.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Al ponerte en pie, el suelo tiembla y retumba. Hay algo que se mueve bajo el suelo. Cambiando. Mutando."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_5_5",
+      "section": "Interludio V: La oscuridad",
+      "label": "Revelación final",
+      "output": "audios/cap1/campaign/era/interludio_5_5.mp3",
+      "sourceText": "Sin Alejandro ni Ichtaca para distraerte, te encuentras estudiando la reliquia con intensidad. Tus dos “guías” no han hecho más que contarte mentiras. Te ocultaron la verdadera naturaleza de la reliquia y te manipularon para intentar traer la reliquia a este lugar. Después de tu experiencia con la Gran Raza de Yith, crees que entiendes el porqué. La tecnología que hay tras el diseño del artefacto es mucho más avanzada de lo que podría lograr cualquier humano, pero más que posible para los yithianos. Incluso te das cuenta de que algunos elementos de la construcción de la reliquia pertenecen a la tecnología de Pnakotus. De alguna forma, acabó en manos de los eztli, que la defendieron y protegieron de todo tipo de criaturas. Criaturas anteriores a la humanidad. Criaturas que querían emplearla para dar marcha atrás al tiempo. Y ahora que la reliquia está en tus manos, sólo tú puedes evitar que ocurra algo así.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Sin Alejandro ni Ichtaca para distraerte, te encuentras estudiando la reliquia con intensidad. Tus dos guías no han hecho más que contarte mentiras. Te ocultaron la verdadera naturaleza de la reliquia y te manipularon para intentar traer la reliquia a este lugar. Después de tu experiencia con la Gran Raza de Yith, crees que entiendes el porqué. La tecnología que hay tras el diseño del artefacto es mucho más avanzada de lo que podría lograr cualquier humano, pero más que posible para los yithianos. Incluso te das cuenta de que algunos elementos de la construcción de la reliquia pertenecen a la tecnología de Pnakotus. De alguna forma, acabó en manos de los eztli, que la defendieron y protegieron de todo tipo de criaturas. Criaturas anteriores a la humanidad. Criaturas que querían emplearla para dar marcha atrás al tiempo. Y ahora que la reliquia está en tus manos, sólo tú puedes evitar que ocurra algo así."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_5_6",
+      "section": "Interludio V: La oscuridad",
+      "label": "El brasero",
+      "output": "audios/cap1/campaign/era/interludio_5_6.mp3",
+      "sourceText": "Después de horas de lento avance, acabas topándote con un brasero lleno de cubos de mármol.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Después de horas de lento avance, acabas topándote con un brasero lleno de cubos de mármol."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_5_7",
+      "section": "Interludio V: La oscuridad",
+      "label": "Luz de antorcha",
+      "output": "audios/cap1/campaign/era/interludio_5_7.mp3",
+      "sourceText": "Aunque la luz de las antorchas queda ahogada por la opresiva oscuridad de este reino, decides tratar de encender el brasero con las llamas. Para tu sorpresa, tras acercar la antorcha a los extraños cubos durante unos instantes, el brasero estalla en una furia de llamas azules y plateadas que consumen la antorcha y están a punto de fundirte la mano hasta el hueso. Aunque la luz de la brillante llama sólo llega a algunos metros de distancia, se van encendiendo otros braseros a lo lejos, y sus llamas te indican el camino. O eso esperas...",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Aunque la luz de las antorchas queda ahogada por la opresiva oscuridad de este reino, decides tratar de encender el brasero con las llamas. Para tu sorpresa, tras acercar la antorcha a los extraños cubos durante unos instantes, el brasero estalla en una furia de llamas azules y plateadas que consumen la antorcha y están a punto de fundirte la mano hasta el hueso. Aunque la luz de la brillante llama sólo llega a algunos metros de distancia, se van encendiendo otros braseros a lo lejos, y sus llamas te indican el camino. O eso esperas..."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_5_8",
+      "section": "Interludio V: La oscuridad",
+      "label": "El abismo",
+      "output": "audios/cap1/campaign/era/interludio_5_8.mp3",
+      "sourceText": "El extraño material del interior no parece aceptar ninguna de las formas de fuego que usas para tratar de encenderlo. Tu esperanza se desvanece junto con la luz que te rodea. Abatido, te preparas para afrontar la oscuridad del camino.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El extraño material del interior no parece aceptar ninguna de las formas de fuego que usas para tratar de encenderlo. Tu esperanza se desvanece junto con la luz que te rodea. Abatido, te preparas para afrontar la oscuridad del camino."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_5_9",
+      "section": "Interludio V: La oscuridad",
+      "label": "Interpretando las señales",
+      "output": "audios/cap1/campaign/era/interludio_5_9.mp3",
+      "sourceText": "Mientras recorres las cavernas, algo te llama la atención: de las paredes de la caverna gotea lentamente una fría agua. La curiosidad te hace desplegar el mapa de la expedición anterior y sentarte junto a uno de los braseros encendidos para trazar tus pasos mentalmente. Si tus cálculos son correctos, has viajado mucho más al sur de lo que imaginabas. ¿Podría ser que estas cavernas se extendieran hasta llegar a la costa? ¿Acaso las cavernas no acaban nunca?",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Mientras recorres las cavernas, algo te llama la atención: de las paredes de la caverna gotea lentamente una fría agua. La curiosidad te hace desplegar el mapa de la expedición anterior y sentarte junto a uno de los braseros encendidos para trazar tus pasos mentalmente. Si tus cálculos son correctos, has viajado mucho más al sur de lo que imaginabas. ¿Podría ser que estas cavernas se extendieran hasta llegar a la costa? ¿Acaso las cavernas no acaban nunca?"
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_interludio_5_10",
+      "section": "Interludio V: La oscuridad",
+      "label": "El paso del tiempo",
+      "output": "audios/cap1/campaign/era/interludio_5_10.mp3",
+      "sourceText": "No tienes la más mínima noción del tiempo transcurrido en el frío y terrible abismo de N’kai.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "No tienes la más mínima noción del tiempo transcurrido en el frío y terrible abismo de N’kai."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_8_intro_1",
+      "section": "Escenario VIII: Eones destrozados",
+      "label": "Introducción 1",
+      "output": "audios/cap1/campaign/era/cap8_intro_1.mp3",
+      "sourceText": "Las llamas azules y plateadas que te han guiado por estos pasadizos son el único vestigio de esperanza que te queda. Uno a uno, los braseros te muestran el camino. Alguien o algo ha colocado aquí estos artilugios. La tecnología no es distinta a la que viste en las cavernas de K’n-yan o en las ruinas de Eztli en las que encontraste la reliquia. Sin embargo, parece que quien se aventurara hasta esta profundidad bajo la corteza terrestre debió de haberse dado media vuelta y huido, pues el último brasero ha sido derribado y está roto, y no ves que haya más después de ése. Por suerte, no tienes que caminar en la oscuridad durante mucho tiempo. En pocos minutos, llegas a un enorme portal de piedra: sin duda se trata de la entrada al Nexo.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Las llamas azules y plateadas que te han guiado por estos pasadizos son el único vestigio de esperanza que te queda. Uno a uno, los braseros te muestran el camino. Alguien o algo ha colocado aquí estos artilugios. La tecnología no es distinta a la que viste en las cavernas de K’n-yan o en las ruinas de Eztli en las que encontraste la reliquia. Sin embargo, parece que quien se aventurara hasta esta profundidad bajo la corteza terrestre debió de haberse dado media vuelta y huido, pues el último brasero ha sido derribado y está roto, y no ves que haya más después de ése. Por suerte, no tienes que caminar en la oscuridad durante mucho tiempo. En pocos minutos, llegas a un enorme portal de piedra: sin duda se trata de la entrada al Nexo."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_8_intro_2",
+      "section": "Escenario VIII: Eones destrozados",
+      "label": "Introducción 2",
+      "output": "audios/cap1/campaign/era/cap8_intro_2.mp3",
+      "sourceText": "Puesto que no dispones de ninguna luz para guiarte, has pasado cada momento del recorrido con parte de tu cuerpo apoyada contra la pared de la caverna, usando la fría piedra para seguir sin perder el rumbo. Mientras viajas, tus dedos encuentran cálidas muescas pulidas en la pared: la misma tecnología latente que existía en las ruinas de Eztli. Está claro que no eres la primera persona que entra en este lugar abisal. Sin embargo, quienquiera que estuviera aquí antes que tú debió de haber huido sin acabar su trabajo, pues los canales no iluminan tu camino ni brillan con furia al acercarte. Pasan horas mientras avanzas poco a poco por la oscuridad, hasta que por fin llegas a un enorme portal de piedra: sin duda se trata de la entrada al Nexo.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Puesto que no dispones de ninguna luz para guiarte, has pasado cada momento del recorrido con parte de tu cuerpo apoyada contra la pared de la caverna, usando la fría piedra para seguir sin perder el rumbo. Mientras viajas, tus dedos encuentran cálidas muescas pulidas en la pared: la misma tecnología latente que existía en las ruinas de Eztli. Está claro que no eres la primera persona que entra en este lugar abisal. Sin embargo, quienquiera que estuviera aquí antes que tú debió de haber huido sin acabar su trabajo, pues los canales no iluminan tu camino ni brillan con furia al acercarte. Pasan horas mientras avanzas poco a poco por la oscuridad, hasta que por fin llegas a un enorme portal de piedra: sin duda se trata de la entrada al Nexo."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_8_intro_3",
+      "section": "Escenario VIII: Eones destrozados",
+      "label": "Introducción 3",
+      "output": "audios/cap1/campaign/era/cap8_intro_3.mp3",
+      "sourceText": "Tu mano recorre las líneas talladas en el portal. Es una inscripción, una advertencia de que des media vuelta, pues abrir este pasaje es invitar a que llegue la perdición. Está demasiado oscuro como para reconocer el idioma, pero sabes que no es ninguno que hable la humanidad en esta época. No tienes la menor idea de cómo entiendes el grabado. Puede que sea algún vestigio de tus recuerdos sobre el tiempo pasado en Pnakotus, la ciudad perdida de los yithianos. O puede que te hayas vuelto loco de verdad y seas capaz de discernir el significado de las muescas naturales de la pared de piedra. Al fin y al cabo, hace casi una semana desde la última vez que viste luz natural.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Tu mano recorre las líneas talladas en el portal. Es una inscripción, una advertencia de que des media vuelta, pues abrir este pasaje es invitar a que llegue la perdición. Está demasiado oscuro como para reconocer el idioma, pero sabes que no es ninguno que hable la humanidad en esta época. No tienes la menor idea de cómo entiendes el grabado. Puede que sea algún vestigio de tus recuerdos sobre el tiempo pasado en Pnakotus, la ciudad perdida de los yithianos. O puede que te hayas vuelto loco de verdad y seas capaz de discernir el significado de las muescas naturales de la pared de piedra. Al fin y al cabo, hace casi una semana desde la última vez que viste luz natural."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_8_intro_4",
+      "section": "Escenario VIII: Eones destrozados",
+      "label": "Introducción 4",
+      "output": "audios/cap1/campaign/era/cap8_intro_4.mp3",
+      "sourceText": "El portal de piedra está firmemente cerrado cuando llegas, pero, al acercarte, el artefacto comienza a temblar y a emitir un fuerte zumbido. Las muescas de la puerta se encienden con un luminoso brillo, y la puerta se abre de repente por sí sola. Agarras con fuerza el artefacto y entras.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El portal de piedra está firmemente cerrado cuando llegas, pero, al acercarte, el artefacto comienza a temblar y a emitir un fuerte zumbido. Las muescas de la puerta se encienden con un luminoso brillo, y la puerta se abre de repente por sí sola. Agarras con fuerza el artefacto y entras."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_8_intro_5",
+      "section": "Escenario VIII: Eones destrozados",
+      "label": "Introducción 5",
+      "output": "audios/cap1/campaign/era/cap8_intro_5.mp3",
+      "sourceText": "El portal de piedra ya está abierto cuando llegas. Las muescas de la puerta están encendidas con un luminoso brillo. La Hermandad ya debe de estar aquí. Has llegado con poco tiempo que perder.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "El portal de piedra ya está abierto cuando llegas. Las muescas de la puerta están encendidas con un luminoso brillo. La Hermandad ya debe de estar aquí. Has llegado con poco tiempo que perder."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_8_reso_1",
+      "section": "Escenario VIII: Eones destrozados",
+      "label": "Resolución 1",
+      "output": "audios/cap1/campaign/era/cap8_reso_1.mp3",
+      "sourceText": "Jueves, 17 de diciembre de 1925\n\nMe resulta difícil transmitir mis pensamientos íntegros sobre los acontecimientos que tuvieron lugar durante el verano de 1925. Claro que le conté todo a Harlan, quien sospecho que es la única persona dispuesta a poner la mano en el fuego por mi historia, pero no me he sentado a ponerlo por escrito hasta este momento. Quizás porque preferiría que todo esto hubiera sido producto de mi imaginación.\n\nEn realidad, no tengo la menor idea de cómo logramos salir con vida de las cavernas que hay bajo la jungla. Sólo ya llegar a ese lugar abisal fue una odisea infernal. Mis recuerdos del viaje de vuelta están desordenados y brumosos. Dimos tumbos por la oscuridad durante lo que parecieron años. No nos quedaba comida, ni suministros, ni esperanza... pero, de algún modo, encontramos una salida.\n\nNuestra recompensa por evitar una calamidad fueron el escarnio y el ridículo. Ninguna revista o universidad respetable estaba dispuesta a publicar nuestros hallazgos, y por supuesto no teníamos más prueba de nuestra expedición que las cicatrices y las pesadillas. Ojalá pudiera decir que mi recuerdo de estos acontecimientos se ha ido difuminando con cada día transcurrido, pero nunca olvidaré la ciudad alienígena que exploramos en nuestros cuerpos cónicos, las serpientes que nos persiguieron bajo la roja luz que inundaba Yoth, la informe abominación que vivía en las profundidades de la Tierra...\n\nPuede que por eso tema poner por escrito nuestros hallazgos... Porque estos recuerdos cristalizarán y se grabarán en mi mente, condenándome eternamente a una vida de terror y desconsuelo. Aun así, el mundo necesita saber lo que vimos. Lo que hicimos.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Jueves, 17 de diciembre de 1925.\n\nMe resulta difícil transmitir mis pensamientos íntegros sobre los acontecimientos que tuvieron lugar durante el verano de 1925. Claro que le conté todo a Harlan, quien sospecho que es la única persona dispuesta a poner la mano en el fuego por mi historia, pero no me he sentado a ponerlo por escrito hasta este momento. Quizás porque preferiría que todo esto hubiera sido producto de mi imaginación.\n\nEn realidad, no tengo la menor idea de cómo logramos salir con vida de las cavernas que hay bajo la jungla. Sólo ya llegar a ese lugar abisal fue una odisea infernal. Mis recuerdos del viaje de vuelta están desordenados y brumosos. Dimos tumbos por la oscuridad durante lo que parecieron años. No nos quedaba comida, ni suministros, ni esperanza... pero, de algún modo, encontramos una salida.\n\nNuestra recompensa por evitar una calamidad fueron el escarnio y el ridículo. Ninguna revista o universidad respetable estaba dispuesta a publicar nuestros hallazgos, y por supuesto no teníamos más prueba de nuestra expedición que las cicatrices y las pesadillas. Ojalá pudiera decir que mi recuerdo de estos acontecimientos se ha ido difuminando con cada día transcurrido, pero nunca olvidaré la ciudad alienígena que exploramos en nuestros cuerpos cónicos, las serpientes que nos persiguieron bajo la roja luz que inundaba Yoth, la informe abominación que vivía en las profundidades de la Tierra...\n\nPuede que por eso tema poner por escrito nuestros hallazgos... Porque estos recuerdos cristalizarán y se grabarán en mi mente, condenándome eternamente a una vida de terror y desconsuelo. Aun así, el mundo necesita saber lo que vimos. Lo que hicimos."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_8_reso_2",
+      "section": "Escenario VIII: Eones destrozados",
+      "label": "Resolución 2",
+      "output": "audios/cap1/campaign/era/cap8_reso_2.mp3",
+      "sourceText": "Valusia y los hijos de Yig siguen viviendo tras haber sido transportados a un tiempo distinto. Tú y los hombres serpiente estáis protegidos por la nueva línea temporal que has creado, y quedáis a salvo de los acontecimientos que provocaron la destrucción de su hogar en otro tiempo. Todas tus transgresiones contra el pueblo serpiente han sido perdonadas, y te dan la oportunidad de vivir en el reino-paraíso de Valusia, rehecho a imagen de Yig. Aunque puedas haberle dado la espalda a la humanidad, te reconforta saber que la Tierra se ha salvado de su destrucción completa. Gracias a tus actos, eres alguien valioso y respetado entre las serpientes y a ojos de tu nuevo Padre. Tu nueva vida es cómoda y llena de maravillas que jamás habrías imaginado. Y sin embargo, de vez en cuando, tu mirada se pierde en las tierras vírgenes más allá de Valusia, y te preguntas si podrías haber hecho algo distinto...",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Valusia y los hijos de Yig siguen viviendo tras haber sido transportados a un tiempo distinto. Tú y los hombres serpiente estáis protegidos por la nueva línea temporal que has creado, y quedáis a salvo de los acontecimientos que provocaron la destrucción de su hogar en otro tiempo. Todas tus transgresiones contra el pueblo serpiente han sido perdonadas, y te dan la oportunidad de vivir en el reino-paraíso de Valusia, rehecho a imagen de Yig. Aunque puedas haberle dado la espalda a la humanidad, te reconforta saber que la Tierra se ha salvado de su destrucción completa. Gracias a tus actos, eres alguien valioso y respetado entre las serpientes y a ojos de tu nuevo Padre. Tu nueva vida es cómoda y llena de maravillas que jamás habrías imaginado. Y sin embargo, de vez en cuando, tu mirada se pierde en las tierras vírgenes más allá de Valusia, y te preguntas si podrías haber hecho algo distinto..."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_8_reso_3",
+      "section": "Escenario VIII: Eones destrozados",
+      "label": "Resolución 3",
+      "output": "audios/cap1/campaign/era/cap8_reso_3.mp3",
+      "sourceText": "Pnakotus y la Gran Raza de Yith siguen viviendo tras haber sido transportados a un tiempo distinto. Tú y los yithianos estáis protegidos por la nueva línea temporal que has creado, y quedáis a salvo de los extraterrestres que acabaron con su especie en otro tiempo. Te llevan a la ciudad y te dan libertades que ninguna otra mente cautiva recibió antes. Aunque al principio echas de menos tu antigua vida, la emoción va desapareciendo con el tiempo que vas pasando en esta nueva y extraña Tierra. Recorres el mundo sobre aeronaves titánicas y profundizas en el conocimiento colectivo de los yithianos, acumulado en sus enormes archivos tras siglos de investigación. Tus estudios desvelan secretos que ningún otro humano conocerá jamás. Experimentas avances tecnológicos por los que la humanidad lloraría al descubrir. Y te preparas para un futuro maldito que aún podría llegar a suceder.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Pnakotus y la Gran Raza de Yith siguen viviendo tras haber sido transportados a un tiempo distinto. Tú y los yithianos estáis protegidos por la nueva línea temporal que has creado, y quedáis a salvo de los extraterrestres que acabaron con su especie en otro tiempo. Te llevan a la ciudad y te dan libertades que ninguna otra mente cautiva recibió antes. Aunque al principio echas de menos tu antigua vida, la emoción va desapareciendo con el tiempo que vas pasando en esta nueva y extraña Tierra. Recorres el mundo sobre aeronaves titánicas y profundizas en el conocimiento colectivo de los yithianos, acumulado en sus enormes archivos tras siglos de investigación. Tus estudios desvelan secretos que ningún otro humano conocerá jamás. Experimentas avances tecnológicos por los que la humanidad lloraría al descubrir. Y te preparas para un futuro maldito que aún podría llegar a suceder."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_8_reso_4",
+      "section": "Escenario VIII: Eones destrozados",
+      "label": "Resolución 4",
+      "output": "audios/cap1/campaign/era/cap8_reso_4.mp3",
+      "sourceText": "La realidad como la conoces nunca será la misma, pero quizás esto no sea el fin del mundo. Al fin y al cabo, el tiempo sólo es una dimensión: una dimensión que la humanidad apenas comprende. Experimentamos el tiempo, pero no podemos verlo. Podemos medirlo, pero no podemos alterarlo. Por lo tanto, ¿qué pasa si la cuarta dimensión se fragmenta en cientos de miles de planos de existencia? Nuestras débiles mentes humanas no pueden comprender el resultado, pero el universo sobrevive, y sus fronteras en continua expansión ya no están limitadas por los confines del tiempo.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "La realidad como la conoces nunca será la misma, pero quizás esto no sea el fin del mundo. Al fin y al cabo, el tiempo sólo es una dimensión: una dimensión que la humanidad apenas comprende. Experimentamos el tiempo, pero no podemos verlo. Podemos medirlo, pero no podemos alterarlo. Por lo tanto, ¿qué pasa si la cuarta dimensión se fragmenta en cientos de miles de planos de existencia? Nuestras débiles mentes humanas no pueden comprender el resultado, pero el universo sobrevive, y sus fronteras en continua expansión ya no están limitadas por los confines del tiempo."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_8_reso_5",
+      "section": "Escenario VIII: Eones destrozados",
+      "label": "Resolución 5",
+      "output": "audios/cap1/campaign/era/cap8_reso_5.mp3",
+      "sourceText": "Todo esto se puso en marcha con la primera intrusión en las ruinas de Eztli. La advertencia original de Ichtaca fue el último vestigio de su humanidad hablándote. Quería que tú y los demás exploradores dierais media vuelta, pero la curiosidad y la codicia fueron más fuertes. Hasta ese día, se había mantenido el equilibrio. Alejandro buscaba la reliquia para sus propios fines. Ichtaca oyó la llamada de su señor y obedeció. Sin embargo, la humanidad es la verdadera causa de todo este caos. Ahora sabes lo que debes hacer. Ahora sabes cómo puedes salvar a todo el mundo.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Todo esto se puso en marcha con la primera intrusión en las ruinas de Eztli. La advertencia original de Ichtaca fue el último vestigio de su humanidad hablándote. Quería que tú y los demás exploradores dierais media vuelta, pero la curiosidad y la codicia fueron más fuertes. Hasta ese día, se había mantenido el equilibrio. Alejandro buscaba la reliquia para sus propios fines. Ichtaca oyó la llamada de su señor y obedeció. Sin embargo, la humanidad es la verdadera causa de todo este caos. Ahora sabes lo que debes hacer. Ahora sabes cómo puedes salvar a todo el mundo."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_epilogo_1",
+      "section": "Epílogo",
+      "label": "Epílogo (solo si los investigadores dieron marcha atrás al tiempo)",
+      "output": "audios/cap1/campaign/era/era_epilogo.mp3",
+      "sourceText": "Sólo hay una forma de evitar que todo esto ocurra. Antes de que llegarais y pusierais en marcha todos estos acontecimientos, las ruinas de Eztli estaban dormidas, y la reliquia se encontraba relativamente a salvo en su oscura prisión secreta. Si no hubiera sido por el deseo de Alejandro de encontrarla, habría permanecido sin descubrir durante siglos. Con la comprensión que ahora tienes sobre las capacidades de la reliquia, puedes volver al pasado y arreglarlo todo. Puedes encerrarla para siempre y evitar que vuestros yoes pasados la lleguen a encontrar... aunque sea a costa de vuestras vidas.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Sólo hay una forma de evitar que todo esto ocurra. Antes de que llegarais y pusierais en marcha todos estos acontecimientos, las ruinas de Eztli estaban dormidas, y la reliquia se encontraba relativamente a salvo en su oscura prisión secreta. Si no hubiera sido por el deseo de Alejandro de encontrarla, habría permanecido sin descubrir durante siglos. Con la comprensión que ahora tienes sobre las capacidades de la reliquia, puedes volver al pasado y arreglarlo todo. Puedes encerrarla para siempre y evitar que vuestros yoes pasados la lleguen a encontrar... aunque sea a costa de vuestras vidas."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_9_intro_1",
+      "section": "Escenario secreto IX: Vuelta atrás en el tiempo",
+      "label": "Introducción 1",
+      "output": "audios/cap1/campaign/era/cap9_intro_1.mp3",
+      "sourceText": "Estás frente al templo principal de los eztli, con el sudor corriendo por tu piel debido al caluroso y húmedo aire de la jungla. Asombrado, examinas lo que te rodea. Tienes a José y a María junto a ti, boquiabiertos ante la sofisticada arquitectura del templo. Tienen las mochilas a rebosar con los suministros adicionales que pudieron adquirir gracias a los contactos de Alejandro en Ciudad de México. El propio Alejandro está en la retaguardia del grupo, sonriente.\n\nTu consciencia se ha visto bruscamente transportada tan atrás en el tiempo que te duele la mente por la fuerza de la acción. Tu cuerpo se estremece, y te resistes para evitar derrumbarte de agotamiento. Aunque has cambiado el destino, aún tienes tu tarea real por delante. Mientras el resto de la expedición establece el campamento y se prepara para explorar las ruinas, te escabulles para cumplir tu propósito, dejando atrás a Alejandro y al resto de tu grupo. No lo entenderían. No han visto lo que tú has visto.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Estás frente al templo principal de los eztli, con el sudor corriendo por tu piel debido al caluroso y húmedo aire de la jungla. Asombrado, examinas lo que te rodea. Tienes a José y a María junto a ti, boquiabiertos ante la sofisticada arquitectura del templo. Tienen las mochilas a rebosar con los suministros adicionales que pudieron adquirir gracias a los contactos de Alejandro en Ciudad de México. El propio Alejandro está en la retaguardia del grupo, sonriente.\n\nTu consciencia se ha visto bruscamente transportada tan atrás en el tiempo que te duele la mente por la fuerza de la acción. Tu cuerpo se estremece, y te resistes para evitar derrumbarte de agotamiento. Aunque has cambiado el destino, aún tienes tu tarea real por delante. Mientras el resto de la expedición establece el campamento y se prepara para explorar las ruinas, te escabulles para cumplir tu propósito, dejando atrás a Alejandro y al resto de tu grupo. No lo entenderían. No han visto lo que tú has visto."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_9_intro_2",
+      "section": "Escenario secreto IX: Vuelta atrás en el tiempo",
+      "label": "Introducción 2",
+      "output": "audios/cap1/campaign/era/cap9_intro_2.mp3",
+      "sourceText": "Estás frente al templo principal de los eztli, con el sudor corriendo por tu piel debido al caluroso y húmedo aire de la jungla. Asombrado, examinas lo que te rodea. Se han montado varias tiendas en el claro que hay delante del templo. José hace guardia al borde del campamento, y ves a María metiendo equipo y provisiones en su mochila, preparándose para su viaje hacia la frontera norte de la jungla, como le habías pedido. Alejandro está sentado en un tronco que hay en el centro del campamento, descifrando la inscripción que encontró junto a la entrada del templo.\n\nTu consciencia se ha visto bruscamente transportada tan atrás en el tiempo que te duele la mente por la fuerza de la acción. Tu cuerpo se estremece, y te resistes para evitar derrumbarte de agotamiento. Aunque has cambiado el destino, aún tienes tu tarea real por delante. Mientras el resto de la expedición se prepara para explorar las ruinas, te escabulles para cumplir tu propósito, dejando atrás a Alejandro y al resto de tu grupo. No lo entenderían. No han visto lo que tú has visto.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Estás frente al templo principal de los eztli, con el sudor corriendo por tu piel debido al caluroso y húmedo aire de la jungla. Asombrado, examinas lo que te rodea. Se han montado varias tiendas en el claro que hay delante del templo. José hace guardia al borde del campamento, y ves a María metiendo equipo y provisiones en su mochila, preparándose para su viaje hacia la frontera norte de la jungla, como le habías pedido. Alejandro está sentado en un tronco que hay en el centro del campamento, descifrando la inscripción que encontró junto a la entrada del templo.\n\nTu consciencia se ha visto bruscamente transportada tan atrás en el tiempo que te duele la mente por la fuerza de la acción. Tu cuerpo se estremece, y te resistes para evitar derrumbarte de agotamiento. Aunque has cambiado el destino, aún tienes tu tarea real por delante. Mientras el resto de la expedición se prepara para explorar las ruinas, te escabulles para cumplir tu propósito, dejando atrás a Alejandro y al resto de tu grupo. No lo entenderían. No han visto lo que tú has visto."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_9_no_reso",
+      "section": "Escenario secreto IX: Vuelta atrás en el tiempo",
+      "label": "Ninguna resolución",
+      "output": "audios/cap1/campaign/era/cap9_no_reso.mp3",
+      "sourceText": "Tras tu fracaso, la paradoja de las líneas temporales enfrentadas acaba por alcanzarte. Pese a todo lo que has hecho, no logras deshacer los acontecimientos del futuro. Siempre encontrarás la reliquia. Nunca serás capaz de conservarla. Y el Nexo siempre flaqueará.\n\nLa realidad como la conoces nunca será la misma, pero quizás esto no sea el fin del mundo. Al fin y al cabo, el tiempo sólo es una dimensión: una dimensión que la humanidad apenas comprende. Experimentamos el tiempo, pero no podemos verlo. Podemos medirlo, pero no podemos alterarlo. Por lo tanto, ¿qué pasa si la cuarta dimensión se fragmenta en cientos de miles de planos de existencia? Nuestras débiles mentes humanas no pueden comprender el resultado, pero el universo sobrevive, y sus fronteras en continua expansión ya no están limitadas por los confines del tiempo.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Tras tu fracaso, la paradoja de las líneas temporales enfrentadas acaba por alcanzarte. Pese a todo lo que has hecho, no logras deshacer los acontecimientos del futuro. Siempre encontrarás la reliquia. Nunca serás capaz de conservarla. Y el Nexo siempre flaqueará.\n\nLa realidad como la conoces nunca será la misma, pero quizás esto no sea el fin del mundo. Al fin y al cabo, el tiempo sólo es una dimensión: una dimensión que la humanidad apenas comprende. Experimentamos el tiempo, pero no podemos verlo. Podemos medirlo, pero no podemos alterarlo. Por lo tanto, ¿qué pasa si la cuarta dimensión se fragmenta en cientos de miles de planos de existencia? Nuestras débiles mentes humanas no pueden comprender el resultado, pero el universo sobrevive, y sus fronteras en continua expansión ya no están limitadas por los confines del tiempo."
+        }
+      ]
+    },
+    {
+      "id": "cap1_era_escenario_9_reso_1",
+      "section": "Escenario secreto IX: Vuelta atrás en el tiempo",
+      "label": "Resolución 1",
+      "output": "audios/cap1/campaign/era/cap9_reso_1.mp3",
+      "sourceText": "Jueves, 17 de diciembre de 1925\n\nNadie más supo nunca los acontecimientos que ocurrieron realmente durante el verano de 1925, y nadie lo hará jamás, pues pienso mantener este diario guardado en mi caja de seguridad cuando acabe de escribirlo. Sólo pretendo mantener un registro de estos acontecimientos, pues no deseo que el paso del tiempo los borre por completo. Al fin y al cabo, no son mis recuerdos, sino los recuerdos de mi otro yo: el yo que se aventuró a través del tiempo y el espacio para salvar a la humanidad.\n\nEs difícil explicar cómo hicimos lo que hicimos. Después de todo lo sucedido –Ichtaca, Alejandro, la ciudad de los yithianos, Yoth–, resulta que la verdadera perdición de la humanidad ocurrió mucho, mucho antes: la primera vez que emprendimos la búsqueda de los eztli. Fuimos nosotros quienes provocamos todo esto. Para evitar esta calamidad, tuvimos que encerrar la reliquia para siempre. Recuerdo estos acontecimientos como si los hubiera experimentado yo; sin embargo, la expedición se desarrolló de forma muy distinta para mí. Llegamos a la cámara central de las ruinas de Eztli, pero estaba cerrada a cal y canto, y nada –ni siquiera el TNT que trajo José de los camiones– pudo abrir la entrada. Aunque volvimos a Arkham con pruebas de que los eztli habían existido, ninguna otra expedición volvería a encontrarlos a ellos o sus ruinas. Mi otro yo murió en esas ruinas, pero lo recuerdo. De algún modo, lo recuerdo todo.",
+      "segments": [
+        {
+          "id": 1,
+          "speaker": "narrador",
+          "text": "Jueves, 17 de diciembre de 1925.\n\nNadie más supo nunca los acontecimientos que ocurrieron realmente durante el verano de 1925, y nadie lo hará jamás, pues pienso mantener este diario guardado en mi caja de seguridad cuando acabe de escribirlo. Sólo pretendo mantener un registro de estos acontecimientos, pues no deseo que el paso del tiempo los borre por completo. Al fin y al cabo, no son mis recuerdos, sino los recuerdos de mi otro yo: el yo que se aventuró a través del tiempo y el espacio para salvar a la humanidad.\n\nEs difícil explicar cómo hicimos lo que hicimos. Después de todo lo sucedido (Ichtaca, Alejandro, la ciudad de los yithianos, Yoth), resulta que la verdadera perdición de la humanidad ocurrió mucho, mucho antes: la primera vez que emprendimos la búsqueda de los eztli. Fuimos nosotros quienes provocamos todo esto. Para evitar esta calamidad, tuvimos que encerrar la reliquia para siempre. Recuerdo estos acontecimientos como si los hubiera experimentado yo; sin embargo, la expedición se desarrolló de forma muy distinta para mí. Llegamos a la cámara central de las ruinas de Eztli, pero estaba cerrada a cal y canto, y nada, ni siquiera el TNT que trajo José de los camiones, pudo abrir la entrada. Aunque volvimos a Arkham con pruebas de que los eztli habían existido, ninguna otra expedición volvería a encontrarlos a ellos o sus ruinas. Mi otro yo murió en esas ruinas, pero lo recuerdo. De algún modo, lo recuerdo todo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "numero": 1,
+    "id": "cap1_era_interludio_3_1",
+    "label": "Interludio III: La atracción de la jungla",
+    "output": "audios/cap1/campaign/era/interludio_3_1.mp3",
+    "caracteres": 429,
+    "metodo": "POST",
+    "ruta": "/v1/text-to-speech/JcJRGEaCZ99eSUFpgiZ3?output_format=mp3_44100_128",
+    "body": {
+      "model_id": "eleven_v4",
+      "text": "Vuelves a dirigirte hacia el sur una vez más, dejando atrás la seguridad de la civilización. No hay tiempo que perder. El camino hacia el Nexo está en terreno conocido, no demasiado lejos de la ruta de la expedición anterior. Usando el diario encuadernado en cuero como guía, sigues los pasos de la expedición. Pronto estás metido de lleno en la jungla, rodeado de peligros por todas partes, algunos naturales y otros extraños...",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      }
+    }
+  },
+  {
+    "numero": 2,
+    "id": "cap1_era_interludio_3_2",
+    "label": "Sin combustible",
+    "output": "audios/cap1/campaign/era/interludio_3_2.mp3",
+    "caracteres": 294,
+    "metodo": "POST",
+    "ruta": "/v1/text-to-speech/JcJRGEaCZ99eSUFpgiZ3?output_format=mp3_44100_128",
+    "body": {
+      "model_id": "eleven_v4",
+      "text": "Por desgracia, a una docena de kilómetros o así del límite norte de la selva, tu coche se quedó sin gasolina. Puesto que el tiempo apremia, decides ir andando el resto del camino en lugar de volver para repostar. Viajar a pie te retrasa varias horas, pero pronto llegas a la jungla una vez más.",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      }
+    }
+  },
+  {
+    "numero": 3,
+    "id": "cap1_era_interludio_3_3",
+    "label": "Camino descubierto",
+    "output": "audios/cap1/campaign/era/interludio_3_3.mp3",
+    "caracteres": 158,
+    "metodo": "POST",
+    "ruta": "/v1/text-to-speech/JcJRGEaCZ99eSUFpgiZ3?output_format=mp3_44100_128",
+    "body": {
+      "model_id": "eleven_v4",
+      "text": "Gracias a tu mapa, que tiene indicaciones de la expedición anterior, logras recorrer un camino por la jungla sin perderte y llegas a tu destino por tu cuenta.",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      }
+    }
+  },
+  {
+    "numero": 4,
+    "id": "cap1_era_interludio_3_4",
+    "label": "Escasos de raciones",
+    "output": "audios/cap1/campaign/era/interludio_3_4.mp3",
+    "caracteres": 218,
+    "metodo": "POST",
+    "ruta": "/v1/text-to-speech/JcJRGEaCZ99eSUFpgiZ3?output_format=mp3_44100_128",
+    "body": {
+      "model_id": "eleven_v4",
+      "text": "Atravesar la jungla para encontrar el camino hacia el Nexo ha llevado más de lo que esperabas, y la prisa no te ha permitido cazar o buscar comida. El hambre te nubla la mente y hace un doloroso agujero en tu estómago.",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      }
+    }
+  },
+  {
+    "numero": 5,
+    "id": "cap1_era_interludio_3_5",
+    "label": "El veneno se extiende",
+    "output": "audios/cap1/campaign/era/interludio_3_5.mp3",
+    "caracteres": 268,
+    "metodo": "POST",
+    "ruta": "/v1/text-to-speech/JcJRGEaCZ99eSUFpgiZ3?output_format=mp3_44100_128",
+    "body": {
+      "model_id": "eleven_v4",
+      "text": "El veneno sigue recorriendo tu cuerpo, causando estragos en tus órganos internos. Una terrible fiebre arde en tu interior y crece en intensidad con cada día que pasa. Vomitas casi todo lo que comes. Notas el cuerpo como si te hubieran dejado completamente sin energía.",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      }
+    }
+  },
+  {
+    "numero": 6,
+    "id": "cap1_era_interludio_3_6",
+    "label": "Las ruinas del templo",
+    "output": "audios/cap1/campaign/era/interludio_3_6.mp3",
+    "caracteres": 321,
+    "metodo": "POST",
+    "ruta": "/v1/text-to-speech/JcJRGEaCZ99eSUFpgiZ3?output_format=mp3_44100_128",
+    "body": {
+      "model_id": "eleven_v4",
+      "text": "Mientras avanzas fatigosamente por la exuberante jungla y pasas junto a unas familiares ruinas de un templo cubiertas de vegetación, tu aguda vista ve un diseño en el muro de piedra de la estructura. Al examinarlo más de cerca, descubres que las enredaderas y la tierra han ocultado unos elaborados jeroglíficos grabados.",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      }
+    }
+  },
+  {
+    "numero": 7,
+    "id": "cap1_era_interludio_3_7",
+    "label": "Diseños en la piedra",
+    "output": "audios/cap1/campaign/era/interludio_3_7.mp3",
+    "caracteres": 346,
+    "metodo": "POST",
+    "ruta": "/v1/text-to-speech/JcJRGEaCZ99eSUFpgiZ3?output_format=mp3_44100_128",
+    "body": {
+      "model_id": "eleven_v4",
+      "text": "Sacas tu cantimplora y echas agua sobre las paredes de piedra, quitando así la tierra y haciendo que las rígidas enredaderas sean más fáciles de retirar. Ahora puedes ver claramente el diseño de los símbolos, y aunque su significado sigue siendo un misterio, la repetición de seis símbolos en particular parece indicar una instrucción concreta...",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      }
+    }
+  },
+  {
+    "numero": 8,
+    "id": "cap1_era_interludio_3_8",
+    "label": "Secretos en la piedra",
+    "output": "audios/cap1/campaign/era/interludio_3_8.mp3",
+    "caracteres": 144,
+    "metodo": "POST",
+    "ruta": "/v1/text-to-speech/JcJRGEaCZ99eSUFpgiZ3?output_format=mp3_44100_128",
+    "body": {
+      "model_id": "eleven_v4",
+      "text": "Por más que lo intentas, no logras quitar la tierra y las enredaderas sólo con tus manos. No tienes más elección que olvidarte de este misterio.",
+      "voice_settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75
+      }
+    }
+  },
+  {
+    "numero": 9,
+    "id": "cap1_era_interludio_3_9",
+    "label": "Fe recuperada",
+    "output": "audios/cap1/campaign/era/interludio_3_9.mp3",
+    "caracteres": 1129,
+    "metodo": "POST",
+    "ruta": "/v1/text-to-dialogue?output_format=mp3_44100_128",
+    "body": {
+      "model_id": "eleven_v4",
+      "inputs": [
+        {
+          "voice_id": "JcJRGEaCZ99eSUFpgiZ3",
+          "text": "Durante el crepúsculo de vuestra segunda noche en la jungla, tú y tus compañeros estáis sentados frente a una tenue hoguera para manteneros calientes y tratar de seguir relajados pese a la tarea que os espera. Ichtaca se acerca a la hoguera y se sienta enfrente de vosotros. Tiene los ojos fijos en el suelo, y los hombros hundidos como por un molesto peso."
+        },
+        {
+          "voice_id": "A8NLNx95JuEW5chhNAvl",
+          "text": "Creo que debo pediros disculpas."
+        },
+        {
+          "voice_id": "JcJRGEaCZ99eSUFpgiZ3",
+          "text": "Admite mientras mira el titilante fuego."
+        },
+        {
+          "voice_id": "A8NLNx95JuEW5chhNAvl",
+          "text": "Habéis demostrado ser tan sabios como formidables, y lo único que he hecho yo es daros órdenes y poneros en peligro cada dos por tres."
+        },
+        {
+          "voice_id": "JcJRGEaCZ99eSUFpgiZ3",
+          "text": "Se produce una larga y tranquila pausa tras sus palabras. [pause]"
+        },
+        {
+          "voice_id": "A8NLNx95JuEW5chhNAvl",
+          "text": "Puede que al final sí que haya esperanza para la humanidad."
+        },
+        {
+          "voice_id": "JcJRGEaCZ99eSUFpgiZ3",
+          "text": "Dice entre dientes mientras su mirada se posa en las vuestras. ¿Lo dice por vosotros? ¿O también por ella?\n\nTras unos momentos, Ichtaca se pone en pie y añade:"
+        },
+        {
+          "voice_id": "A8NLNx95JuEW5chhNAvl",
+          "text": "Confío en vosotros para la primera guardia. Estad atentos por si veis serpientes. Seguramente nos estén buscando."
+        },
+        {
+          "voice_id": "JcJRGEaCZ99eSUFpgiZ3",
+          "text": "El campamento queda en silencio durante el resto de la noche, excepto por el reconfortante crepitar de la hoguera y el coro de insectos cuyo canto llena el aire nocturno."
+        }
+      ],
+      "settings": {
+        "stability": 0.5,
+        "similarity": 0.75
+      }
+    }
+  }
+]
