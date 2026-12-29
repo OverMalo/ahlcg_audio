@@ -1,7 +1,9 @@
 {
-  "version": 5,
+  "version": 6,
   "title": "Novedades",
   "items": [
+    { "text": "Diciembre 2026 - Capítulo 1", "heading": true },
+    "Campaña 'La Era Olvidada' disponible.",
     { "text": "Noviembre 2026 - Capítulo 1", "heading": true },
     "Campaña 'El camino a Carcosa' disponible.",
     { "text": "Noviembre 2026 - Capítulo 2", "heading": true },
