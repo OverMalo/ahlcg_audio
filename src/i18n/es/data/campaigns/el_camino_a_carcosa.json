@@ -1297,6 +1297,30 @@
               "label": "Resolución 4",
               "text": "Cuando despiertas, estás sentado en el coro gótico de la abadía de Mont Saint-Michel. La lluvia ya no golpea el cristal de las ventanas, y tampoco oyes truenos ni el chillido de los horrores alados. De algún modo, has escapado a la perdición segura de la isla. Te acercas a la puerta de la abadía y la abres con inquietud. Una deslumbrante luz te ciega, y levantas la mano para tapar el brillo de dos soles. Te encuentras sobre el Lago de Hali. El cielo que hay sobre tu cabeza está poblado de estrellas negras. Al otro lado, sobre leguas de nubosas olas agitadas, las torres de Carcosa se alzan tras la destrozada luna.",
               "audio": "audios/cap1/campaign/carcosa/cap8_reso_4.mp3"
+            },
+            {
+              "id": "cap1_carcosa_escenario_8_reso_5",
+              "label": "Resolución 5",
+              "text": "El mundo exterior nunca sabrá cómo trataste de salvarlo. Te tratan con pena, desdén y menosprecio, pero tú sabes la verdad. Están resignados a su horrendo destino, pero sigues tratando de comunicarles tu mensaje día tras día. Debes advertirles de El Rey de Amarillo, de Hastur y de Carcosa. Dicen que eres “otra alma perdida”, pero no pueden ni adivinar por todo lo que has pasado en tu intento de salvarlos. Les adviertes de que viene para hacerse con ellos, pero jamás te creen. En la pared de tu celda escribes sobre Aldebarán y las estrellas negras, pero las palabras se vuelven desvaídas con el paso de los años. Nadie hace caso nunca de tu advertencia.",
+              "audio": "audios/cap1/campaign/carcosa/cap8_reso_5.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escenario_epilogo",
+      "title": "Epílogo",
+      "components": [
+        {
+          "type": "introduccion",
+          "title": "Epílogo",
+          "items": [
+            {
+              "id": "cap1_carcosa_escenario_epilogo_1",
+              "label": "Epílogo (solo para investigadores poseídos que ganaron la campaña. Lee en silencio salvo que todos fueran poseídos)",
+              "text": "Te ha llevado meses de preparación, pero por fin estás listo para desvelarle al mundo tu última obra. Tu primera tarea fue conseguir la inversión financiera, claro. Eso no te llevó mucho tiempo gracias a los contactos que hiciste durante tu estancia en París. Te han asegurado que el elenco reunido es el mejor que podía contratarse con dinero, pero sigues esforzándote para que todo sea perfecto. Debe ser perfecto. Hay que contar la historia para que el mundo la conozca. Has oído los murmullos del equipo a tus espaldas: los comentarios sobre tu extraña pasión, la preocupación por tus penetrantes ojos amarillos. Nada de eso te importa. Lo único que te preocupa es la representación. La pronunciación de las palabras. La melodía de la canción de Cassilda. El diseño de la máscara del Extranjero.\n\nÉsta será la mejor representación de El Rey de Amarillo de todos los tiempos.",
+              "audio": "audios/cap1/campaign/carcosa/epilogo_1.mp3"
             }
           ]
         }
