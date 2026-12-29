@@ -23,6 +23,7 @@ import hermanosDeLasCenizas from "./data/campaigns/hermanos_de_las_cenizas.json"
 import vastagosDeSangre from "./data/campaigns/vastagos_de_sangre.json";
 import elLegadoDeDunwich from "./data/campaigns/el_legado_de_dunwich.json";
 import elCaminoACarcosa from "./data/campaigns/el_camino_a_carcosa.json";
+import laEraOlvidada from "./data/campaigns/la_era_olvidada.json";
 import laNocheDeLaFanatica from "./data/campaigns/la_noche_de_la_fanatica.json";
 import rastrosNingunaParte from "./data/standalone/rastros_ninguna_parte.json";
 import sleepyHollow from "./data/standalone/sleepy_hollow.json";
@@ -39,7 +40,7 @@ export default {
   news,
   appData: composeContent({
     chapter: "Capítulo 2",
-    campaigns: [hermanosDeLasCenizas, vastagosDeSangre, laNocheDeLaFanatica, elLegadoDeDunwich, elCaminoACarcosa ],
+    campaigns: [hermanosDeLasCenizas, vastagosDeSangre, laNocheDeLaFanatica, elLegadoDeDunwich, elCaminoACarcosa, laEraOlvidada ],
     standalone: [rastrosNingunaParte, elDiaQueLaTierraAullo, sleepyHollow ],
     ambientConfig: ambient.ambientConfig,
   }),
